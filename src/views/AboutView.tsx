@@ -1,19 +1,5 @@
 import React from 'react';
-
-import { 
-  Building2, 
-  Users, 
-  ShieldCheck, 
-  Award, 
-  CheckCircle2, 
-  Eye, 
-  Target, 
-  Globe2, 
-  Sparkles,
-  Heart,
-  TrendingUp,
-  ArrowRight
-} from 'lucide-react';
+import {  Building2, Users, ShieldCheck, Award,  Globe2, Sparkles, Heart,TrendingUp,} from 'lucide-react';
 import { PageView } from '../types';
 
 
@@ -27,7 +13,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
     <div className="pb-16 space-y-16">
       
       {/* 1. Header Banner */}
-      <section className="relative py-20 bg-neutral-900 text-white overflow-hidden">
+      <section className="relative pt-28 pb-16 bg-neutral-900 text-white overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
             src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80"
@@ -42,20 +28,20 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
           <h1 className="text-3xl sm:text-5xl font-extrabold font-heading text-white">
             About Aasceend Group
           </h1>
-          <p className="text-lg sm:text-xl text-green-300 font-light">
+          {/* <p className="text-lg sm:text-xl text-green-300 font-light">
             Building Dreams, Delivering Excellence
-          </p>
+          </p> */}
         </div>
       </section>
 
       {/* 2. Overview Prose */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6">
-        <div className="bg-white dark:bg-neutral-900 rounded-3xl p-8 sm:p-12 border border-neutral-200 dark:border-neutral-800 shadow-sm space-y-6 text-neutral-700 dark:text-neutral-300 leading-relaxed text-base sm:text-lg">
+        <div className="bg-white dark:bg-neutral-900 rounded-3xl p-6 sm:p-10 lg:p-12 border border-neutral-200 dark:border-neutral-800 shadow-sm space-y-6 text-neutral-700 dark:text-neutral-300 leading-relaxed text-base sm:text-lg">
           <p>
-            At <strong className="text-neutral-900 dark:text-white font-semibold">Aasceend Group</strong>, our name says it all. Taken from the word <em>"to climb"</em> or <em>"to rise,"</em> it represents our daily mission: to empower progress in Bangladesh and help our nation, our partners, and our people reach new heights of prosperity.
+            <strong className="text-neutral-900 dark:text-white font-semibold">Aasceend Group</strong> is a diversified Bangladeshi business group headquartered in Baridhara DOHS, Dhaka. Real estate and urban development are at the centre of our business. Our portfolio also spans hospitality, education, information technology, garments and textiles, agriculture and fisheries, logistics, media, and international trade. Across these sectors, we aim to serve the everyday needs of people and businesses in Bangladesh.
           </p>
           <p>
-            We aren’t just building structures; we are creating ecosystems. From premium real estate and sustainable infrastructure to garments, education, and media, we work across multiple sectors to meet the core needs of the people of Bangladesh.
+            Through developments such as Purbachal Aasceend Town, Aasceend Eastern Town, Aasceend Green Town, and Aasceend River View Town, we focus on turning land into thoughtfully planned places for people to live and communities to grow. Our approach combines long-term planning, engineering expertise, and attention to what customers need when choosing a place to build a home.
           </p>
         </div>
       </section>
@@ -69,12 +55,12 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
           <p className="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 mt-2 max-w-xl mx-auto">
             Investing in property or a project is a big decision. We want you to feel confident in your choice. Here is how we ensure your investment is in safe hands:
           </p>
-          <div className="w-16 h-1 bg-green-600 mx-auto mt-4 rounded-full" />
+          
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           
-          <div className="bg-white dark:bg-neutral-900 p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800 shadow-sm flex items-start gap-4">
+          <div className="bg-white dark:bg-neutral-900 p-5 sm:p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800 shadow-sm flex items-start gap-4">
             <div className="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center shrink-0">
               <Users className="w-6 h-6" />
             </div>
@@ -88,7 +74,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
             </div>
           </div>
 
-          <div className="bg-white dark:bg-neutral-900 p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800 shadow-sm flex items-start gap-4">
+          <div className="bg-white dark:bg-neutral-900 p-5 sm:p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800 shadow-sm flex items-start gap-4">
             <div className="w-12 h-12 rounded-xl bg-green-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center shrink-0">
               <Building2 className="w-6 h-6" />
             </div>
@@ -102,7 +88,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
             </div>
           </div>
 
-          <div className="bg-white dark:bg-neutral-900 p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800 shadow-sm flex items-start gap-4">
+          <div className="bg-white dark:bg-neutral-900 p-5 sm:p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800 shadow-sm flex items-start gap-4">
             <div className="w-12 h-12 rounded-xl bg-green-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center shrink-0">
               <ShieldCheck className="w-6 h-6" />
             </div>
@@ -116,7 +102,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
             </div>
           </div>
 
-          <div className="bg-white dark:bg-neutral-900 p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800 shadow-sm flex items-start gap-4">
+          <div className="bg-white dark:bg-neutral-900 p-5 sm:p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800 shadow-sm flex items-start gap-4">
             <div className="w-12 h-12 rounded-xl bg-green-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center shrink-0">
               <Award className="w-6 h-6" />
             </div>
@@ -145,7 +131,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6">
             
             <div className="bg-white dark:bg-neutral-900 p-6 rounded-2xl border border-neutral-200 dark:border-neutral-800 shadow-sm text-center">
               <div className="w-12 h-12 rounded-xl bg-green-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center mx-auto mb-3">
@@ -211,52 +197,10 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
         </div>
       </section>
 
-      {/* 5. Mission & Vision */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-10">
-          <h2 className="text-2xl sm:text-3xl font-extrabold font-heading text-green-600 dark:text-white">
-            Our Mission & Vision
-          </h2>
-          <div className="w-16 h-1 bg-green-600 mx-auto mt-4 rounded-full" />
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          
-          <div className="bg-white dark:bg-neutral-900 p-8 rounded-3xl border border-neutral-200 dark:border-neutral-800 shadow-sm relative overflow-hidden">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-green-600 text-white flex items-center justify-center">
-                <Eye className="w-5 h-5" />
-              </div>
-              <h3 className="text-xl font-bold font-heading text-neutral-900 dark:text-white">
-                Our Vision
-              </h3>
-            </div>
-            <p className="text-sm text-neutral-600 dark:text-neutral-300 leading-relaxed">
-              To redefine modern living in Bangladesh by creating sustainable, master-planned communities that exceed expectations and improve standards of living for everyone.
-            </p>
-          </div>
-
-          <div className="bg-white dark:bg-neutral-900 p-8 rounded-3xl border border-neutral-200 dark:border-neutral-800 shadow-sm relative overflow-hidden">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-green-600 text-white flex items-center justify-center">
-                <Target className="w-5 h-5" />
-              </div>
-              <h3 className="text-xl font-bold font-heading text-neutral-900 dark:text-white">
-                Our Mission
-              </h3>
-            </div>
-            <p className="text-sm text-neutral-600 dark:text-neutral-300 leading-relaxed">
-              To acquire prime land and develop it with foresight. We strive to provide the best real estate and infrastructure services in the nation through reliability and an unwavering commitment to our clients.
-            </p>
-          </div>
-
-        </div>
-      </section>
-
       {/* 6. Our Footprint & Quote */}
       <section className="max-w-5xl mx-auto px-4 sm:px-6">
-        <div className="bg-green-900 text-white rounded-3xl p-8 sm:p-12 shadow-xl border border-green-700/50 text-center space-y-6">
-          <Globe2 className="w-12 h-12 text-gr-300 mx-auto" />
+        <div className="bg-green-900 text-white rounded-3xl p-6 sm:p-10 lg:p-12 shadow-xl border border-green-700/50 text-center space-y-6">
+          <Globe2 className="w-12 h-12 text-green-300 mx-auto" />
           <h3 className="text-2xl sm:text-3xl font-extrabold font-heading text-white">
             Our Footprint
           </h3>

@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Mail, Phone, ArrowLeft, Building2, Facebook } from 'lucide-react';
+import React from 'react';
+import { Mail, Phone, Facebook } from 'lucide-react';
 import { PageView, LeaderData } from '../types';
 import { LEADERS } from '../data/mockData';
 
@@ -15,20 +15,13 @@ export const LeaderView: React.FC<LeaderViewProps> = ({
   onRequestCall
 }) => {
   const currentLeader = LEADERS.find((l) => l.id === leaderId) || LEADERS[0];
-  const [photoMode, setPhotoMode] = useState<'original' | 'hd'>('original');
-
-  const displayedPhoto =
-    currentLeader.id === 'deputy-md'
-      ? photoMode === 'hd'
-        ? '/assets/images/deputy_md_portrait.jpg'
-        : '/assets/images/deputy_md_original_snap.jpg'
-      : currentLeader.photoUrl;
+  const displayedPhoto = currentLeader.photoUrl;
 
   return (
     <div className="pb-16 space-y-12">
       
       {/* 1. Header Hero Banner */}
-      <section className="relative py-18 bg-neutral-900 text-white overflow-hidden">
+      <section className="relative pt-28 pb-16 bg-neutral-900 text-white overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
             src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80"
@@ -52,18 +45,18 @@ export const LeaderView: React.FC<LeaderViewProps> = ({
 
       {/* 2. Leader Selector Tabs */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6">
-        <div className="flex flex-wrap items-center justify-center gap-2 p-1.5 bg-neutral-100 dark:bg-neutral-800/80 rounded-2xl border border-neutral-200 dark:border-neutral-700">
+        <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 p-1.5 bg-neutral-100 dark:bg-neutral-800/80 rounded-2xl border border-neutral-200 dark:border-neutral-700">
           {LEADERS.map((leader) => (
             <button
               key={leader.id}
               onClick={() => onNavigate({ type: 'leader', leaderId: leader.id })}
-              className={`px-4 py-2 rounded-xl text-xs font-semibold transition-all ${
+              className={`px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl text-[11px] sm:text-xs font-semibold transition-all cursor-pointer ${
                 leader.id === currentLeader.id
                   ? 'bg-green-600 text-white shadow-md'
                   : 'text-neutral-600 dark:text-neutral-300 hover:text-green-600'
               }`}
             >
-              {leader.id === 'deputy-md' ? 'Khandoker Moinur Rahman' : leader.name}
+              {leader.name}
             </button>
           ))}
         </div>
@@ -71,51 +64,24 @@ export const LeaderView: React.FC<LeaderViewProps> = ({
 
       {/* 3. Main Leader Profile Content */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
           
           {/* Left Column: Portrait, Title & Social Links */}
-          <div className="lg:col-span-4 bg-white dark:bg-neutral-900 rounded-3xl p-6 border border-neutral-200 dark:border-neutral-800 shadow-sm sticky top-28 space-y-6">
+          <div className="lg:col-span-4 bg-white dark:bg-neutral-900 rounded-3xl p-5 sm:p-6 border border-neutral-200 dark:border-neutral-800 shadow-sm lg:sticky lg:top-28 space-y-6">
             <div className="relative rounded-2xl overflow-hidden aspect-4/5 shadow-inner bg-neutral-100 dark:bg-neutral-800">
               <img
                 src={displayedPhoto}
-                alt={currentLeader.id === 'deputy-md' ? 'Khandoker Moinur Rahman' : currentLeader.name}
-                className={`w-full h-full object-cover ${currentLeader.id === 'deputy-md' ? 'object-top sm:object-center' : 'object-top'}`}
+                alt={currentLeader.name}
+                className="w-full h-full object-cover object-top"
               />
               <div className="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent" />
             </div>
 
-            {/* {currentLeader.id === 'deputy-md' && (
-              <div className="flex items-center justify-center gap-1.5 p-1 bg-neutral-100 dark:bg-neutral-800 rounded-xl text-[11px] font-semibold">
-                <button
-                  type="button"
-                  onClick={() => setPhotoMode('original')}
-                  className={`flex-1 py-1 px-2 rounded-lg transition-colors ${
-                    photoMode === 'original'
-                      ? 'bg-emerald-600 text-white shadow-xs'
-                      : 'text-neutral-600 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white'
-                  }`}
-                >
-                  Original Photo
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setPhotoMode('hd')}
-                  className={`flex-1 py-1 px-2 rounded-lg transition-colors ${
-                    photoMode === 'hd'
-                      ? 'bg-emerald-600 text-white shadow-xs'
-                      : 'text-neutral-600 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-white'
-                  }`}
-                >
-                  Studio Portrait
-                </button>
-              </div>
-            )} */}
-
             <div className="space-y-1">
               <h2 className="text-xl font-extrabold font-heading text-neutral-900 dark:text-white">
-                {currentLeader.id === 'deputy-md' ? 'Khandoker Moinur Rahman' : currentLeader.name}
+                {currentLeader.name}
               </h2>
-              <p className="text-xs font-semibold text-green-600 dark:text-green-400 leading-snug">
+              <p className="text-xs font-bold text-green-600 dark:text-green-400 leading-snug">
                 {currentLeader.title}
               </p>
               <p className="text-xs text-neutral-500 font-medium">
@@ -171,30 +137,13 @@ export const LeaderView: React.FC<LeaderViewProps> = ({
           </div>
 
           {/* Right Column: Full Biography Prose */}
-          <div className="lg:col-span-8 bg-white dark:bg-neutral-900 rounded-3xl p-8 sm:p-10 border border-neutral-200 dark:border-neutral-800 shadow-sm space-y-6 text-neutral-700 dark:text-neutral-300 text-sm sm:text-base leading-relaxed">
+          <div className="lg:col-span-8 bg-white dark:bg-neutral-900 rounded-3xl p-6 sm:p-8 border border-neutral-200 dark:border-neutral-800 shadow-sm space-y-4 text-neutral-700 dark:text-neutral-300 text-xs sm:text-sm leading-relaxed">
             {currentLeader.bioParagraphs.map((para, idx) => (
-              <p key={idx}>
-                {para}
-              </p>
+              <p
+                key={idx}
+                dangerouslySetInnerHTML={{ __html: para }}
+              />
             ))}
-
-            <div className="pt-6 border-t border-neutral-100 dark:border-neutral-800 flex items-center justify-between">
-              <button
-                onClick={() => onNavigate({ type: 'about' })}
-                className="inline-flex items-center gap-2 text-xs font-semibold text-green-600 hover:text-green-700"
-              >
-                <ArrowLeft className="w-4 h-4" />
-                <span>Back to About Us</span>
-              </button>
-
-              <button
-                onClick={() => onNavigate({ type: 'investor' })}
-                className="inline-flex items-center gap-2 text-xs font-semibold text-green-600 hover:text-green-700"
-              >
-                <span>Investor Relations</span>
-                <Building2 className="w-4 h-4" />
-              </button>
-            </div>
           </div>
 
         </div>

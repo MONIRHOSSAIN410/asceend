@@ -28,10 +28,18 @@ export const DivisionDetailView: React.FC<DivisionDetailViewProps> = ({
   const division = DIVISIONS.find((d) => d.id === divisionId) || DIVISIONS[0];
   const matchedConcern = SISTER_CONCERNS.find((c) => c.divisionId === division.id);
 
-  // Specific project filters if real-estate or hospitality
+  // Specific project filters if real-estate, town-development, or hospitality
   const relatedProjects = PROJECTS.filter((p) => {
-    if (division.id === 'real-estate') return p.category === 'township';
-    if (division.id === 'hotel-resort') return p.category !== 'township';
+    if (division.id === 'real-estate') {
+      return p.category === 'township' && p.id !== 'aasceend-green-town' && p.id !== 'ag-six-point-town';
+    }
+    if (division.id === 'town-development') {
+      return p.id === 'aasceend-green-town';
+    }
+    if (division.id === 'hotel-resort') return p.category !== 'township' && p.id !== 'ag-six-point-resort';
+    if (division.id === 'ag-six-point') {
+      return p.id === 'ag-six-point-town' || p.id === 'ag-six-point-resort';
+    }
     return false;
   });
 
@@ -39,7 +47,7 @@ export const DivisionDetailView: React.FC<DivisionDetailViewProps> = ({
     <div className="pb-16 space-y-16">
       
       {/* 1. Hero Banner */}
-      <section className="relative py-20 bg-neutral-900 text-white overflow-hidden">
+      <section className="relative pt-28 pb-16 bg-neutral-900 text-white overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
             src={division.heroImage}
@@ -62,20 +70,20 @@ export const DivisionDetailView: React.FC<DivisionDetailViewProps> = ({
 
       {/* 2. Primary Sector Overview Image & Introductory Statement */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="rounded-3xl overflow-hidden aspect-16/8 sm:aspect-21/9 shadow-2xl relative border border-neutral-200 dark:border-neutral-800">
+        <div className="rounded-3xl overflow-hidden aspect-16/10 sm:aspect-21/9 shadow-2xl relative border border-neutral-200 dark:border-neutral-800">
           <img
             src={division.heroImage}
             alt={division.name}
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent" />
-          <div className="absolute bottom-6 left-6 right-6 text-white max-w-2xl">
-            <h3 className="text-xl sm:text-2xl font-bold font-heading mb-1 text-white">
+          <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 text-white max-w-2xl">
+            <h3 className="text-lg sm:text-2xl font-bold font-heading mb-1 text-white">
               {division.concernName}
             </h3>
-            <p className="text-xs sm:text-sm text-neutral-200">
+            {/* <p className="text-xs sm:text-sm text-neutral-200">
               Operating with institutional standards, transparent governance, and world-class domain expertise.
-            </p>
+            </p> */}
           </div>
         </div>
       </section>
@@ -96,9 +104,9 @@ export const DivisionDetailView: React.FC<DivisionDetailViewProps> = ({
           {division.capabilities.map((cap, idx) => (
             <div
               key={idx}
-              className="bg-white dark:bg-neutral-900 p-8 rounded-3xl border border-neutral-200 dark:border-neutral-800 shadow-sm hover:shadow-md transition-shadow space-y-3"
+              className="bg-white dark:bg-neutral-900 p-6 sm:p-8 rounded-3xl border border-neutral-200 dark:border-neutral-800 shadow-sm hover:shadow-md transition-shadow space-y-3"
             >
-              <div className="w-12 h-12 rounded-2xl bg-emerald-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center">
+              <div className="w-12 h-12 rounded-2xl bg-green-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center">
                 <CheckCircle2 className="w-6 h-6" />
               </div>
               <h3 className="text-lg font-bold font-heading text-neutral-900 dark:text-white">
@@ -129,9 +137,7 @@ export const DivisionDetailView: React.FC<DivisionDetailViewProps> = ({
               {relatedProjects.map((proj, idx) => (
                 <div
                   key={proj.id}
-                  className={`grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white dark:bg-neutral-900 rounded-3xl p-6 sm:p-8 border border-neutral-200 dark:border-neutral-800 shadow-sm ${
-                    idx % 2 === 1 ? 'lg:flex-row-reverse' : ''
-                  }`}
+                  className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center bg-white dark:bg-neutral-900 rounded-3xl p-5 sm:p-8 border border-neutral-200 dark:border-neutral-800 shadow-sm"
                 >
                   <div className="lg:col-span-5 rounded-2xl overflow-hidden aspect-4/3 shadow-md">
                     <img
@@ -200,7 +206,7 @@ export const DivisionDetailView: React.FC<DivisionDetailViewProps> = ({
           <h3 className="text-xl sm:text-2xl font-bold font-heading text-white">
             Vision in {division.name}
           </h3>
-          <p className="text-sm sm:text-base text-emerald-100 leading-relaxed max-w-2xl mx-auto">
+          <p className="text-sm sm:text-base text-green-100 leading-relaxed max-w-2xl mx-auto">
             {division.vision}
           </p>
         </div>

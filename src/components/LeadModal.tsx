@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { X, CheckCircle2, Phone, Download, Send, Building } from 'lucide-react';
 import { PROJECTS } from '../data/mockData';
 
@@ -22,6 +22,13 @@ export const LeadModal: React.FC<LeadModalProps> = ({
   const [message, setMessage] = useState('');
   const [captchaVerified, setCaptchaVerified] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+
+  useEffect(() => {
+    if (isOpen) {
+      setProject(defaultProject || PROJECTS[0].name);
+      setSubmitted(false);
+    }
+  }, [defaultProject, isOpen]);
 
   if (!isOpen) return null;
 
@@ -75,7 +82,7 @@ export const LeadModal: React.FC<LeadModalProps> = ({
         <div className="p-6">
           {submitted ? (
             <div className="text-center py-8 space-y-4">
-              <div className="w-16 h-16 rounded-full bg-green-100 dark:bg-emerald-950/60 text-green-600 flex items-center justify-center mx-auto">
+              <div className="w-16 h-16 rounded-full bg-green-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center mx-auto">
                 <CheckCircle2 className="w-10 h-10" />
               </div>
               <h4 className="text-xl font-bold font-heading text-neutral-900 dark:text-white">
@@ -199,7 +206,7 @@ export const LeadModal: React.FC<LeadModalProps> = ({
                 <div className="flex items-center gap-3">
                   <div className={`w-6 h-6 rounded border flex items-center justify-center transition-colors ${
                     captchaVerified 
-                      ? 'bg-emerald-600 border-green-600 text-white' 
+                      ? 'bg-green-600 border-green-600 text-white' 
                       : 'border-neutral-400 bg-white dark:bg-neutral-700'
                   }`}>
                     {captchaVerified && <CheckCircle2 className="w-4 h-4" />}

@@ -14,7 +14,10 @@ import {
   Hotel,
   LandPlot,
   Briefcase,
-  PieChart
+  PieChart,
+  Star,
+  Quote,
+  CheckCircle2
 } from 'lucide-react';
 import { PageView } from '../types';
 import { PROJECTS, DIVISIONS } from '../data/mockData';
@@ -28,7 +31,7 @@ interface HomeViewProps {
 const HERO_SLIDES = [
   {
     id: 'purbachal',
-    image: '/assets/images/nature.jpg',
+    image: '/assets/images/purbachal_hero.jpg',
     tag: '1,300 Bigha Master Plan · Purbachal',
     title: 'Purbachal Aasceend Town',
     subtitle: 'Where Modern Living Meets Nature’s Serenity',
@@ -38,7 +41,7 @@ const HERO_SLIDES = [
     id: 'eastern',
     image: '/assets/images/nature2.jpg',
     tag: '700 Bigha Residential Oasis · East Dhaka',
-    title: 'Signature Bay Hotel',
+    title: 'Aasceend Eastern Town',
     subtitle: 'A Master-Planned Community of Contemporary Living',
     projectId: 'aasceend-eastern-town'
   },
@@ -52,7 +55,7 @@ const HERO_SLIDES = [
   },
   {
     id: 'river-view',
-    image: '/assets/images/cover2.png',
+    image: '/assets/images/cover2.jpg',
     tag: '12 Mins from National Parliament · Waterfront',
     title: 'Aasceend River View Town',
     subtitle: 'Live Close To Nature, Stay Close To The City',
@@ -60,38 +63,60 @@ const HERO_SLIDES = [
   },
   {
     id: 'hospitality',
-    image: '/assets/images/nature5.jpeg',
+    image: '/assets/images/soa.jpg',
     tag: '5-Star Luxury Coastal Destination',
-    title: 'Soa Resort ',
+    title: 'Soa Resort',
     subtitle: 'Share-Based Ownership & Guaranteed Annual Dividend Growth',
-    projectId: 'signature-bay-hotel'
+    projectId: 'chhoya-soa-resort'
   }
 ];
 
-const BUSINESS_SECTORS = [
+interface BusinessSector {
+  id: string;
+  divisionId: string;
+  name: string;
+  titleLines: string[];
+  concernName: string;
+  concerns?: { name: string; divisionId?: string; projectId?: string }[];
+  image: string;
+}
+
+const BUSINESS_SECTORS: BusinessSector[] = [
   {
     id: 'real-estate',
     divisionId: 'real-estate',
-    name: 'Real Estate & Infrastructure',
-    titleLines: ['REAL ESTATE &', 'INFRASTRUCTURE'],
+    name: 'Real Estate',
+    titleLines: ['REAL ESTATE'],
     concernName: 'AASCEEND PROPERTY DEVELOPMENT LIMITED',
-    image: '/assets/sectors/real_estate.jpg'
+    concerns: [
+      { name: 'Aasceend Property Development Limited', divisionId: 'real-estate' },
+      { name: 'Aasceend Town Development Limited', divisionId: 'town-development' },
+      { name: 'Aasceend Holdings Limited', divisionId: 'holdings' },
+      { name: 'AG Six Point Limited', divisionId: 'ag-six-point' },
+    ],
+    image: '/assets/sectors/property_development.jpg'
   },
   {
-    id: 'it-technology',
-    divisionId: 'it-technology',
-    name: 'Technology & IT Solutions',
-    titleLines: ['TECHNOLOGY & IT', 'SOLUTIONS'],
-    concernName: 'AASCEEND SYSTEMS LIMITED',
-    image: '/assets/sectors/it_solutions.jpg'
+    id: 'hotels-resorts',
+    divisionId: 'hotel-resort',
+    name: 'Hotels & Resorts',
+    titleLines: ['HOTELS & RESORTS'],
+    concernName: 'AASCEEND HOTELS & RESORTS LIMITED',
+    concerns: [
+      { name: 'Aasceend Hotels & Resorts Limited', divisionId: 'hotel-resort' },
+    ],
+    image: '/assets/sectors/hotels_resorts.jpg'
   },
   {
     id: 'education',
     divisionId: 'education',
-    name: 'Education & Consultancy',
-    titleLines: ['EDUCATION &', 'CONSULTANCY'],
+    name: 'Global Education',
+    titleLines: ['GLOBAL EDUCATION'],
     concernName: 'AASCEEND GLOBAL EDUCATION & CONSULTANCY LIMITED',
-    image: '/assets/sectors/education.jpg'
+    concerns: [
+      { name: 'Aasceend Global Education & Consultancy Limited', divisionId: 'education' },
+    ],
+    image: '/assets/sectors/global_education_featured.jpg'
   },
   {
     id: 'agro-fisheries',
@@ -99,39 +124,66 @@ const BUSINESS_SECTORS = [
     name: 'Agro & Fisheries',
     titleLines: ['AGRO & FISHERIES'],
     concernName: 'AASCEEND AGRO & FISHERIES LIMITED',
+    concerns: [
+      { name: 'Aasceend Agro & Fisheries Limited', divisionId: 'agro-fisheries' },
+    ],
     image: '/assets/sectors/agro_fisheries.jpg'
   },
   {
     id: 'garments',
     divisionId: 'garments',
-    name: 'Garments & Textiles',
-    titleLines: ['GARMENTS &', 'TEXTILES'],
+    name: 'Garments & Textile',
+    titleLines: ['GARMENTS & TEXTILE'],
     concernName: 'AASCEEND GARMENTS LIMITED',
+    concerns: [
+      { name: 'Aasceend Garments Limited', divisionId: 'garments' },
+    ],
     image: '/assets/sectors/garments.jpg'
+  },
+  {
+    id: 'it-technology',
+    divisionId: 'it-technology',
+    name: 'Information Technology',
+    titleLines: ['INFORMATION', 'TECHNOLOGY'],
+    concernName: 'AASCEEND SYSTEMS LIMITED',
+    concerns: [
+      { name: 'Aasceend Systems Limited', divisionId: 'it-technology' },
+    ],
+    image: '/assets/sectors/it_solutions.jpg'
+  },
+  {
+    id: 'foundation',
+    divisionId: 'foundation',
+    name: 'Foundation',
+    titleLines: ['FOUNDATION'],
+    concernName: 'AASCEEND FOUNDATION',
+    concerns: [
+      { name: 'Aasceend Foundation', divisionId: 'foundation' },
+    ],
+    image: '/assets/sectors/social_impact.jpg'
   },
   {
     id: 'logistics',
     divisionId: 'logistics',
-    name: 'Logistics & Supply Chain',
-    titleLines: ['LOGISTICS & SUPPLY', 'CHAIN'],
+    name: 'Logistics',
+    titleLines: ['LOGISTICS'],
     concernName: 'AASCEEND LOGISTICS LIMITED',
+    concerns: [
+      { name: 'Aasceend Logistics Limited', divisionId: 'logistics' },
+    ],
     image: '/assets/sectors/logistics.jpg'
   },
   {
     id: 'media',
     divisionId: 'media',
-    name: 'Media & Communications',
-    titleLines: ['MEDIA &', 'COMMUNICATIONS'],
+    name: 'Media',
+    titleLines: ['MEDIA'],
     concernName: 'AASCEEND MEDIA LIMITED',
+    concerns: [
+      { name: 'Aasceend Media Limited', divisionId: 'media' },
+      { name: 'AG Media & Communications Limited', divisionId: 'ag-media-communications' },
+    ],
     image: '/assets/sectors/media.jpg'
-  },
-  {
-    id: 'foundation',
-    divisionId: 'foundation',
-    name: 'Social Impact (CSR) - Aasceend Group',
-    titleLines: ['SOCIAL IMPACT', '(CSR) - AASCEEND', 'GROUP'],
-    concernName: 'AASCEEND FOUNDATION',
-    image: '/assets/sectors/social_impact.jpg'
   }
 ];
 
@@ -165,6 +217,76 @@ const TRUST_PILLARS = [
     icon: TrendingUp,
     title: 'Growing Development Portfolio',
     description: 'A diversified collection of residential townships, resort retreats, and commercial hospitality shaping future destinations.'
+  }
+];
+
+interface Testimonial {
+  id: string;
+  name: string;
+  role: string;
+  project: string;
+  rating: number;
+  avatar: string;
+  initials: string;
+  comment: string;
+  date: string;
+}
+
+const CLIENT_TESTIMONIALS: Testimonial[] = [
+  {
+    id: '1',
+    name: 'Engr. Md. Rafiqul Islam',
+    role: 'Plot Owner',
+    project: 'Purbachal  Town',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=160&auto=format&fit=crop&q=80',
+    initials: 'RI',
+    comment: "Investing in Purbachal Aasceend Town has been one of the wisest decisions for my family's future. The legal transparency, timely land registration, and well-engineered layout set a high standard in Bangladesh's real estate sector. The corporate team at Baridhara DOHS was exceptionally supportive throughout.",
+    date: 'October 2024'
+  },
+  {
+    id: '2',
+    name: 'Dr. Farhana Yasmin',
+    role: 'Resident & Investor',
+    project: ' Green Town',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=160&auto=format&fit=crop&q=80',
+    initials: 'FY',
+    comment: 'What truly impressed me about Aasceend Green Town is their dedication to sustainable urban living and ample open green spaces. Clear mutation papers and genuine developer accountability gave us complete peace of mind. Aasceend Group truly honors their commitment.',
+    date: 'August 2024'
+  },
+  {
+    id: '3',
+    name: 'Tanvir Ahmed Chowdhury',
+    role: 'Managing Director, Apex Logistics Ltd.',
+    project: 'Corporate Logistics Partner',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=160&auto=format&fit=crop&q=80',
+    initials: 'TC',
+    comment: 'Our long-term collaboration with Aasceend Group across logistics and system solutions has been seamless. Their visionary leadership, strict adherence to deadlines, and strong corporate ethics make them an exceptional conglomerate partner in Bangladesh.',
+    date: 'November 2024'
+  },
+  {
+    id: '4',
+    name: 'Kazi Shamsul Alam',
+    role: 'Club Member & Guest',
+    project: 'EDEN Paradise Resort',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=160&auto=format&fit=crop&q=80',
+    initials: 'KA',
+    comment: 'The architectural elegance and tranquil ambiance at EDEN Paradise Resort are world-class. From premier hospitality to scenic natural surroundings, Aasceend Group has built a retreat that truly redefines luxury tourism and resort living in Bangladesh.',
+    date: 'December 2024'
+  },
+  {
+    id: '5',
+    name: 'Syed Nazmul Huda',
+    role: 'Commercial Landowner',
+    project: ' Eastern Town',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=160&auto=format&fit=crop&q=80',
+    initials: 'SH',
+    comment: "Aasceend Group's long-term master planning and engineering rigor are remarkable. Their head office provided seamless end-to-end guidance, answering every query with total transparency. Highly recommended for genuine, hassle-free real estate investment.",
+    date: 'January 2025'
   }
 ];
 
@@ -228,6 +350,44 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
   // Real Estate Carousel State
   const [currentSlide, setCurrentSlide] = useState(0);
 
+  // Testimonial Carousel State (5 client reviews)
+  const [activeTestimonial, setActiveTestimonial] = useState(0);
+  const [isTestimonialHovered, setIsTestimonialHovered] = useState(false);
+  const [testimonialVisibleCount, setTestimonialVisibleCount] = useState(3);
+
+  useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth < 640) {
+        setTestimonialVisibleCount(1);
+      } else if (window.innerWidth < 1024) {
+        setTestimonialVisibleCount(2);
+      } else {
+        setTestimonialVisibleCount(3);
+      }
+    };
+    handleResize();
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
+
+  const maxTestimonialIndex = Math.max(0, CLIENT_TESTIMONIALS.length - testimonialVisibleCount);
+
+  useEffect(() => {
+    if (isTestimonialHovered) return;
+    const timer = setInterval(() => {
+      setActiveTestimonial((prev) => (prev >= maxTestimonialIndex ? 0 : prev + 1));
+    }, 5500);
+    return () => clearInterval(timer);
+  }, [isTestimonialHovered, maxTestimonialIndex]);
+
+  const handleNextTestimonial = () => {
+    setActiveTestimonial((prev) => (prev >= maxTestimonialIndex ? 0 : prev + 1));
+  };
+
+  const handlePrevTestimonial = () => {
+    setActiveTestimonial((prev) => (prev <= 0 ? maxTestimonialIndex : prev - 1));
+  };
+
   // Auto-play carousel timer (advances every 5 seconds)
 
   useEffect(() => {
@@ -236,6 +396,13 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
     }, 5000);
     return () => clearInterval(timer);
   }, []);
+
+  // Preload the next hero slide image so carousel transitions are instant
+  useEffect(() => {
+    const nextIdx = (currentSlide + 1) % HERO_SLIDES.length;
+    const img = new Image();
+    img.src = HERO_SLIDES[nextIdx].image;
+  }, [currentSlide]);
 
   const handleNextSlide = () => {
     setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length);
@@ -248,6 +415,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
   // Project Category Filter
 
   const [projectFilter, setProjectFilter] = useState<'all' | 'township' | 'hospitality'>('all');
+  const [activeSectorHover, setActiveSectorHover] = useState<string | null>(null);
 
   const FEATURED_PROJECT_ORDER = [
     'purbachal-aasceend-town',
@@ -256,12 +424,12 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
     'aasceend-river-view-town',
     'aasceend-town',
     'ag-dhaka-town',
-    'aasceend-commercial-tower',
+    'ag-six-point-town',
     'eden-paradise-resort',
     'aasceend-riviera-resort',
     'signature-bay-hotel',
     'soa-resort',
-    'aasceend-eco-resort'
+    'ag-six-point-resort'
   ];
 
   const filteredProjects = PROJECTS
@@ -304,10 +472,9 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
       
       {/* 1. HERO SECTION WITH RUNNING REAL ESTATE CAROUSEL */}
     
-<section id="hero-section" className="relative min-h-[90vh] flex items-center pt-24 pb-16 overflow-hidden">
+<section id="hero-section" className="relative min-h-[75vh] sm:min-h-[85vh] lg:min-h-screen flex items-center pt-24 pb-16 lg:pb-24 overflow-hidden">
         
   {/* Carousel Background Images with Smooth Crossfade */}
-  
   <div className="absolute inset-0 z-0">
     <AnimatePresence mode="sync">
       <motion.div
@@ -321,77 +488,49 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
         <img
           src={HERO_SLIDES[currentSlide].image}
           alt={HERO_SLIDES[currentSlide].title}
-          className="w-full h-full object-cover object-center opacity-100"
+          fetchPriority={currentSlide === 0 ? 'high' : 'auto'}
+          decoding="async"
+          className="w-full h-full object-cover object-center"
         />
       </motion.div>
     </AnimatePresence>
   </div>
 
   <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-    <div className="max-w-3xl space-y-6 text-white text-left">
+    <div className="max-w-3xl text-white text-left">
       <motion.div 
         initial={{ opacity: 0, x: -30 }}
         animate={{ opacity: 1, x: 0 }}
         transition={{ duration: 0.8, ease: 'easeOut' }}
         className="space-y-6"
       >
-        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold font-heading tracking-tight text-white leading-tight drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)]">
+        <h1
+          style={{ textShadow: '0 2px 12px rgba(0, 0, 0, 0.85), 0 4px 24px rgba(0, 0, 0, 0.5)' }}
+          className="text-[2.65rem] sm:text-6xl lg:text-7xl font-extrabold font-heading tracking-tight text-white leading-[1.08]"
+        >
           Aasceend Group
         </h1>
 
-        <div className="text-2xl sm:text-3xl font-medium font-heading text-white leading-snug drop-shadow-[0_2px_6px_rgba(0,0,0,0.5)]">
+        <div
+          style={{ textShadow: '0 2px 10px rgba(0, 0, 0, 0.85), 0 4px 18px rgba(0, 0, 0, 0.45)' }}
+          className="text-2xl sm:text-3xl lg:text-4xl font-semibold font-heading text-white leading-snug"
+        >
           Your Dreams, Our Commitment.
         </div>
 
         <div className="flex flex-wrap items-center gap-4 pt-1">
           <button
             onClick={() => onNavigate({ type: 'project', projectId: HERO_SLIDES[currentSlide].projectId })}
-            className="bg-green-700 hover:bg-green-700 text-white font-bold px-6 py-3.5 rounded-xl shadow-lg shadow-emerald-600/30 flex items-center gap-2 transition-all hover:scale-105 active:scale-95 cursor-pointer"
+            className="bg-[#006838] hover:bg-[#00552e] text-white text-base sm:text-lg font-bold px-7 py-4 rounded-xl shadow-lg shadow-black/40 flex items-center gap-2.5 transition-all hover:scale-105 active:scale-95 cursor-pointer"
           >
-            <span> {HERO_SLIDES[currentSlide].title}</span>
-            <ArrowRight className="w-4 h-4" />
+            <span>{HERO_SLIDES[currentSlide].title}</span>
+            <ArrowRight className="w-5 h-5" />
           </button>
-
-         {/* <button
-            onClick={() => onNavigate({ type: 'about' })}
-            className="bg-white/10 hover:bg-white/20 text-white border border-white/25 font-semibold px-6 py-3.5 rounded-xl backdrop-blur-md transition-colors cursor-pointer"
-          >
-            About Our Vision
-          </button> */}
-        </div>
-
-        {/* Quick Trust Highlights */}
-        <div className="grid grid-cols-3 gap-3 sm:gap-6 pt-6 border-t border-white/10 max-w-sm">
-          {/* <div>
-            <div className="text-xl sm:text-3xl font-bold font-mono text-emerald-400">1300+</div>
-            <div className="text-[10px] sm:text-xs text-neutral-300 mt-0.5">Bigha Purbachal</div>
-          </div> */}
-          {/* <div>
-            <div className="text-xl sm:text-3xl font-bold font-mono text-emerald-400">100%</div>
-            <div className="text-[10px] sm:text-xs text-neutral-300 mt-0.5">Legal Title</div>
-          </div> */}
-          {/* <div>
-            <div className="text-xl sm:text-3xl font-bold font-mono text-emerald-400">480+</div>
-            <div className="text-[10px] sm:text-xs text-neutral-300 mt-0.5">Experts</div>
-          </div> */}
         </div>
 
         {/* Minimal Bottom Slide Indicators */}
         <div className="pt-4 flex items-center justify-between max-w-xl">
-          {/* <div className="flex items-center gap-2">
-            {HERO_SLIDES.map((_, idx) => (
-              <button
-                key={idx}
-                onClick={() => setCurrentSlide(idx)}
-                aria-label={`Go to slide ${idx + 1}`}
-                className={`h-1.5 rounded-full transition-all cursor-pointer ${
-                  currentSlide === idx ? 'w-8 bg-emerald-400' : 'w-2 bg-white/40 hover:bg-white/70'
-                }`}
-              />
-            ))}
-          </div> */}
-
-           <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2">
             <button
               onClick={handlePrevSlide}
               aria-label="Previous Slide"
@@ -418,7 +557,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
       
 
 
-<section className="bg-neutral-100/80 dark:bg-neutral-900/50 py-16 lg:py-20 border-y border-neutral-200 dark:border-neutral-800 overflow-hidden">
+<section className="bg-neutral-100/80 dark:bg-neutral-900/50 py-16 lg:py-20 border-y border-neutral-200 dark:border-neutral-800">
   <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
     {/* Section Header */}
@@ -428,7 +567,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
           FEATURED PROJECTS
         </h2>
 
-        <p className="text-sm text-green-950/80 dark:text-green-100/80 mt-2 max-w-2xl leading-relaxed">
+        <p className="text-sm text-green-950/80 dark:text-emerald-100/80 mt-2 max-w-2xl leading-relaxed">
           Modern master-planned residential townships, scenic riverfront
           communities, and luxury 5-star hotel and resort destinations
           across prime corridors in Bangladesh.
@@ -440,10 +579,10 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
 
         <button
           onClick={() => setProjectFilter("all")}
-          className={`px-4 py-2 rounded-lg font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
+          className={`px-3 sm:px-4 py-1.5 sm:py-2 rounded-lg font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
             projectFilter === "all"
-              ? "bg-[#0a502f] text-white shadow-sm"
-              : "text-green-900 dark:text-green-200 hover:text-[#125e3a] hover:bg-emerald-50 dark:hover:bg-neutral-700"
+              ? "bg-[#006838] text-white shadow-sm"
+              : "text-green-900 dark:text-green-200 hover:text-[#006838] hover:bg-green-50 dark:hover:bg-neutral-700"
           }`}
         >
           <span>All Projects</span>
@@ -458,10 +597,10 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
 
         <button
           onClick={() => setProjectFilter("township")}
-          className={`px-4 py-2 rounded-lg font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
+          className={`px-3 sm:px-4 py-1.5 sm:py-2 rounded-lg font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
             projectFilter === "township"
               ? "bg-[#006838] text-white shadow-sm"
-              : "text-green-900 dark:text-green-200 hover:text-[#1a412f] hover:bg-green-50 dark:hover:bg-neutral-700"
+              : "text-green-900 dark:text-green-200 hover:text-[#006838] hover:bg-emerald-50 dark:hover:bg-neutral-700"
           }`}
         >
           <span>Townships</span>
@@ -476,10 +615,10 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
 
         <button
           onClick={() => setProjectFilter("hospitality")}
-          className={`px-4 py-2 rounded-lg font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
+          className={`px-3 sm:px-4 py-1.5 sm:py-2 rounded-lg font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
             projectFilter === "hospitality"
-              ? "bg-[#16613e] text-white shadow-sm"
-              : "text-green-900 dark:text-green-200 hover:text-[#115c39] hover:bg-green-50 dark:hover:bg-neutral-700"
+              ? "bg-[#006838] text-white shadow-sm"
+              : "text-green-900 dark:text-green-200 hover:text-[#006838] hover:bg-emerald-50 dark:hover:bg-neutral-700"
           }`}
         >
           <span>Resorts & Hotels</span>
@@ -505,38 +644,35 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}
-        transition={{ duration: 0.25 }}
-        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
+        transition={{ duration: 0.35, ease: "easeOut" }}
+        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
       >
         {filteredProjects.map((proj, idx) => {
-          const mod = idx % 3;
-          // mod 0: left (-70px), mod 1: bottom (70px), mod 2: right (70px)
-          const initialX = mod === 0 ? -70 : mod === 2 ? 70 : 0;
-          const initialY = mod === 1 ? 70 : 0;
-
           return (
             <motion.div
               key={proj.id}
-              initial={{ opacity: 0, x: initialX, y: initialY }}
-              whileInView={{ opacity: 1, x: 0, y: 0 }}
-              viewport={{ once: true, amount: 0.15 }}
-              transition={{
-                duration: 0.65,
-                ease: [0.22, 1, 0.36, 1],
-                delay: (idx % 3) * 0.1
+              initial={{ opacity: 0, y: 80 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.1 }}
+              whileHover={{
+                y: -8,
+                transition: { duration: 0.3, ease: "easeOut" }
               }}
-              whileHover={{ y: -6, transition: { duration: 0.25, ease: "easeOut" } }}
+              transition={{
+                duration: 0.9,
+                delay: (idx % 3) * 0.18,
+                ease: [0.16, 1, 0.3, 1]
+              }}
               onClick={() =>
                 onNavigate({ type: "project", projectId: proj.id })
               }
               className="
+                relative
                 bg-white dark:bg-neutral-900
                 rounded-2xl overflow-hidden
-                border border-green-600/30
-                hover:border-[#0f7043]
-                shadow-sm hover:shadow-xl
-                hover:shadow-emerald-950/10
-                transition-colors duration-300
+                shadow-sm hover:shadow-2xl
+                hover:shadow-emerald-950/15
+                transition-shadow duration-500
                 cursor-pointer group
                 flex flex-col
               "
@@ -548,13 +684,18 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
                   src={proj.heroImage}
                   alt={proj.name}
                   loading="lazy"
+                  decoding="async"
                   className="
                     w-full h-full object-cover
-                    group-hover:scale-105
-                    transition-transform duration-500 ease-out
+                    group-hover:scale-110
+                    transition-transform duration-700 ease-out
                   "
                 />
+                <div className="absolute inset-0 bg-linear-to-t from-black/25 via-transparent to-transparent opacity-70 group-hover:opacity-20 transition-opacity duration-500 pointer-events-none" />
               </div>
+
+              {/* Subtle Bottom Green Accent Line on Hover */}
+              <div className="h-0.75 w-full bg-linear-to-r from-green-500 via-[#006838] to-green-400 scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-500 ease-out" />
 
               {/* Logo & Project Name */}
               <div className="
@@ -599,7 +740,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
                       w-full
                       font-extrabold
                       font-heading
-                      text-[#143123]
+                      text-[#074b31]
                       dark:text-green-400
                       tracking-tight
                       text-center
@@ -635,7 +776,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
           
           {/* Section Header */}
           <div className="text-center max-w-3xl mx-auto mb-12 lg:mb-16">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-heading text-[#006838] dark:text-green-400 tracking-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-5xl font-extrabold font-heading text-[#0a6139] dark:text-green-400 tracking-tight">
               Building Trust Through Planning, Transparency, And Vision
             </h2>
             <div className="w-20 h-1 mx-auto mt-4 rounded-full text-white" />
@@ -664,10 +805,10 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
                   <div className="absolute right-3.5 top-8 bottom-8 w-[3.5px] rounded-full bg-green-600/30 group-hover:bg-[#006838] dark:group-hover:bg-green-400 transition-colors duration-300" />
 
                   <div className="relative z-10">
-                    <div className="w-12 h-12 rounded-xl bg-green-600/10 border border-green-600/25 backdrop-blur-sm text-[#006838] dark:text-green-400 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:bg-[#035e33] group-hover:text-white group-hover:border-[#074629dc] transition-all duration-300">
+                    <div className="w-12 h-12 rounded-xl bg-green-600/10 border border-green-600/25 backdrop-blur-sm text-[#0a7c30] dark:text-green-400 flex items-center justify-center mb-5 group-hover:scale-110 group-hover:bg-[#035e33] group-hover:text-white group-hover:border-[#074629dc] transition-all duration-300">
                       <IconComponent className="w-6 h-6" />
                     </div>
-                    <h3 className="text-lg font-bold font-heading text-neutral-900 dark:text-white group-hover:text-[#085833] dark:group-hover:text-green-400 transition-colors mb-2.5">
+                    <h3 className="text-lg font-bold font-heading text-neutral-900 dark:text-white group-hover:text-[#1e8809] dark:group-hover:text-green-400 transition-colors mb-2.5">
                       {pillar.title}
                     </h3>
                     <p className="text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed pr-3">
@@ -695,38 +836,40 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
           <img 
             src="/assets/images/at_a_glance_bg.jpg" 
             alt="Aasceend Group At A Glance" 
+            loading="lazy"
+            decoding="async"
             className="absolute inset-0 w-full h-full object-cover object-center"
           />
 
           {/* Contrast & Vignette Overlay - Lightweight so background image remains vibrant and visible */}
-          <div className="absolute inset-0 bg-linear-to-r from-black/20 via-black/5 to-black/25 pointer-events-none" />
+          <div className="absolute inset-0 bg-black/35 sm:bg-linear-to-r sm:from-black/20 sm:via-black/5 sm:to-black/25 pointer-events-none" />
 
           {/* Banner Content Container */}
-          <div className="relative z-10 w-full px-6 sm:px-10 md:px-12 lg:px-16 py-10 sm:py-12 lg:py-14">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-6 items-center">
+          <div className="relative z-10 w-full px-5 sm:px-10 md:px-12 lg:px-14 py-8 sm:py-12 lg:py-14">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-6 items-center">
               
               {/* Left Column: Title "AT A GLANCE" in vibrant Yellow */}
-              <div className="lg:col-span-4 xl:col-span-4 flex items-center lg:pl-2 xl:pl-6">
+              <div className="lg:col-span-4 xl:col-span-4 flex items-center lg:pl-2 xl:pl-4">
                 <h2 className="text-3xl sm:text-4xl md:text-5xl xl:text-4xl font-black italic uppercase tracking-wider text-[#FFE500] drop-shadow-[0_2px_8px_rgba(0,0,0,0.85)] drop-shadow-[0_0_24px_rgba(255,229,0,0.6)]">
                   AT A GLANCE
                 </h2>
               </div>
 
-              {/* Right Column: 6 Stats Grid (2 Columns x 3 Rows) - Shifted further right */}
-              <div className="lg:col-span-8 xl:col-span-8 flex justify-end lg:pl-8 xl:pl-16">
-                <div className="w-full max-w-md sm:max-w-lg lg:max-w-lg lg:ml-auto lg:translate-x-3 xl:translate-x-6 grid grid-cols-1 sm:grid-cols-2 gap-y-6 sm:gap-y-7 lg:gap-y-8 gap-x-6 sm:gap-x-8 lg:gap-x-12">
+              {/* Right Column: 6 Stats Grid (2 Columns x 3 Rows) */}
+              <div className="lg:col-span-8 xl:col-span-8 flex justify-start lg:justify-end lg:pl-6 xl:pl-12">
+                <div className="w-full max-w-xl lg:max-w-lg lg:ml-auto grid grid-cols-2 gap-y-6 sm:gap-y-7 lg:gap-y-8 gap-x-4 sm:gap-x-8 lg:gap-x-10">
                   
                   {/* 1. Active Concerns */}
                   <div className="flex items-start gap-3 sm:gap-3.5">
                     <div className="w-8 sm:w-9 h-8 sm:h-9 shrink-0 flex items-center justify-center pt-0.5 text-[#FFE500]">
                       <Briefcase 
-                        className="w-7 h-7 sm:w-8 sm:h-8 object-contain drop-shadow-[0_2px_6px_rgba(0,0,0,0.7)] drop-shadow-[0_0_10px_rgba(255,229,0,0.45)]" 
+                        className="w-7 h-7 sm:w-8 sm:h-8 object-contain drop-shadow-[0_0_10px_rgba(255,229,0,0.45)] drop-shadow-[0_0_10px_rgba(255,229,0,0.45)]" 
                         strokeWidth={2.2} 
                       />
                     </div>
                     <div>
                       <div className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-none mb-1 drop-shadow-[0_2px_5px_rgba(0,0,0,0.85)]">
-                        <StatCounter value={12} suffix="+" trigger={isAtAGlanceInView} duration={1.8} />
+                        <StatCounter value={14} trigger={isAtAGlanceInView} duration={1.8} />
                       </div>
                       <div className="text-[11px] sm:text-xs font-bold text-white tracking-wider uppercase drop-shadow-[0_1px_3px_rgba(0,0,0,0.9)]">
                         ACTIVE CONCERNS
@@ -762,7 +905,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
                     </div>
                     <div>
                       <div className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-none mb-1 drop-shadow-[0_2px_5px_rgba(0,0,0,0.85)]">
-                        <StatCounter value={8} suffix="+" padZero={true} trigger={isAtAGlanceInView} duration={1.8} />
+                        <StatCounter value={9} padZero={true} trigger={isAtAGlanceInView} duration={1.8} />
                       </div>
                       <div className="text-[11px] sm:text-xs font-bold text-white tracking-wider uppercase drop-shadow-[0_1px_3px_rgba(0,0,0,0.9)]">
                         SECTORS
@@ -780,7 +923,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
                     </div>
                     <div>
                       <div className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-none mb-1 drop-shadow-[0_2px_5px_rgba(0,0,0,0.85)]">
-                        <StatCounter value={8} padZero={true} trigger={isAtAGlanceInView} duration={1.8} />
+                        <StatCounter value={7} padZero={true} trigger={isAtAGlanceInView} duration={1.8} />
                       </div>
                       <div className="text-[11px] sm:text-xs font-bold text-white tracking-wider uppercase drop-shadow-[0_1px_3px_rgba(0,0,0,0.9)]">
                         LAND PROJECTS
@@ -836,65 +979,319 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
         {/* Section Header Matching Other Sections */}
         <div className="text-center mb-8 sm:mb-10">
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-heading text-[#006838] dark:text-green-400 uppercase tracking-wider">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-heading text-[#07681c] dark:text-green-400 uppercase tracking-wider">
             Our Business Sectors
           </h2>
           <div className="w-12 h-1 bg-[#ffffff] mx-auto mt-2.5 rounded-full" />
         </div>
 
-        {/* 8-Card Flush Grid (2 rows x 4 columns) */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 gap-[2px] bg-neutral-200/80 dark:bg-neutral-800 rounded-2xl overflow-hidden shadow-xl border border-neutral-200 dark:border-neutral-800">
-          {BUSINESS_SECTORS.map((sector) => (
-            <div
-              key={sector.id}
-              onClick={() => onNavigate({ type: 'division', divisionId: sector.divisionId })}
-              className="group relative h-80 sm:h-96 md:h-[420px] lg:h-[450px] overflow-hidden cursor-pointer select-none"
-            >
-              {/* Background Image */}
-              <img
-                src={sector.image}
-                alt={sector.name}
-                loading="lazy"
-                className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-              />
+        {/* 9-Card Flush Grid (3 rows x 3 columns on md+) */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-0.5 bg-neutral-200/80 dark:bg-neutral-800 rounded-2xl overflow-hidden shadow-xl border border-neutral-200 dark:border-neutral-800">
+          {BUSINESS_SECTORS.map((sector, idx) => {
+            const isHovered = activeSectorHover === sector.id;
+            return (
+              <div
+                key={sector.id}
+                onMouseEnter={() => setActiveSectorHover(sector.id)}
+                onMouseLeave={() => setActiveSectorHover(null)}
+                onPointerEnter={() => setActiveSectorHover(sector.id)}
+                onPointerLeave={() => setActiveSectorHover(null)}
+                onTouchStart={() => {
+                  setActiveSectorHover(sector.id);
+                }}
+                onClick={() => {
+                  if (sector.id === 'real-estate') {
+                    onNavigate({ type: 'sector', sectorId: 'real-estate' });
+                  } else if (sector.id === 'hotels-resorts') {
+                    onNavigate({ type: 'sector', sectorId: 'hotels-resorts' });
+                  } else {
+                    onNavigate({ type: 'division', divisionId: sector.divisionId });
+                  }
+                }}
+                className={`group relative h-60 sm:h-72 md:h-88 lg:h-105 overflow-hidden cursor-pointer select-text ${
+                  idx === 8 ? 'sm:col-span-2 md:col-span-1' : ''
+                }`}
+              >
+                {/* Background Image */}
+                <img
+                  src={sector.image}
+                  alt={sector.name}
+                  loading="lazy"
+                  decoding="async"
+                  className={`w-full h-full object-cover transition-transform duration-700 ease-out ${
+                    isHovered ? 'scale-105' : 'group-hover:scale-105'
+                  }`}
+                />
 
-              {/* Base Top Dark Gradient */}
-              <div className="absolute inset-0 bg-gradient-to-b from-black/85 via-black/25 to-black/40 pointer-events-none" />
+                {/* Subtle Soft Top Gradient only behind text for crystal-clear readability without darkening the image */}
+                <div className="absolute inset-x-0 top-0 h-32 bg-linear-to-b from-black/50 via-black/15 to-transparent pointer-events-none" />
 
-              {/* Hover Green Overlay */}
-              <div className="absolute inset-0 bg-[#006838]/70 opacity-0 group-hover:opacity-100 group-active:opacity-100 transition-opacity duration-400 pointer-events-none" />
+                {/* Hover Green Overlay */}
+                <div className={`absolute inset-0 bg-[#006838]/85 transition-opacity duration-300 pointer-events-none ${
+                  isHovered ? 'opacity-100' : 'opacity-0 group-hover:opacity-100 group-active:opacity-100'
+                }`} />
 
-              {/* Card Content at Top */}
-              <div className="absolute inset-x-0 top-0 p-4 sm:p-5 lg:p-6 flex flex-col items-start z-10 text-left">
-                {/* Sector Title */}
-                <h3 className="text-xs sm:text-sm lg:text-[14px] xl:text-[15px] font-bold font-heading text-white uppercase leading-tight tracking-wide drop-shadow-md">
-                  {sector.titleLines.map((line, idx) => (
-                    <React.Fragment key={idx}>
-                      {line}
-                      {idx < sector.titleLines.length - 1 && <br />}
-                    </React.Fragment>
-                  ))}
-                </h3>
+                {/* Card Content at Top */}
+                <div className="absolute inset-x-0 top-0 p-4 sm:p-5 lg:p-6 flex flex-col items-start z-10 text-left">
+                  {/* Sector Title */}
+                  <h3 className="text-xs sm:text-sm lg:text-[14px] xl:text-[15px] font-bold font-heading text-white uppercase leading-tight tracking-wide drop-shadow-[0_2px_5px_rgba(0,0,0,0.95)] drop-shadow-[0_1px_2px_rgba(0,0,0,0.9)]">
+                    {sector.titleLines.map((line, idx) => (
+                      <React.Fragment key={idx}>
+                        {line}
+                        {idx < sector.titleLines.length - 1 && <br />}
+                      </React.Fragment>
+                    ))}
+                  </h3>
 
-                {/* Animated Divider Line (expands from left to right) */}
-                <div className="w-16 sm:w-20 h-[2.5px] bg-white rounded-full my-2.5 sm:my-3 origin-left transform scale-x-0 group-hover:scale-x-100 group-active:scale-x-100 transition-transform duration-500 ease-out" />
+                  {/* Animated Divider Line (expands from left to right) */}
+                  <div className={`w-16 sm:w-20 h-[2.5px] bg-white rounded-full my-2.5 sm:my-3 origin-left transition-transform duration-500 ease-out shadow-[0_1px_4px_rgba(0,0,0,0.8)] ${
+                    isHovered ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100 group-active:scale-x-100'
+                  }`} />
 
-                {/* Animated Subsidiary / Concern Name */}
-                <p className="text-[10px] sm:text-[11px] lg:text-xs font-semibold uppercase text-white leading-snug tracking-wide opacity-0 -translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 group-active:opacity-100 group-active:translate-y-0 transition-all duration-500 ease-out delay-150 drop-shadow">
-                  {sector.concernName}
-                </p>
+                  {/* Animated Subsidiary / Concern Name or List */}
+                  {sector.concerns ? (
+                    <ul className={`w-full flex flex-col gap-1.5 sm:gap-2 transition-all duration-500 ease-out delay-75 ${
+                      isHovered
+                        ? 'opacity-100 translate-y-0'
+                        : 'opacity-0 -translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 group-active:opacity-100 group-active:translate-y-0'
+                    }`}>
+                      {sector.concerns.map((concern, cIdx) => (
+                        <li
+                          key={cIdx}
+                          onClick={(e) => {
+                            if (concern.projectId) {
+                              e.stopPropagation();
+                              onNavigate({ type: 'project', projectId: concern.projectId });
+                            } else if (concern.divisionId) {
+                              e.stopPropagation();
+                              onNavigate({ type: 'division', divisionId: concern.divisionId });
+                            }
+                          }}
+                          className="group/item flex items-start gap-1.5 sm:gap-2 text-[10px] sm:text-[11px] lg:text-xs font-semibold uppercase text-white leading-tight tracking-wide hover:text-[#FFE500] hover:translate-x-1 transition-all duration-200 cursor-pointer drop-shadow-[0_2px_5px_rgba(0,0,0,0.95)]"
+                        >
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#FFE500] shrink-0 mt-1 shadow-[0_0_6px_rgba(255,229,0,0.8)] group-hover/item:scale-125 transition-transform" />
+                          <span className="flex-1">{concern.name}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <div className={`w-full flex items-start gap-1.5 sm:gap-2 group/item text-[10px] sm:text-[11px] lg:text-xs font-semibold uppercase text-white leading-tight tracking-wide hover:text-[#FFE500] hover:translate-x-1 transition-all duration-200 cursor-pointer drop-shadow-[0_2px_5px_rgba(0,0,0,0.95)] ${
+                      isHovered
+                        ? 'opacity-100 translate-y-0'
+                        : 'opacity-0 -translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 group-active:opacity-100 group-active:translate-y-0'
+                    }`}>
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#FFE500] shrink-0 mt-1 shadow-[0_0_6px_rgba(255,229,0,0.8)] group-hover/item:scale-125 transition-transform" />
+                      <span className="flex-1">{sector.concernName}</span>
+                    </div>
+                  )}
+                  
+                </div>
+
+                {/* Bottom Card Border: Animates from left to right */}
+                <div className={`absolute bottom-0 inset-x-0 h-1 bg-white origin-left transition-transform duration-500 ease-out z-20 ${
+                  isHovered ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100 group-active:scale-x-100'
+                }`} />
               </div>
-
-              {/* Bottom Card Border: Animates from left to right */}
-              <div className="absolute bottom-0 inset-x-0 h-1 bg-white origin-left transform scale-x-0 group-hover:scale-x-100 group-active:scale-x-100 transition-transform duration-500 ease-out z-20" />
-            </div>
-          ))}
+            );
+          })}
         </div>
       </section>
 
 
 
-      {/* 6. SISTER CONCERNS INTERACTIVE CAROUSEL SLIDER */}
+      {/* 6. OUR VISION, OUR MISSION, OUR VALUES (Dark Green, Yellow Titles, Hover Scale, No Shadow) */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 items-stretch">
+          
+          {/* Card 1: OUR VISION */}
+          <div className="relative overflow-hidden rounded-3xl p-8 sm:p-10 bg-linear-to-br from-[#0e2914] via-[#091911] to-[#040e06] text-white border border-[#16361a] hover:border-[#FFE500]/60 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1.5 cursor-pointer flex flex-col justify-start group">
+            {/* Geometric Polygon Facet Background */}
+            <svg className="absolute inset-0 w-full h-full object-cover opacity-10 pointer-events-none" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+              <polygon points="0,0 200,80 120,250 0,180" fill="white" opacity="0.4"/>
+              <polygon points="200,80 400,0 350,220 120,250" fill="white" opacity="0.6"/>
+              <polygon points="400,0 400,280 350,220" fill="white" opacity="0.3"/>
+              <polygon points="0,180 120,250 80,450 0,500" fill="white" opacity="0.5"/>
+              <polygon points="120,250 350,220 280,400 80,450" fill="white" opacity="0.7"/>
+              <polygon points="350,220 400,280 400,500 280,400" fill="white" opacity="0.4"/>
+              <polygon points="80,450 280,400 400,500 0,500" fill="white" opacity="0.3"/>
+            </svg>
+            
+            <div className="relative z-10">
+              <h3 className="text-2xl sm:text-3xl font-extrabold font-heading text-[#FFE500] tracking-wide uppercase transition-colors">
+                OUR VISION
+              </h3>
+              <div className="w-full h-px bg-[#FFE500]/90 group-hover:bg-[#FFE500]/70 my-5 transition-colors" />
+              <p className="text-sm sm:text-base text-neutral-200 leading-relaxed font-normal">
+                Build on a legacy of trust to reach new heights of excellence through responsible business and unwavering commitment
+              </p>
+            </div>
+          </div>
+
+          {/* Card 2: OUR MISSION */}
+          <div className="relative overflow-hidden rounded-3xl p-8 sm:p-10 bg-linear-to-br from-[#0c2411] via-[#09190a] to-[#040e06] text-white border border-[#16361a] hover:border-[#FFE500]/60 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1.5 cursor-pointer flex flex-col justify-start group">
+            {/* Geometric Polygon Facet Background */}
+            <svg className="absolute inset-0 w-full h-full object-cover opacity-10 pointer-events-none" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+              <polygon points="0,0 200,80 120,250 0,180" fill="white" opacity="0.4"/>
+              <polygon points="200,80 400,0 350,220 120,250" fill="white" opacity="0.6"/>
+              <polygon points="400,0 400,280 350,220" fill="white" opacity="0.3"/>
+              <polygon points="0,180 120,250 80,450 0,500" fill="white" opacity="0.5"/>
+              <polygon points="120,250 350,220 280,400 80,450" fill="white" opacity="0.7"/>
+              <polygon points="350,220 400,280 400,500 280,400" fill="white" opacity="0.4"/>
+              <polygon points="80,450 280,400 400,500 0,500" fill="white" opacity="0.3"/>
+            </svg>
+            
+            <div className="relative z-10">
+              <h3 className="text-2xl sm:text-3xl font-extrabold font-heading text-[#FFE500] tracking-wide uppercase transition-colors">
+                OUR MISSION
+              </h3>
+              <div className="w-full h-px bg-[#FFE500]/90 group-hover:bg-[#FFE500]/70 my-5 transition-colors" />
+              <p className="text-sm sm:text-base text-neutral-200 leading-relaxed font-normal">
+                To weave excellence with every strand of our work. We shall continue fostering harmony and trust with our partners, customers and communities, creating positive footprints in the fields we operate. The goal is to ensure that we are the best in class in all our endeavors.
+              </p>
+            </div>
+          </div>
+
+          {/* Card 3: OUR VALUES */}
+          <div className="relative overflow-hidden rounded-3xl p-8 sm:p-10 bg-linear-to-br from-[#0c2411] via-[#09190a] to-[#040e06] text-white border border-[#16361a] hover:border-[#FFE500]/60 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1.5 cursor-pointer flex flex-col justify-start group">
+            {/* Geometric Polygon Facet Background */}
+            <svg className="absolute inset-0 w-full h-full object-cover opacity-10 pointer-events-none" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+              <polygon points="0,0 200,80 120,250 0,180" fill="white" opacity="0.4"/>
+              <polygon points="200,80 400,0 350,220 120,250" fill="white" opacity="0.6"/>
+              <polygon points="400,0 400,280 350,220" fill="white" opacity="0.3"/>
+              <polygon points="0,180 120,250 80,450 0,500" fill="white" opacity="0.5"/>
+              <polygon points="120,250 350,220 280,400 80,450" fill="white" opacity="0.7"/>
+              <polygon points="350,220 400,280 400,500 280,400" fill="white" opacity="0.4"/>
+              <polygon points="80,450 280,400 400,500 0,500" fill="white" opacity="0.3"/>
+            </svg>
+            
+            <div className="relative z-10">
+              <h3 className="text-2xl sm:text-3xl font-extrabold font-heading text-[#FFE500] tracking-wide uppercase transition-colors">
+                OUR VALUES
+              </h3>
+              <div className="w-full h-px bg-[#FFE500]/90 group-hover:bg-[#FFE500]/70 my-5 transition-colors" />
+              <div className="space-y-3.5 text-base sm:text-lg text-neutral-200 font-medium">
+                <div>Trust</div>
+                <div>Integrity</div>
+                <div>Responsibility</div>
+                <div>Creativity</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      {/* 7. CLIENT TESTIMONIALS (5 Verified Client Reviews) */}
+      <section 
+        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 select-text"
+        onMouseEnter={() => setIsTestimonialHovered(true)}
+        onMouseLeave={() => setIsTestimonialHovered(false)}
+      >
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-8 sm:mb-12">
+          <div>
+           
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-heading text-[#154b32] uppercase tracking-wider">
+              WHAT OUR CLIENTS SAY
+            </h2>
+          
+          </div>
+
+          {/* Navigation Controls */}
+          <div className="flex items-center gap-2.5 shrink-0">
+            <button
+              onClick={handlePrevTestimonial}
+              aria-label="Previous review"
+              className="w-10 h-10 rounded-xl bg-white hover:bg-green-700 hover:text-white text-neutral-700 border border-neutral-200 shadow-xs flex items-center justify-center transition-all duration-200 active:scale-95 cursor-pointer outline-none focus:outline-none"
+            >
+              <ChevronLeft className="w-5 h-5" />
+            </button>
+            <button
+              onClick={handleNextTestimonial}
+              aria-label="Next review"
+              className="w-10 h-10 rounded-xl bg-white hover:bg-green-700 hover:text-white text-neutral-700 border border-neutral-200 shadow-xs flex items-center justify-center transition-all duration-200 active:scale-95 cursor-pointer outline-none focus:outline-none"
+            >
+              <ChevronRight className="w-5 h-5" />
+            </button>
+          </div>
+        </div>
+
+        {/* Testimonials Carousel Track */}
+        <div className="overflow-hidden py-2 px-1">
+          <div
+            className="flex transition-transform duration-200 ease-out will-change-transform"
+            style={{
+              transform: `translateX(-${activeTestimonial * (100 / testimonialVisibleCount)}%)`
+            }}
+          >
+            {CLIENT_TESTIMONIALS.map((testimonial) => (
+              <div
+                key={testimonial.id}
+                className="shrink-0 px-2 sm:px-3"
+                style={{
+                  width: `${100 / testimonialVisibleCount}%`
+                }}
+              >
+                <div className="h-full bg-white rounded-2xl p-6 sm:p-7 border border-neutral-200/90 shadow-sm hover:shadow-xl  transition-all duration-300 flex flex-col justify-between group relative overflow-hidden select-text">
+                  {/* Top green accent line on hover */}
+                  <div className="absolute top-0 inset-x-0 h-1 bg-linear-to-r from-green-600 via-green-500 to-green-700 origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-500" />
+                  
+                  <div>
+                    {/* Stars and Quote */}
+                    <div className="flex items-center justify-between mb-4">
+                      <div className="flex items-center gap-1">
+                        {[...Array(testimonial.rating)].map((_, i) => (
+                          <Star key={i} className="w-4 h-4 fill-yellow-400 text-yellow-400" />
+                        ))}
+                      </div>
+                      <Quote className="w-8 h-8 text-green-700/20 group-hover:text-green-700/50 transition-colors" />
+                    </div>
+
+                    {/* Review text */}
+                    <p className="text-xs sm:text-sm text-neutral-700 leading-relaxed italic mb-6 select-text">
+                      "{testimonial.comment}"
+                    </p>
+                  </div>
+
+                  {/* Client Info Footer */}
+                  <div className="flex items-center gap-3.5 pt-4 border-t border-neutral-100 mt-auto">
+                    <div className="relative shrink-0">
+                      <img
+                        src={testimonial.avatar}
+                        alt={testimonial.name}
+                        className="w-12 h-12 rounded-full object-cover border-2 border-green-600/30 group-hover:border-green-600 transition-colors"
+                        onError={(e) => {
+                          e.currentTarget.style.display = 'none';
+                          const fallback = e.currentTarget.nextElementSibling as HTMLElement;
+                          if (fallback) fallback.style.display = 'flex';
+                        }}
+                      />
+                      <div 
+                        style={{ display: 'none' }}
+                        className="w-12 h-12 rounded-full bg-linear-to-br from-green-700 to-green-900 text-white font-bold text-sm items-center justify-center border-2 border-green-600/30"
+                      >
+                        {testimonial.initials}
+                      </div>
+                  
+                    </div>
+
+                    <div className="flex-1 min-w-0">
+                      <h4 className="font-bold text-sm text-neutral-900 truncate font-heading tracking-wide">
+                        {testimonial.name}
+                      </h4>
+                     
+                      <p className="text-[10px] text-neutral-500 truncate">
+                        {testimonial.project}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+</section>
+
+      {/* 8. SISTER CONCERNS INTERACTIVE CAROUSEL SLIDER */}
       <SisterConcernsCarousel onNavigate={onNavigate} />
 
     </div>
