@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone, Mail, MapPin, ArrowRight, Facebook } from 'lucide-react';
+import { Phone, Mail, MapPin, ArrowRight, Facebook, Instagram, Youtube } from 'lucide-react';
 import { PageView } from '../types';
 
 interface FooterProps {
@@ -9,10 +9,10 @@ interface FooterProps {
 
 export const Footer: React.FC<FooterProps> = ({ onNavigate, onRequestCall }) => {
   return (
-    <footer className="bg-green-950 text-white pt-12 pb-8 border-t border-green-900/60">
+    <footer className="bg-green-950 text-white pt-12 pb-0 border-t border-green-900/60 overflow-hidden relative">
       {/* Pre-Footer Action Banner */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
-        <div className="bg-linear-to-r from-green-900 via-green-800 to-green-900 rounded-2xl p-6 sm:p-8 shadow-xl border border-emerald-700/50 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="bg-linear-to-r from-green-900 via-green-800 to-green-900 rounded-2xl p-5 sm:p-8 shadow-xl border border-emerald-700/50 flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="text-center md:text-left">
             <h3 className="text-xl sm:text-2xl font-bold font-heading text-white mb-1">
               Ready to Build Your Dream? Let’s Start the Conversation.
@@ -27,17 +27,11 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onRequestCall }) => 
               href="tel:+8801896006310"
               className="flex items-center gap-2 bg-green-700/80 hover:bg-green-700 text-white px-4 py-2.5 rounded-xl text-sm font-semibold border border-green-500/40 transition-colors"
             >
-              <Phone className="w-4 h-4 text-emerald-300" />
+              <Phone className="w-4 h-4 text-green-300" />
               <span className="font-mono">+880 1896-006310</span>
             </a>
 
-            {/* <button
-              onClick={onRequestCall}
-              className="flex items-center gap-2 bg-white hover:bg-emerald-50 text-emerald-950 font-bold px-5 py-2.5 rounded-xl text-sm shadow-lg transition-transform hover:scale-105 active:scale-95"
-            >
-              <span>Request Call Back</span>
-              <ArrowRight className="w-4 h-4" />
-            </button> */}
+         
           </div>
         </div>
       </div>
@@ -47,13 +41,8 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onRequestCall }) => 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-12 pb-12 border-b border-green-900">
           {/* Brand Column */}
           <div className="lg:col-span-4 space-y-4">
-            <a
-              href="#home"
-              onClick={(e) => {
-                e.preventDefault();
-                onNavigate({ type: 'home' });
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
+            <button
+              onClick={() => onNavigate({ type: 'home' })}
               className="inline-block text-left cursor-pointer group"
               aria-label="Aasceend Group Home"
             >
@@ -63,7 +52,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onRequestCall }) => 
                 alt="Aasceend Group"
                 className="h-10 sm:h-11 w-auto object-contain group-hover:scale-105 transition-transform"
               />
-            </a>
+            </button>
 
             <p className="text-emerald-100 font-serif italic text-base leading-snug">
               "Your Dreams, Our Commitment.<br />
@@ -86,32 +75,38 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onRequestCall }) => 
               >
                 <Facebook className="w-4 h-4 fill-current" />
               </a>
-              {/* <a
-                href="https://x.com"
-                target="_blank"
-                rel="noreferrer"
-                className="w-8 h-8 rounded-lg bg-green-900/80 hover:bg-green-600 flex items-center justify-center text-green-200 hover:text-white transition-colors text-xs font-bold"
-                aria-label="X / Twitter"
-              >
-                X
-              </a> */}
-              {/* <a
-                href="https://wa.me/8801896006310"
-                target="_blank"
-                rel="noreferrer"
-                className="w-8 h-8 rounded-lg bg-green-900/80 hover:bg-green-600 flex items-center justify-center text-green-200 hover:text-white transition-colors text-xs font-bold"
-                aria-label="WhatsApp"
-              >
-                WA
-              </a> */}
+
               <a
-                href="https://linkedin.com"
+                href="https://www.instagram.com/purbachal_aasceend_town/"
                 target="_blank"
-                rel="noreferrer"
-                className="w-8 h-8 rounded-lg bg-green-900/80 hover:bg-green-600 flex items-center justify-center text-green-200 hover:text-white transition-colors text-xs font-bold"
-                aria-label="LinkedIn"
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-lg bg-green-900/80 hover:bg-[#E4405F] flex items-center justify-center text-green-200 hover:text-white transition-colors"
+                aria-label="Purbachal Aasceend Town on Instagram"
+                title="Purbachal Aasceend Town on Instagram"
               >
-                in
+                <Instagram className="w-4 h-4" />
+              </a>
+
+              <a
+                href="https://www.youtube.com/@AasceendGreenTown"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-lg bg-green-900/80 hover:bg-[#FF0000] flex items-center justify-center text-green-200 hover:text-white transition-colors"
+                aria-label="Aasceend Green Town on YouTube"
+                title="Aasceend Green Town on YouTube"
+              >
+                <Youtube className="w-4 h-4" />
+              </a>
+
+              <a
+                href="https://www.instagram.com/aasceendgroup/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-lg bg-green-900/80 hover:bg-[#E4405F] flex items-center justify-center text-green-200 hover:text-white transition-colors"
+                aria-label="Aasceend Group on Instagram"
+                title="Aasceend Group on Instagram"
+              >
+                <Instagram className="w-4 h-4" />
               </a>
             </div>
           </div>
@@ -182,48 +177,57 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onRequestCall }) => 
         </div>
 
         {/* Bottom Legal Notice */}
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-green-300">
+        <div className="py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-green-300 text-center sm:text-left">
           <div>
             © 2026 <span className="font-semibold text-white">Aasceend Group</span> | All rights reserved
           </div>
 
-          <div className="flex items-center gap-6">
-            <a
-              href="#about"
-              onClick={(e) => {
-                e.preventDefault();
-                onNavigate({ type: 'about' });
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
-              className="hover:text-white transition-colors cursor-pointer"
+          <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
+            <button
+              onClick={() => onNavigate({ type: 'about' })}
+              className="hover:text-white transition-colors"
             >
               About Us
-            </a>
-            <a
-              href="#investor"
-              onClick={(e) => {
-                e.preventDefault();
-                onNavigate({ type: 'investor' });
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
-              className="hover:text-white transition-colors cursor-pointer"
+            </button>
+            <button
+              onClick={() => onNavigate({ type: 'privacy' })}
+              className="hover:text-white transition-colors"
             >
               Privacy Policy
-            </a>
-            <a
-              href="#contact"
-              onClick={(e) => {
-                e.preventDefault();
-                onNavigate({ type: 'contact' });
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
-              className="hover:text-white transition-colors cursor-pointer"
+            </button>
+            <button
+              onClick={() => onNavigate({ type: 'contact' })}
+              className="hover:text-white transition-colors"
             >
               Contact Us
-            </a>
+            </button>
           </div>
         </div>
       </div>
+
+      {/* Giant Bottom Brand Watermark */}
+      {/* <div className="relative w-full overflow-hidden select-none pointer-events-none mt-8 sm:mt-12 flex justify-center items-end"> */}
+        {/* Ambient Center Spotlight Glow */}
+        {/* <div
+          className="absolute bottom-0 left-1/2 -translate-x-1/2 w-150 sm:w-225 lg:w-300 h-80 pointer-events-none"
+          style={{
+            background: 'radial-gradient(ellipse 50% 60% at 50% 100%, rgba(16, 185, 129, 0.28) 0%, rgba(5, 150, 105, 0.12) 45%, rgba(5, 46, 22, 0) 75%)',
+          }}
+        />
+
+        <span
+          className="relative text-center font-black tracking-[-0.035em] leading-none whitespace-nowrap block"
+          style={{
+            fontSize: 'clamp(2.75rem, 11.5vw, 12.5rem)',
+            background: 'linear-gradient(90deg, rgba(8, 138, 26, 0.12) 0%, rgba(255,255,255,0.35) 24%, rgba(255,255,255,1) 50%, rgba(255,255,255,0.35) 76%, rgba(255,255,255,0.12) 100%)',
+            WebkitBackgroundClip: 'text',
+            WebkitTextFillColor: 'transparent',
+            marginBottom: '-0.15em',
+          }}
+        >
+          Aasceend Group
+        </span> */}
+      {/* </div> */}
     </footer>
   );
 };
