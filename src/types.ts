@@ -3,7 +3,9 @@ export type PageView =
   | { type: 'about' }
   | { type: 'leader'; leaderId: string }
   | { type: 'investor' }
+  | { type: 'privacy' }
   | { type: 'accreditations' }
+  | { type: 'sector'; sectorId: string }
   | { type: 'division'; divisionId: string }
   | { type: 'project'; projectId: string }
   | { type: 'media'; tab: 'news' | 'photos' | 'videos' }
@@ -24,6 +26,7 @@ export interface ProjectData {
   plotAreaPercent: string;
   facilitiesPercent: string;
   standardPlotSizes: string;
+  plotSizes?: string[];
   roadWidth: string;
   earthFilling: string;
   handoverSchedule: string;
@@ -31,10 +34,14 @@ export interface ProjectData {
   approvalStatus: string;
   developmentStatus: string;
   description: string;
+  locationDescription?: string[];
   locationHighlights: string[];
   investmentReasons: string[];
   roadNetwork: string[];
   amenities: string[];
+  projectFeatures?: string[];
+  keyHighlights?: string[];
+  developerInfo?: string;
   concernName: string;
   banglaName?: string;
   banglaLocation?: string;
@@ -44,6 +51,15 @@ export interface ProjectData {
   roadWidthShort?: string;
   projectLogoUrl?: string;
   galleryImages?: string[];
+  mapEmbedUrl?: string;
+  googleMapsUrl?: string;
+  satelliteEmbedUrl?: string;
+  coordinates?: string;
+  socialLinks?: {
+    instagram?: string;
+    youtube?: string;
+    facebook?: string;
+  };
 }
 
 export interface DivisionData {

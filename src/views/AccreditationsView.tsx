@@ -92,7 +92,7 @@ export const AccreditationsView: React.FC<AccreditationsViewProps> = ({ onNaviga
       {/* 1. HERO BANNER WITH FLUID PARALLAX BACKGROUND */}
       <section 
         ref={heroRef}
-        className="relative min-h-120 sm:min-h-135 flex items-center justify-center bg-neutral-950 text-white overflow-hidden"
+        className="relative min-h-105 sm:min-h-135 flex items-center justify-center pt-28 pb-16 bg-neutral-950 text-white overflow-hidden"
       >
         {/* Parallax Image Layer */}
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
@@ -167,7 +167,7 @@ export const AccreditationsView: React.FC<AccreditationsViewProps> = ({ onNaviga
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: idx * 0.08 }}
-                className="bg-white dark:bg-neutral-900 p-8 rounded-3xl border border-neutral-200 dark:border-neutral-800 shadow-sm hover:shadow-md hover:border-green-500/40 transition-all flex flex-col justify-between space-y-5 group"
+                className="bg-white dark:bg-neutral-900 p-6 sm:p-8 rounded-3xl border border-neutral-200 dark:border-neutral-800 shadow-sm hover:shadow-md hover:border-green-500/40 transition-all flex flex-col justify-between space-y-5 group"
               >
                 <div>
                   <div className="w-12 h-12 rounded-2xl bg-green-100 dark:bg-green-950/60 text-green-600 dark:text-green-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
@@ -181,7 +181,7 @@ export const AccreditationsView: React.FC<AccreditationsViewProps> = ({ onNaviga
                   </p>
                 </div>
 
-                <div className="pt-4 border-t border-neutral-100 dark:border-neutral-800 flex items-center justify-between text-xs">
+                <div className="pt-4 border-t border-neutral-100 dark:border-neutral-800 flex flex-wrap items-center justify-between gap-2 text-xs">
                   <span className="font-semibold text-green-600 dark:text-green-400 flex items-center gap-1.5">
                     <CheckCircle2 className="w-4 h-4" />
                     {item.status}

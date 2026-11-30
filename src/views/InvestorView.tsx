@@ -23,7 +23,7 @@ export const InvestorView: React.FC<InvestorViewProps> = ({ onNavigate, onReques
     <div className="pb-16 space-y-16">
       
       {/* 1. Header Hero Banner */}
-      <section className="relative py-20 bg-neutral-900 text-white overflow-hidden">
+      <section className="relative pt-28 pb-16 bg-neutral-900 text-white overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
             src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=80"
@@ -33,7 +33,7 @@ export const InvestorView: React.FC<InvestorViewProps> = ({ onNavigate, onReques
           <div className="absolute inset-0 bg-linear-to-t from-neutral-950 via-neutral-900/80 to-transparent" />
         </div>
 
-        <div className="relative z-10 max-w-4xl mx-auto px-4 text-center space-y-3">
+        {/* <div className="relative z-10 max-w-4xl mx-auto px-4 text-center space-y-3">
        
           <h1 className="text-3xl sm:text-5xl font-extrabold font-heading text-white">
             Investment Relations
@@ -41,12 +41,12 @@ export const InvestorView: React.FC<InvestorViewProps> = ({ onNavigate, onReques
           <p className="text-lg text-green-300 font-light">
             Building Value Through Trust and Transparency
           </p>
-        </div>
+        </div> */}
       </section>
 
       {/* 2. Overview Intro */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6">
-        <div className="bg-white dark:bg-neutral-900 rounded-3xl p-8 sm:p-10 border border-neutral-200 dark:border-neutral-800 shadow-sm text-neutral-700 dark:text-neutral-300 text-base sm:text-lg leading-relaxed">
+        <div className="bg-white dark:bg-neutral-900 rounded-3xl p-5 sm:p-8 lg:p-10 border border-neutral-200 dark:border-neutral-800 shadow-sm text-neutral-700 dark:text-neutral-300 text-base sm:text-lg leading-relaxed">
           <p>
             At <strong className="text-neutral-900 dark:text-white">Aasceend Group</strong>, we understand that real estate investment is more than a transaction—it is a partnership for the future. We are committed to redefining the industry standard in Bangladesh by prioritizing legal integrity, timely handovers, and sustainable growth for our stakeholders.
           </p>

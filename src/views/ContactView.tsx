@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Phone, Mail, MapPin, Send, CheckCircle2, MessageSquare, ExternalLink, Facebook } from 'lucide-react';
+import { Phone, Mail, MapPin, Send, CheckCircle2, MessageSquare, ExternalLink, Facebook, Instagram, Youtube } from 'lucide-react';
 import { PageView } from '../types';
 
 interface ContactViewProps {
@@ -24,7 +24,7 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
     <div className="pb-16 space-y-16">
       
       {/* 1. Header Hero Banner */}
-      <section className="relative py-20 bg-neutral-900 text-white overflow-hidden">
+      <section className="relative pt-28 pb-16 bg-neutral-900 text-white overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
             src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80"
@@ -166,7 +166,7 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
           <div className="lg:col-span-6 space-y-6">
             
             {/* Direct Communication */}
-            <div className="bg-white dark:bg-neutral-900 rounded-3xl p-6 sm:p-8 border border-neutral-200 dark:border-neutral-800 shadow-sm space-y-4">
+            <div className="bg-white dark:bg-neutral-900 rounded-3xl p-5 sm:p-8 border border-neutral-200 dark:border-neutral-800 shadow-sm space-y-4">
               <h3 className="text-lg font-bold font-heading text-green-600 dark:text-white border-b border-neutral-100 dark:border-neutral-800 pb-3">
                 Direct Communication
               </h3>
@@ -189,14 +189,14 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
                   <div className="w-8 h-8 rounded-lg bg-green-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center shrink-0">
                     <Phone className="w-4 h-4" />
                   </div>
-                  <span className="font-mono font-bold text-green-700 dark:text-emerald-400">+88 01896 006310</span>
+                  <span className="font-mono font-bold text-green-700 dark:text-green-400">+88 01896 006310</span>
                 </a>
 
                 <a 
                   href="mailto:info@aasceend.com" 
                   className="flex items-center gap-3 text-neutral-700 dark:text-neutral-300 hover:text-green-600 transition-colors"
                 >
-                  <div className="w-8 h-8 rounded-lg bg-green-100 dark:bg-emerald-950/60 text-green-600 flex items-center justify-center shrink-0">
+                  <div className="w-8 h-8 rounded-lg bg-green-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center shrink-0">
                     <Mail className="w-4 h-4" />
                   </div>
                   <span>info@aasceend.com</span>
@@ -206,20 +206,44 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
                   href="https://www.facebook.com/AasceendGroup/" 
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-3 text-neutral-700 dark:text-neutral-300 hover:text-[#1877F2] transition-colors"
+                  className="flex items-center gap-3 text-neutral-700 dark:text-neutral-300 hover:text-[#1877F2] transition-colors min-w-0"
                 >
                   <div className="w-8 h-8 rounded-lg bg-[#1877F2]/10 text-[#1877F2] flex items-center justify-center shrink-0">
                     <Facebook className="w-4 h-4 fill-current" />
                   </div>
-                  <span className="font-semibold text-[#1877F2]">facebook.com/AasceendGroup</span>
+                  <span className="font-semibold text-[#1877F2] break-all">facebook.com/AasceendGroup</span>
+                </a>
+
+                <a 
+                  href="https://www.instagram.com/purbachal_aasceend_town/" 
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-3 text-neutral-700 dark:text-neutral-300 hover:text-[#E4405F] transition-colors min-w-0"
+                >
+                  <div className="w-8 h-8 rounded-lg bg-[#E4405F]/10 text-[#E4405F] flex items-center justify-center shrink-0">
+                    <Instagram className="w-4 h-4" />
+                  </div>
+                  <span className="font-semibold text-[#E4405F] break-all">instagram.com/purbachal_aasceend_town</span>
+                </a>
+
+                <a 
+                  href="https://www.youtube.com/@AasceendGreenTown" 
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-3 text-neutral-700 dark:text-neutral-300 hover:text-[#FF0000] transition-colors min-w-0"
+                >
+                  <div className="w-8 h-8 rounded-lg bg-[#FF0000]/10 text-[#FF0000] flex items-center justify-center shrink-0">
+                    <Youtube className="w-4 h-4" />
+                  </div>
+                  <span className="font-semibold text-[#FF0000] break-all">youtube.com/@AasceendGreenTown</span>
                 </a>
               </div>
             </div>
 
             {/* Corporate Office */}
-            <div className="bg-white dark:bg-neutral-900 rounded-3xl p-6 sm:p-8 border border-neutral-200 dark:border-neutral-800 shadow-sm space-y-3">
+            <div className="bg-white dark:bg-neutral-900 rounded-3xl p-5 sm:p-8 border border-neutral-200 dark:border-neutral-800 shadow-sm space-y-3">
               <div className="flex items-start gap-3">
-                <div className="w-8 h-8 rounded-lg bg-emerald-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center shrink-0 mt-1">
+                <div className="w-8 h-8 rounded-lg bg-green-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center shrink-0 mt-1">
                   <MapPin className="w-4 h-4" />
                 </div>
                 <div>
@@ -261,8 +285,8 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
 
       {/* 3. Interactive Map (Aasceend Group Custom Coordinates Location) */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-white dark:bg-neutral-900 rounded-3xl p-6 sm:p-8 border border-neutral-200 dark:border-neutral-800 shadow-sm space-y-4">
-          <div className="flex items-center justify-between">
+        <div className="bg-white dark:bg-neutral-900 rounded-3xl p-5 sm:p-8 border border-neutral-200 dark:border-neutral-800 shadow-sm space-y-4">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div>
               <h3 className="text-lg font-bold font-heading text-neutral-900 dark:text-white">
                 Corporate Headquarters Location
@@ -275,14 +299,14 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
               href="https://www.google.com/maps/search/aasceend+group/@23.8140853,90.4135564,17z"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-1.5 text-xs text-green-600 dark:text-green-400 font-semibold hover:underline"
+              className="inline-flex items-center gap-1.5 text-xs text-green-600 dark:text-green-400 font-semibold hover:underline self-start sm:self-auto shrink-0"
             >
               <span>Open in Google Maps</span>
               <ExternalLink className="w-3.5 h-3.5" />
             </a>
           </div>
 
-          <div className="rounded-2xl overflow-hidden h-80 border border-neutral-200 dark:border-neutral-700">
+          <div className="rounded-2xl overflow-hidden h-64 sm:h-80 border border-neutral-200 dark:border-neutral-700">
             <iframe
               title="Aasceend Group Google Maps Location"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.1704251703!2d90.4135564!3d23.8140853!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDQ4JzUwLjciTiA5MMKwMjQnNDguOCJF!5e0!3m2!1sen!2sbd!4v1710000000000!5m2!1sen!2sbd"
