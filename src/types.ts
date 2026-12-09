@@ -18,6 +18,7 @@ export interface ProjectData {
   tagline: string;
   category: 'township' | 'resort' | 'hotel';
   heroImage: string;
+  heroVideo?: string;
   logoBadgeText: string;
   location: string;
   totalLandArea: string;

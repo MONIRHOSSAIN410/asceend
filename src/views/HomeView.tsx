@@ -7,9 +7,8 @@ import {
   Users, 
   Layers, 
   TrendingUp, 
+  ArrowLeft,
   ArrowRight, 
-  ChevronLeft,
-  ChevronRight, 
   Building2,
   Hotel,
   LandPlot,
@@ -37,14 +36,14 @@ const HERO_SLIDES = [
     subtitle: 'Where Modern Living Meets Nature’s Serenity',
     projectId: 'purbachal-aasceend-town'
   },
-  {
-    id: 'eastern',
-    image: '/assets/images/nature2.jpg',
-    tag: '700 Bigha Residential Oasis · East Dhaka',
-    title: 'Aasceend Eastern Town',
-    subtitle: 'A Master-Planned Community of Contemporary Living',
-    projectId: 'aasceend-eastern-town'
-  },
+ {
+  id: 'eastern',
+  image: '/assets/images/nature2.jpg',
+  tag: '700 Bigha Residential Oasis · East Dhaka',
+  title: 'Signature Bay Hotel',
+  subtitle: 'A Master-Planned Community of Contemporary Living',
+  projectId: 'signature-bay-hotel'
+},
   {
     id: 'green',
     image: '/assets/images/nature3.jpg',
@@ -67,7 +66,7 @@ const HERO_SLIDES = [
     tag: '5-Star Luxury Coastal Destination',
     title: 'Soa Resort',
     subtitle: 'Share-Based Ownership & Guaranteed Annual Dividend Growth',
-    projectId: 'chhoya-soa-resort'
+    projectId: 'soa-resort'
   }
 ];
 
@@ -92,7 +91,6 @@ const BUSINESS_SECTORS: BusinessSector[] = [
       { name: 'Aasceend Property Development Limited', divisionId: 'real-estate' },
       { name: 'Aasceend Town Development Limited', divisionId: 'town-development' },
       { name: 'Aasceend Holdings Limited', divisionId: 'holdings' },
-      { name: 'AG Six Point Limited', divisionId: 'ag-six-point' },
     ],
     image: '/assets/sectors/property_development.jpg'
   },
@@ -181,7 +179,6 @@ const BUSINESS_SECTORS: BusinessSector[] = [
     concernName: 'AASCEEND MEDIA LIMITED',
     concerns: [
       { name: 'Aasceend Media Limited', divisionId: 'media' },
-      { name: 'AG Media & Communications Limited', divisionId: 'ag-media-communications' },
     ],
     image: '/assets/sectors/media.jpg'
   }
@@ -417,6 +414,11 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
   const [projectFilter, setProjectFilter] = useState<'all' | 'township' | 'hospitality'>('all');
   const [activeSectorHover, setActiveSectorHover] = useState<string | null>(null);
 
+  const EXCLUDED_FEATURED_PROJECT_IDS = new Set([
+    'ag-six-point-town',
+    'ag-six-point-resort',
+  ]);
+
   const FEATURED_PROJECT_ORDER = [
     'purbachal-aasceend-town',
     'aasceend-eastern-town',
@@ -424,15 +426,17 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
     'aasceend-river-view-town',
     'aasceend-town',
     'ag-dhaka-town',
-    'ag-six-point-town',
     'eden-paradise-resort',
     'aasceend-riviera-resort',
     'signature-bay-hotel',
-    'soa-resort',
-    'ag-six-point-resort'
+    'soa-resort'
   ];
 
-  const filteredProjects = PROJECTS
+  const featuredProjects = PROJECTS.filter(
+    (p) => !EXCLUDED_FEATURED_PROJECT_IDS.has(p.id)
+  );
+
+  const filteredProjects = featuredProjects
     .filter((p) => {
       if (projectFilter === 'all') return true;
       if (projectFilter === 'township') return p.category === 'township';
@@ -528,24 +532,35 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
           </button>
         </div>
 
-        {/* Minimal Bottom Slide Indicators */}
-        <div className="pt-4 flex items-center justify-between max-w-xl">
-          <div className="flex items-center gap-2">
-            <button
-              onClick={handlePrevSlide}
-              aria-label="Previous Slide"
-              className="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors cursor-pointer"
-            >
-              <ChevronLeft className="w-4 h-4" />
-            </button>
-            <button
-              onClick={handleNextSlide}
-              aria-label="Next Slide"
-              className="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors cursor-pointer"
-            >
-              <ChevronRight className="w-4 h-4" />
-            </button>
-          </div> 
+
+        {/* Circular Arrow Navigation Controls (White Opacity) */}
+        <div className="pt-10 sm:pt-14">
+          <div className="inline-flex items-center gap-3.5">
+            {[
+              {
+                label: 'Previous Slide',
+                onClick: handlePrevSlide,
+                Icon: ArrowLeft,
+                bgClass: '',
+              },
+              {
+                label: 'Next Slide',
+                onClick: handleNextSlide,
+                Icon: ArrowRight,
+                bgClass: '',
+              },
+            ].map(({ label, onClick, Icon, bgClass }) => (
+              <button
+                key={label}
+                type="button"
+                onClick={onClick}
+                aria-label={label}
+                className={`w-11 h-11 sm:w-12 sm:h-12 rounded-full ${bgClass} text-white border border-white/35 backdrop-blur-md shadow-lg shadow-black/25 flex items-center justify-center transition-all duration-200 hover:scale-105 active:scale-95 cursor-pointer`}
+              >
+                <Icon className="w-5 h-5 drop-shadow" strokeWidth={2.2} />
+              </button>
+            ))}
+          </div>
         </div>
       </motion.div>
     </div>
@@ -569,7 +584,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
 
         <p className="text-sm text-green-950/80 dark:text-emerald-100/80 mt-2 max-w-2xl leading-relaxed">
           Modern master-planned residential townships, scenic riverfront
-          communities, and luxury 5-star hotel and resort destinations
+          communities, and luxury 5-star hotel & resort destinations
           across prime corridors in Bangladesh.
         </p>
       </div>
@@ -591,7 +606,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
               ? "bg-white/20 text-white"
               : "bg-green-100 dark:bg-neutral-700 text-green-800 dark:text-green-300"
           }`}>
-            {PROJECTS.length}
+            {featuredProjects.length}
           </span>
         </button>
 
@@ -609,7 +624,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
               ? "bg-white/20 text-white"
               : "bg-green-100 dark:bg-neutral-700 text-green-800 dark:text-green-300"
           }`}>
-            {PROJECTS.filter((p) => p.category === "township").length}
+            {featuredProjects.filter((p) => p.category === "township").length}
           </span>
         </button>
 
@@ -628,7 +643,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
               : "bg-emerald-100 dark:bg-neutral-700 text-green-800 dark:text-green-300"
           }`}>
             {
-              PROJECTS.filter(
+              featuredProjects.filter(
                 (p) => p.category === "resort" || p.category === "hotel"
               ).length
             }
@@ -766,11 +781,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
 
   </div>
 </section>
-
-
-
-
-      {/* 3. BUILDING TRUST THROUGH PLANNING, TRANSPARENCY, AND VISION */}
+{/* 3. BUILDING TRUST THROUGH PLANNING, TRANSPARENCY, AND VISION */}
       <section className="relative py-16 sm:py-20 lg:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
@@ -869,7 +880,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
                     </div>
                     <div>
                       <div className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-none mb-1 drop-shadow-[0_2px_5px_rgba(0,0,0,0.85)]">
-                        <StatCounter value={14} trigger={isAtAGlanceInView} duration={1.8} />
+                        <StatCounter value={12} trigger={isAtAGlanceInView} duration={1.8} />
                       </div>
                       <div className="text-[11px] sm:text-xs font-bold text-white tracking-wider uppercase drop-shadow-[0_1px_3px_rgba(0,0,0,0.9)]">
                         ACTIVE CONCERNS
@@ -1103,6 +1114,31 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 items-stretch">
           
+
+
+            <div className="relative overflow-hidden rounded-3xl p-8 sm:p-10 bg-linear-to-br from-[#0c2411] via-[#09190a] to-[#040e06] text-white border border-[#16361a] hover:border-[#FFE500]/60 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1.5 cursor-pointer flex flex-col justify-start group">
+            {/* Geometric Polygon Facet Background */}
+            <svg className="absolute inset-0 w-full h-full object-cover opacity-10 pointer-events-none" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+              <polygon points="0,0 200,80 120,250 0,180" fill="white" opacity="0.4"/>
+              <polygon points="200,80 400,0 350,220 120,250" fill="white" opacity="0.6"/>
+              <polygon points="400,0 400,280 350,220" fill="white" opacity="0.3"/>
+              <polygon points="0,180 120,250 80,450 0,500" fill="white" opacity="0.5"/>
+              <polygon points="120,250 350,220 280,400 80,450" fill="white" opacity="0.7"/>
+              <polygon points="350,220 400,280 400,500 280,400" fill="white" opacity="0.4"/>
+              <polygon points="80,450 280,400 400,500 0,500" fill="white" opacity="0.3"/>
+            </svg>
+            
+            <div className="relative z-10">
+              <h3 className="text-2xl sm:text-3xl font-extrabold font-heading text-[#FFE500] tracking-wide uppercase transition-colors">
+                OUR MISSION
+              </h3>
+              <div className="w-full h-px bg-[#FFE500]/90 group-hover:bg-[#FFE500]/70 my-5 transition-colors" />
+              <p className="text-sm sm:text-base text-neutral-200 leading-relaxed font-normal">
+                To weave excellence with every strand of our work . We shall continue fostering harmony and trust with our partners, customers and communities, creating positive footprints in the fields we operate. The goal is to ensure that we are the best in class in all our endeavors.
+              </p>
+            </div>
+          </div>
+          
           {/* Card 1: OUR VISION */}
           <div className="relative overflow-hidden rounded-3xl p-8 sm:p-10 bg-linear-to-br from-[#0e2914] via-[#091911] to-[#040e06] text-white border border-[#16361a] hover:border-[#FFE500]/60 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1.5 cursor-pointer flex flex-col justify-start group">
             {/* Geometric Polygon Facet Background */}
@@ -1128,28 +1164,8 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
           </div>
 
           {/* Card 2: OUR MISSION */}
-          <div className="relative overflow-hidden rounded-3xl p-8 sm:p-10 bg-linear-to-br from-[#0c2411] via-[#09190a] to-[#040e06] text-white border border-[#16361a] hover:border-[#FFE500]/60 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1.5 cursor-pointer flex flex-col justify-start group">
-            {/* Geometric Polygon Facet Background */}
-            <svg className="absolute inset-0 w-full h-full object-cover opacity-10 pointer-events-none" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-              <polygon points="0,0 200,80 120,250 0,180" fill="white" opacity="0.4"/>
-              <polygon points="200,80 400,0 350,220 120,250" fill="white" opacity="0.6"/>
-              <polygon points="400,0 400,280 350,220" fill="white" opacity="0.3"/>
-              <polygon points="0,180 120,250 80,450 0,500" fill="white" opacity="0.5"/>
-              <polygon points="120,250 350,220 280,400 80,450" fill="white" opacity="0.7"/>
-              <polygon points="350,220 400,280 400,500 280,400" fill="white" opacity="0.4"/>
-              <polygon points="80,450 280,400 400,500 0,500" fill="white" opacity="0.3"/>
-            </svg>
-            
-            <div className="relative z-10">
-              <h3 className="text-2xl sm:text-3xl font-extrabold font-heading text-[#FFE500] tracking-wide uppercase transition-colors">
-                OUR MISSION
-              </h3>
-              <div className="w-full h-px bg-[#FFE500]/90 group-hover:bg-[#FFE500]/70 my-5 transition-colors" />
-              <p className="text-sm sm:text-base text-neutral-200 leading-relaxed font-normal">
-                To weave excellence with every strand of our work. We shall continue fostering harmony and trust with our partners, customers and communities, creating positive footprints in the fields we operate. The goal is to ensure that we are the best in class in all our endeavors.
-              </p>
-            </div>
-          </div>
+          
+        
 
           {/* Card 3: OUR VALUES */}
           <div className="relative overflow-hidden rounded-3xl p-8 sm:p-10 bg-linear-to-br from-[#0c2411] via-[#09190a] to-[#040e06] text-white border border-[#16361a] hover:border-[#FFE500]/60 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1.5 cursor-pointer flex flex-col justify-start group">
@@ -1187,36 +1203,41 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
         onMouseEnter={() => setIsTestimonialHovered(true)}
         onMouseLeave={() => setIsTestimonialHovered(false)}
       >
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-8 sm:mb-12">
-          <div>
-           
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-heading text-[#154b32] uppercase tracking-wider">
-              WHAT OUR CLIENTS SAY
-            </h2>
-          
-          </div>
-
-          {/* Navigation Controls */}
-          <div className="flex items-center gap-2.5 shrink-0">
-            <button
-              onClick={handlePrevTestimonial}
-              aria-label="Previous review"
-              className="w-10 h-10 rounded-xl bg-white hover:bg-green-700 hover:text-white text-neutral-700 border border-neutral-200 shadow-xs flex items-center justify-center transition-all duration-200 active:scale-95 cursor-pointer outline-none focus:outline-none"
-            >
-              <ChevronLeft className="w-5 h-5" />
-            </button>
-            <button
-              onClick={handleNextTestimonial}
-              aria-label="Next review"
-              className="w-10 h-10 rounded-xl bg-white hover:bg-green-700 hover:text-white text-neutral-700 border border-neutral-200 shadow-xs flex items-center justify-center transition-all duration-200 active:scale-95 cursor-pointer outline-none focus:outline-none"
-            >
-              <ChevronRight className="w-5 h-5" />
-            </button>
-          </div>
+        <div className="mb-8 sm:mb-12">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-heading text-[#154b32] uppercase tracking-wider">
+            WHAT OUR CLIENTS SAY
+          </h2>
         </div>
 
-        {/* Testimonials Carousel Track */}
-        <div className="overflow-hidden py-2 px-1">
+        {/* Testimonials Carousel Wrapper with Side Circular Green Arrows */}
+        <div className="relative">
+          {[
+            {
+              label: 'Previous review',
+              onClick: handlePrevTestimonial,
+              Icon: ArrowLeft,
+              positionClass: '-left-2 sm:-left-5 lg:-left-6',
+            },
+            {
+              label: 'Next review',
+              onClick: handleNextTestimonial,
+              Icon: ArrowRight,
+              positionClass: '-right-2 sm:-right-5 lg:-right-6',
+            },
+          ].map(({ label, onClick, Icon, positionClass }) => (
+            <button
+              key={label}
+              type="button"
+              onClick={onClick}
+              aria-label={label}
+              className={`absolute ${positionClass} top-1/2 -translate-y-1/2 z-20 w-10 h-10 sm:w-11 sm:h-11 lg:w-12 lg:h-12 rounded-full bg-[#006838] hover:bg-[#00552e] text-white border border-white/25 flex items-center justify-center transition-all duration-200 hover:scale-105 active:scale-95 cursor-pointer`}
+            >
+              <Icon className="w-4 h-4 sm:w-5 sm:h-5" strokeWidth={2.2} />
+            </button>
+          ))}
+
+          {/* Testimonials Carousel Track */}
+          <div className="overflow-hidden py-2 px-1">
           <div
             className="flex transition-transform duration-200 ease-out will-change-transform"
             style={{
@@ -1289,6 +1310,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
             ))}
           </div>
         </div>
+      </div>
 </section>
 
       {/* 8. SISTER CONCERNS INTERACTIVE CAROUSEL SLIDER */}

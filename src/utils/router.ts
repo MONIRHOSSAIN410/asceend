@@ -20,7 +20,7 @@ const DIVISION_ALIASES: Record<string, string> = {
 };
 
 const PROJECT_ALIASES: Record<string, string> = {
-  'soa-resort': 'chhoya-soa-resort',
+  'soa-resort': 'soa-resort',
   'ag-six-point-town': 'ag-six-point-town',
   'ag-six-point-resort': 'ag-six-point-resort',
 };

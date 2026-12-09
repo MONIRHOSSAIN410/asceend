@@ -2,6 +2,7 @@
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.never-dark, .never-dark *));
+@custom-variant hover (&:hover);
 
 @layer base {
   :root {
@@ -42,6 +43,7 @@
 }
 
 /* Custom aesthetic sfont-sanscrollbar */
+
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
@@ -58,4 +60,36 @@
 
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(16, 185, 129, 0.5);
+}
+
+/* Thin minimalist square scrollbar for Leader Message panel */
+.leader-message-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.leader-message-scroll::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.leader-message-scroll::-webkit-scrollbar-track {
+  background: #eeeeee;
+  border-radius: 0;
+}
+
+.leader-message-scroll::-webkit-scrollbar-thumb {
+  background: #7a7a7a;
+  border-radius: 0;
+}
+
+.leader-message-scroll::-webkit-scrollbar-thumb:hover {
+  background: #595959;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .leader-message-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #7a7a7a #eeeeee;
+  }
 }

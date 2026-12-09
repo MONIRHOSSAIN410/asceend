@@ -32,19 +32,10 @@ export const InvestorView: React.FC<InvestorViewProps> = ({ onNavigate, onReques
           />
           <div className="absolute inset-0 bg-linear-to-t from-neutral-950 via-neutral-900/80 to-transparent" />
         </div>
-
-        {/* <div className="relative z-10 max-w-4xl mx-auto px-4 text-center space-y-3">
-       
-          <h1 className="text-3xl sm:text-5xl font-extrabold font-heading text-white">
-            Investment Relations
-          </h1>
-          <p className="text-lg text-green-300 font-light">
-            Building Value Through Trust and Transparency
-          </p>
-        </div> */}
-      </section>
+        </section>
 
       {/* 2. Overview Intro */}
+      
       <section className="max-w-4xl mx-auto px-4 sm:px-6">
         <div className="bg-white dark:bg-neutral-900 rounded-3xl p-5 sm:p-8 lg:p-10 border border-neutral-200 dark:border-neutral-800 shadow-sm text-neutral-700 dark:text-neutral-300 text-base sm:text-lg leading-relaxed">
           <p>
@@ -59,7 +50,7 @@ export const InvestorView: React.FC<InvestorViewProps> = ({ onNavigate, onReques
           <h2 className="text-2xl sm:text-3xl font-extrabold font-heading text-green-600 dark:text-white">
             Why Invest with Aasceend?
           </h2>
-          <div className="w-16 h-1 bg-green-600 mx-auto mt-3 rounded-full" />
+          <div className="w-16 h-1 bg-green-600 mx-auto mt-3 rounded-full"/>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -83,11 +74,9 @@ export const InvestorView: React.FC<InvestorViewProps> = ({ onNavigate, onReques
               <Clock className="w-6 h-6" />
             </div>
             <div>
-              <h3 className="text-lg font-bold font-heading text-neutral-900 dark:text-white mb-2">
-                On-Time Delivery Record
-              </h3>
+              
               <p className="text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
-                Our operational model is built on strict project timelines. We value your capital’s "time value" as much as you do, guaranteeing timely handovers with legal conveyance.
+                Our operational model is built on strict project timelines.We value your capital’s "time value" as much as you do, guaranteeing timely handovers with legal conveyance.
               </p>
             </div>
           </div>
@@ -100,9 +89,7 @@ export const InvestorView: React.FC<InvestorViewProps> = ({ onNavigate, onReques
               <h3 className="text-lg font-bold font-heading text-neutral-900 dark:text-white mb-2">
                 Strategic Land Bank
               </h3>
-              <p className="text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
-                We invest in high-growth corridors such as Purbachal, Bashundhara, and Baridhara where property appreciation consistently outperforms national benchmark averages.
-              </p>
+            
             </div>
           </div>
 

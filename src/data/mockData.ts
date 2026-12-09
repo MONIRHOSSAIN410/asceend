@@ -21,7 +21,7 @@ export const LEADERS: LeaderData[] = [
       x: '#',
       whatsapp: 'https://wa.me/8801896006310',
       linkedin: '#',
-      email: 'info@aasceend.com'
+      email: ''
     }
   },
   {
@@ -65,7 +65,7 @@ export const LEADERS: LeaderData[] = [
       facebook: 'https://www.facebook.com/AasceendGroup/',
       whatsapp: 'https://wa.me/8801896006310',
       linkedin: '#',
-      email: 'info@aasceend.com'
+      email: ''
     }
   },
   {
@@ -88,7 +88,7 @@ export const LEADERS: LeaderData[] = [
       x: '#',
       whatsapp: 'https://wa.me/8801896006310',
       linkedin: '#',
-      email: 'info@aasceend.com'
+      email: ''
     }
   }
 ];
@@ -113,9 +113,9 @@ export const PROJECTS: ProjectData[] = [
     banglaLocation: 'নগরপাড়া বাজার, কায়েতপাড়া, রূপগঞ্জ, নারায়ণগঞ্জ',
     totalLandArea: '1,300 Bigha',
     totalPlots: '6400',
-    mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14605.18!2d90.4891579!3d23.7624828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b62aa0039599%3A0xe660100c431aeac9!2sPurbachal%20Ascend%20Town!5e0!3m2!1sen!2sbd!4v1710000000000!5m2!1sen!2sbd',
-    satelliteEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14605.18!2d90.4891579!3d23.7624828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b62aa0039599%3A0xe660100c431aeac9!2sPurbachal%20Ascend%20Town!5e1!3m2!1sen!2sbd!4v1710000000000!5m2!1sen!2sbd',
-    googleMapsUrl: 'https://maps.app.goo.gl/wuCPHEE6Xdc2Dwpd7',
+    mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14605.18!2d90.4891579!3d23.7624828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7000c37367b%3A0xa80943e53cdba861!2sPurbachal%20Aasceend%20Town!5e0!3m2!1sen!2sbd!4v1710000000000!5m2!1sen!2sbd',
+    satelliteEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14605.18!2d90.4891579!3d23.7624828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7000c37367b%3A0xa80943e53cdba861!2sPurbachal%20Aasceend%20Town!5e1!3m2!1sen!2sbd!4v1710000000000!5m2!1sen!2sb',
+    googleMapsUrl: 'https://www.google.com/maps/place/Purbachal+Aasceend+Town,+Purbachal+Ascend+Town/data=!4m2!3m1!1s0x3755c7000c37367b:0xa80943e53cdba861!18m1!1e1',
     coordinates: '23.762483° N, 90.489158° E',
     purchaseStatus: 'Started',
     plotAreaPercent: '60% of Total Land',
@@ -130,12 +130,12 @@ export const PROJECTS: ProjectData[] = [
     earthFilling: 'Whenever required and as per handover schedule',
     handoverSchedule: 'Handover on or before 5 years’ time',
     vat: '5% of the total value of the Plot',
-    approvalStatus: 'BLDA Registered, NHA ',
+    approvalStatus: 'BLDA Registered, NHA & RAJUK Endorsed',
     developmentStatus: 'Ongoing',
     description: 'Purbachal Aasceend Town is a thoughtfully planned and modern township designed for the future of comfortable living. Strategically developed to offer a perfect balance between urban convenience and natural serenity, this project creates an environment where residents can truly experience the true essence of living close to nature. With its peaceful, noise-free surroundings and beautifully landscaped spaces, Purbachal Aasceend Town provides an ideal setting for a relaxed and harmonious lifestyle—away from the chaos of the city yet seamlessly connected to its opportunities.',
     locationHighlights: [
   
-'Purbachal 100 Feet Road','120 Feet Road(Jalsiri Avenue Road)','Notun Bazar 100 Feet Madani Avenue','Banshree Staff Quarter Road','Aftabnagar 100 Feet Avenue Road'
+'Purbachal 300 Feet Road','120 Feet Jalsiri Avenue Road','Notun Bazar 100 Feet Madani Avenue road','Banshree Staff Quarter Road','Aftabnagar 100 Feet Avenue Road'
     ],
     investmentReasons: [
       "1. Since the project land is purchased in the company's name, there is no chance of being defrauded.",
@@ -148,7 +148,7 @@ export const PROJECTS: ProjectData[] = [
       '8. Well-organized project layout design by skilled and renowned urban planners.',
       '9. 40% of the land is used for welfare purposes and to maintain environmental balance.',
       '10. Facility to purchase after visiting the project.',
-      '11. 24-hour security project.',
+      '11. 24-hour security ensure.',
       '12. A 100-feet wide main road inside the project.',
       '13. There are no roads narrower than 30 feet in the project.'
     ],
@@ -257,6 +257,7 @@ export const PROJECTS: ProjectData[] = [
     tagline: 'A Planned Community Designed For Tomorrow’s Living',
     category: 'township',
     heroImage: '/assets/images/aasceend_town_featured.jpg',
+    heroVideo: '/assets/videos/Purbachal_real_estate_text_display_ed0ba3e8_13a6666b.mp4',
     projectLogoUrl: '/assets/projects/town_logo_hd.png',
     logoBadgeText: 'Aasceend Town',
     galleryImages: [
@@ -288,11 +289,7 @@ export const PROJECTS: ProjectData[] = [
     approvalStatus: 'BLDA Registered & Endorsed',
     developmentStatus: 'Active Development & Allotment',
     description: 'Aasceend Town is a planned residential township developed with a vision to create an organized and future-ready living environment. Designed to support modern urban growth, the project focuses on structured land development, wide road networks, and a peaceful residential atmosphere. The township is planned to provide a balanced lifestyle where residents can enjoy open spaces, a calm environment, and well-organized infrastructure. Away from city congestion yet connected to growing urban areas, Aasceend Town offers a promising destination for both comfortable living and long-term investment.With its planned layout and development-focused approach, Aasceend Town represents an opportunity to secure land in a developing community built for future expansion and sustainable growth.',
-    // locationDescription: [
-    //   'Aasceend Town is strategically located in a developing area with convenient access to surrounding road networks and nearby urban zones. The location ensures easy connectivity while maintaining a peaceful and residential environment.',
-    //   'Its positioning allows residents and investors to benefit from future infrastructure development and urban expansion, making the project suitable for both residential purposes and long-term investment planning.'
-    // ],
-    locationHighlights: [
+   locationHighlights: [
       'Direct Access via Dhaka–Mawa–Bhanga Expressway (N8)',
       'Jatrabari Interchange & Mayor Hanif Flyover (Central Dhaka Link)',
       'Postogola & Babubazar Bridge Corridors (Old & South Dhaka Access)',
@@ -354,7 +351,7 @@ export const PROJECTS: ProjectData[] = [
     purchaseStatus: 'Started',
     plotAreaPercent: '60% of Total Land',
     facilitiesPercent: '40% of Total Land',
-    standardPlotSizes: '3, 5, 6,10,12 Katha',
+    standardPlotSizes: '3, 5, 6,10,12,20 Katha',
     plotSizes: ['3 Katha', '5 Katha', '6 Katha', '10 Katha', '12 Katha'],
     banglaPlotSizes: '৩, ৫, ১০ কাঠা প্লট',
     roadWidth: '30,40,60,80,100 feet Internal Roads',
@@ -371,8 +368,8 @@ export const PROJECTS: ProjectData[] = [
 
     locationHighlights: [
       'Just 2 minutes drive from the Dhaka-Mawa Expressway',
-      '20 minutes from Motijheel via upgraded flyovers',
-      'Gateway to the southern economic economic corridor of Bangladesh'
+      '20 minutes from Motijheel ',
+     
     ],
     investmentReasons: [
       'Planned development under Aasceend Town Development Limited (ATDL)',
@@ -387,7 +384,7 @@ export const PROJECTS: ProjectData[] = [
       '24/7 security services for complete safety.',
       '100-feet wide main road inside the project.',
       'No internal road is narrower than 30 feet.',
-      'Strategic location near Dhaka–Mawa Highway Expressway',
+      'Strategic location near Dhaka-Mawa Highway Expressway',
       'Attractive investment opportunity',
       'Flexible and buyer-friendly installment facilities',
       'On-site project visit facility available before purchase'
@@ -493,9 +490,9 @@ export const PROJECTS: ProjectData[] = [
       '/assets/images/signature_bay_hotel_featured.jpg',
       '/assets/images/bd_signature_bay_1793789202981.jpg'
     ],
-    location: 'Prime Coastal Tourism Corridor, Bangladesh',
+    location: '',
     banglaLocation: 'প্রাইম কোস্টাল বিচ করিডোর, কক্সবাজার / কুয়াকাটা',
-    totalLandArea: '5 Star Standard Plot Area',
+    totalLandArea: '',
     totalPlots: '',
     purchaseStatus: 'Pre-Booking & Share Allotment Open',
     plotAreaPercent: 'Deluxe, Executive & Presidential Suites',
@@ -529,14 +526,14 @@ export const PROJECTS: ProjectData[] = [
     ],
     amenities: [
       'Rooftop Infinity Swimming Pool', 'Multi-Cuisine Fine Dining', 'Grand Ballroom (1500 capacity)',
-      'Executive Boardrooms', 'Full-Service Luxury Spa', 'State-of-the-art Gym', 'Helipad'
+      'Executive Boardrooms', 'Full-Service Luxury Spa', 'State-of-the-art Gym', 'Helipad',''
     ],
     concernName: 'Aasceend Hotels & Resorts Limited'
   },
   {
     id: 'aasceend-riviera-resort',
     name: 'Aasceend Rivera Resort',
-    banglaName: 'এসেন্ড রিভেরা রিসোর্ট',
+    banglaName: '',
     tagline: 'Own Your Share Of Riverside Tranquility',
     category: 'resort',
     heroImage: '/assets/images/riviera_resort_featured.jpg',
@@ -615,7 +612,7 @@ locationHighlights: [
     location: '',
     banglaLocation: 'প্রাকৃতিক গ্রিন হিল ভ্যালি করিডোর',
     totalLandArea: '',
-    totalPlots: '108 Exclusive Eco-Chalets',
+    totalPlots: '',
     purchaseStatus: 'Exclusive Membership & Ownership',
     plotAreaPercent: 'Natural Forest Reserve & Tea Gardens',
     facilitiesPercent: 'Resort Hub, Spa & Organic Farm',
@@ -635,7 +632,7 @@ locationHighlights: [
     locationHighlights: [
       'EDEN Paradise Resort is designed as a leisure-focused development, with an emphasis on relaxation and natural surroundings',
       'The resort aims to create a welcoming environment where families and individuals can enjoy open spaces and a peaceful lifestyle.',
-      'With a long-term vision, the project seeks to become a destination that brings together recreation, comfort, and harmony with nature.'
+      'With a long-term vision,the project seeks to become a destination that brings together recreation, comfort, and harmony with nature.'
     ],
     investmentReasons: [
       'Opportunity to be part of a growing leisure development',
@@ -660,10 +657,8 @@ locationHighlights: [
     ],
     developerInfo: 'EDEN Paradise Resort is a project of Aasceend Hotel & Resort Limited (AHRL) — a concern of Aasceend Group.',
     amenities: [
-      'Playground', 'Amusement Park', 'School and College',
-      'Mosque', 'Food Court', 'Security Station','Park','Terrace Cafe','Chain Medical','Boat Club','Cricket Academy','College and Hospital','Health Club','Nursing Institute','Graveyard','Ice Skating','IT Village','Swimming Pool Club',
-      'Cineplex','University','Super Shop','Business Point','Shopping Mall','Eco Park','Indoor Theme Park',
-      'Forest Club',
+      'Summit Arena Zone', 'Sports Complex Zone', 'Car Parking',
+      'Exclusive swimming cottage zone','Hilly Cottage Zone','Presidential Duplex Cottage Zone','Lake View Cottage Zone','Eco Cottage Zone','Central Park & Bird Club','Executive Swimming Cottage Zone','Island green Cottage','Maldive Cottage Zone'
     ],
     concernName: 'Aasceend Hotels & Resorts Limited'
   },
@@ -671,7 +666,7 @@ locationHighlights: [
     id: 'ag-dhaka-town',
     name: 'AG Dhaka Town',
     banglaName: '',
-    tagline: 'A Premium Land Project & Smart Urban Living',
+    tagline: '',
     category: 'township',
     heroImage: '/assets/images/ag_dhaka_town_featured.jpg',
     projectLogoUrl: '/assets/projects/ag_dhaka_town_logo_hd.png',
@@ -682,7 +677,7 @@ locationHighlights: [
       '/assets/images/bd_realestate_dev_1793789737606.jpg'
     ],
     location: 'Near Purbachal Express Corridor, Dhaka',
-    banglaLocation: 'পূর্বাচল এক্সপ্রেস করিডোর সংলগ্ন, ঢাকা',
+    banglaLocation: '',
     totalLandArea: '108 Bigha',
     totalPlots: '',
     purchaseStatus: 'Booking Open',
@@ -753,7 +748,7 @@ locationHighlights: [
     plotAreaPercent: '',
     facilitiesPercent: '',
     standardPlotSizes: '',
-    plotSizes: ['Luxury Suites', 'Luxury Cottages'],
+    plotSizes: ['Luxury Cottages'],
     banglaPlotSizes: '',
     roadWidth: 'Eco Buggy Pathways & 40 ft Access Road',
     roadWidthShort: 'Eco Access Pathways',
@@ -795,7 +790,7 @@ locationHighlights: [
     galleryImages: [
       '/assets/images/asceend_six_point_town.jpg'
     ],
-    location: 'Tejgaon Commercial Boulevard, Dhaka',
+    location: '',
     banglaLocation: 'তেজগাঁও কমার্শিয়াল বুলেভার্ড, ঢাকা',
     totalLandArea: '45 Katha Prime Commercial Plot',
     totalPlots: '160 Corporate Suites & Retail Spaces',
@@ -805,7 +800,7 @@ locationHighlights: [
     standardPlotSizes: '1,200 to 8,500 Sq Ft Office Suites',
     plotSizes: ['1,200 Sq Ft', '2,500 Sq Ft', '5,000 Sq Ft', '8,500 Sq Ft'],
     banglaPlotSizes: '১,২০০ থেকে ৮,৫০০ বর্গফুট কর্পোরেট স্পেস',
-    roadWidth: '120 ft Wide Main Road Access with Dedicated Driveways',
+    roadWidth: '120 feet Wide Main Road Access with Dedicated Driveways',
     roadWidthShort: '120 feet Main Road Frontage',
     badgeTag: 'প্রাক-বরাদ্দ চলছে · Pre-Launch Booking',
     verifiedTag: 'RAJUK বাণিজ্যিক অনুমোদনপ্রাপ্ত ও ভূমিকম্প সহনশীল',
@@ -849,10 +844,10 @@ locationHighlights: [
       '/assets/images/eco_resort_featured.jpg',
       '/assets/images/nature.jpg'
     ],
-    location: 'Srimangal Hills, Sylhet',
+    location: '',
     banglaLocation: 'শ্রীমঙ্গল হিলস, সিলেট',
-    totalLandArea: '60 Bigha Natural Valley Reserve',
-    totalPlots: '90 Forest Chalets & Suites',
+    totalLandArea: '',
+    totalPlots: '',
     purchaseStatus: 'Booking Open',
     plotAreaPercent: '25% Low-Density Eco Footprint',
     facilitiesPercent: '75% Protected Forest, Natural Stream & Gardens',
@@ -899,7 +894,7 @@ export const DIVISIONS: DivisionData[] = [
     subtitle: '',
     concernName: 'Aasceend Property Development Limited',
     concernLogoText: 'AASCEEND PROPERTY DEVELOPMENT LIMITED',
-    heroImage: '/assets/sectors/property_development.jpg',
+    heroImage: '/assets/sectors/real_estate_sector.jpg',
     approachTitle: 'Our Approach To Real Estate Development',
     approachDescription: 'A structured development philosophy focused on planning, accessibility, and long-term community growth.',
     capabilities: [
@@ -942,7 +937,7 @@ export const DIVISIONS: DivisionData[] = [
     subtitle: '',
     concernName: 'Aasceend Town Development Limited',
     concernLogoText: 'AASCEEND TOWN DEVELOPMENT LIMITED',
-    heroImage: '/assets/sectors/property_development.jpg',
+    heroImage: '/assets/sectors/town_development.jpg',
     approachTitle: 'Our Approach To Town Planning & Development',
     approachDescription: 'Designing large-scale integrated communities with modern infrastructure, lush open spaces, and world-class amenities.',
     capabilities: [
@@ -1028,7 +1023,7 @@ export const DIVISIONS: DivisionData[] = [
     subtitle: '',
     concernName: 'Aasceend Global Education & Consultancy Limited',
     concernLogoText: 'AASCEEND GLOBAL EDUCATION & CONSULTANCY',
-    heroImage: '/assets/sectors/education.jpg',
+    heroImage: '/assets/sectors/global_education_featured.jpg',
     approachTitle: 'Our Education & Consultancy Approach',
     approachDescription: 'Structured advice, university admissions matching, and dedicated student support.',
     capabilities: [
@@ -1651,35 +1646,38 @@ export const SISTER_CONCERNS: SisterConcernEntry[] = [
   }
 ];
 
+
 export const NEWS_ITEMS: NewsItem[] = [
   {
     id: 'news-1',
-    title: 'Aasceend Group Inaugurates Purbachal Aasceend Town Master Planning Phase',
-    date: 'February 2026',
-    category: 'Real Estate',
-    summary: 'A landmark ceremony attended by civic leaders and urban development experts marked the official launch of earth development works at Purbachal Aasceend Town.',
-    image: 'https://images.unsplash.com/photo-1541888946425-d0fbb186156f?auto=format&fit=crop&w=800&q=80',
-    readTime: '3 min read'
+    title: 'Aasceend Group Showcases Flagship Township Projects at Real Estate Expo',
+    date: '2026',
+    category: 'Events & Expo',
+    summary: 'The Aasceend Property Development Limited and Aasceend Town Development Limited team welcomed visitors and investors at our exhibition pavilion, presenting Purbachal Aasceend Town, Aasceend Eastern Town, Aasceend Town, and Aasceend Green Town.',
+    image: '/assets/images/news_event_expo_2.jpg',
+    readTime: '2 min read'
   },
   {
     id: 'news-2',
-    title: 'Aasceend Systems Announces Cloud Innovation Partnership for Local Enterprises',
-    date: 'January 2026',
-    category: 'Technology',
-    summary: 'Aasceend Systems Limited has rolled out a suite of proprietary enterprise resource tools designed to streamline Bangladeshi supply chains.',
-    image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80',
-    readTime: '4 min read'
+    title: 'Client Advisory & Plot Booking Desk at Aasceend Exhibition Booth',
+    date: '2026',
+    category: 'Real Estate',
+    summary: 'Dedicated advisors from Aasceend Property Development Limited and Aasceend Town Development Limited provided one-on-one consultations on plot sizes, master plans, and installment options.',
+    image: '/assets/images/news_event_expo_1.jpg',
+    readTime: '2 min read'
   },
   {
     id: 'news-3',
-    title: 'Aasceend Foundation Sponsors 100 Higher Education Scholarships',
-    date: 'December 2025',
-    category: 'CSR',
-    summary: 'Continuing its pledge toward community empowerment, Aasceend Foundation awarded complete tuition waivers to underprivileged STEM students.',
-    image: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80',
+    title: 'Aasceend Group Hosts Baridhara DOHS Solo Housing Fair',
+    date: 'May 9–12, 2024',
+    category: 'Housing Fair',
+    summary: 'Aasceend Group welcomed prospective buyers and investors to the Baridhara DOHS Solo Housing Fair, featuring plot showcases, special fair pricing, and on-site consultations for flagship township projects.',
+    image: '/assets/images/news_event_baridhara_fair.jpg',
     readTime: '2 min read'
   }
 ];
+
+
 
 export const GALLERY_PHOTOS = [
   { url: '/assets/sectors/property_development.jpg', title: 'Real Estate — Aasceend Property Development Limited', category: 'Real Estate' },
@@ -1692,6 +1690,8 @@ export const GALLERY_PHOTOS = [
   { url: '/assets/sectors/logistics.jpg', title: 'Logistics — Aasceend Logistics Limited', category: 'Logistics' },
   { url: '/assets/sectors/media.jpg', title: 'Media — Aasceend Media Limited', category: 'Media' }
 ];
+
+
 
 export const GALLERY_VIDEOS = [
   {

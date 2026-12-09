@@ -38,9 +38,7 @@ export const SustainabilityView: React.FC<SustainabilityViewProps> = ({
           <h1 className="text-3xl sm:text-5xl font-extrabold font-heading text-white">
             Sustainability & Environmental 
           </h1>
-          {/* <p className="text-sm sm:text-base text-white font-light">
-            Preserving Bangladesh’s natural waterways, fertile soil, and biodiversity for generations to come.
-          </p> */}
+        
         </div>
       </section>
 
@@ -70,7 +68,7 @@ export const SustainabilityView: React.FC<SustainabilityViewProps> = ({
                 ? 'bg-green-600 text-white shadow-md'
                 : 'text-neutral-600 dark:text-neutral-300 hover:text-green-600'
             }`}
-          >
+           >
             Corporate Social Responsibility (CSR)
           </button>
         </div>
@@ -92,10 +90,6 @@ export const SustainabilityView: React.FC<SustainabilityViewProps> = ({
               <p>
                At Aascend Group, we believe progress means balancing growth with responsibility. In real estate, that means designing around the needs of the people who will live and work in our developments, respecting the communities around them, and considering how each project will serve those needs over time. We bring that perspective to every decision, from planning and design to construction and delivery.
               </p>
-
-              {/* <p>
-                Aasceend Group recognizes that <strong>Sustainable Development</strong> is the essential term for balancing environment and anthropocentrism, ensuring that our society and economy develop strictly within the earth's carrying capacity.
-              </p> */}
             </div>
           </section>
 
@@ -114,9 +108,7 @@ export const SustainabilityView: React.FC<SustainabilityViewProps> = ({
                   <span className="text-xs font-mono font-bold text-white uppercase tracking-widest">
                     Green Infrastructure
                   </span>
-                  {/* <h3 className="text-xl font-bold font-heading text-white mt-1">
-                    40% Minimum Open Space & Waterway Protection in All Townships
-                  </h3> */}
+             
                 </div>
               </div>
             </div>
@@ -134,7 +126,7 @@ export const SustainabilityView: React.FC<SustainabilityViewProps> = ({
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {[
+               {[
                 { title: 'Regulatory Excellence', text: 'Comply with and exceed all relevant environmental regulatory requirements.' },
                 { title: 'Constant Monitoring', text: 'Continually improve and monitor our environmental performance metrics.' },
                 { title: 'Impact Reduction', text: 'Proactively reduce environmental impacts across all project lifecycles.' },
@@ -159,20 +151,10 @@ export const SustainabilityView: React.FC<SustainabilityViewProps> = ({
           </section>
 
           {/* Track Record of Innovation */}
-          {/* <section className="max-w-4xl mx-auto px-4 sm:px-6">
-            <div className="bg-green-900 text-white rounded-3xl p-8 sm:p-10 shadow-xl border border-green-700 text-center space-y-4">
-              <h3 className="text-2xl font-bold font-heading text-white">
-                A Track Record of Innovation
-              </h3>
-              <p className="text-sm text-emerald-100 max-w-2xl mx-auto leading-relaxed">
-                From designing efficient industries that require less fossil fuel consumption to implementing multi-stage process water filtration, Aasceend Group has a long history of providing pioneering, environment-friendly solutions for developing the nation's infrastructure.
-              </p>
-            </div>
-          </section> */}
-
-        </div>
+       </div>
       ) : (
         /* CSR TAB */
+
         <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-12">
           <div className="bg-white dark:bg-neutral-900 rounded-3xl p-5 sm:p-8 lg:p-12 border border-neutral-200 dark:border-neutral-800 shadow-sm space-y-6 text-neutral-700 dark:text-neutral-300 leading-relaxed">
             <h2 className="text-2xl font-bold font-heading text-green-600 dark:text-white">
@@ -187,7 +169,7 @@ export const SustainabilityView: React.FC<SustainabilityViewProps> = ({
                 <HeartHandshake className="w-8 h-8 text-green-600 mb-2" />
                 <h4 className="font-bold text-base text-neutral-900 dark:text-white">Education For Every Child</h4>
                 <p className="text-xs text-neutral-500 dark:text-neutral-400">
-                  Providing full scholarships, backpacks, and STEM tutoring to children from underserved families in Narayanganj and Munshiganj.
+                  Providing full scholarships,backpacks, and STEM tutoring to children from understands families in Narayanganj and Munshiganj.
                 </p>
               </div>
 

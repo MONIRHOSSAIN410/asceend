@@ -52,7 +52,9 @@ export const DivisionDetailView: React.FC<DivisionDetailViewProps> = ({
           <img
             src={division.heroImage}
             alt={division.name}
-            className="w-full h-full object-cover opacity-30"
+            className={`w-full h-full object-cover opacity-30 ${
+              division.id === 'education' ? 'object-top' : 'object-center'
+            }`}
           />
           <div className="absolute inset-0 bg-linear-to-t from-neutral-950 via-neutral-900/80 to-transparent" />
         </div>
@@ -70,13 +72,25 @@ export const DivisionDetailView: React.FC<DivisionDetailViewProps> = ({
 
       {/* 2. Primary Sector Overview Image & Introductory Statement */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="rounded-3xl overflow-hidden aspect-16/10 sm:aspect-21/9 shadow-2xl relative border border-neutral-200 dark:border-neutral-800">
+        <div
+          className={`rounded-3xl overflow-hidden shadow-2xl relative border border-neutral-200 dark:border-neutral-800 ${
+            division.id === 'education'
+              ? 'w-full aspect-16/10'
+              : 'aspect-16/10 sm:aspect-21/9'
+          }`}
+        >
           <img
             src={division.heroImage}
             alt={division.name}
-            className="w-full h-full object-cover"
+            className={`w-full h-full object-cover ${
+              division.id === 'education'
+                ? 'object-[center_22%]'
+                : division.id === 'real-estate'
+                ? 'object-[center_65%]'
+                : 'object-center'
+            }`}
           />
-          <div className="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent pointer-events-none" />
           <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 text-white max-w-2xl">
             <h3 className="text-lg sm:text-2xl font-bold font-heading mb-1 text-white">
               {division.concernName}
@@ -128,9 +142,9 @@ export const DivisionDetailView: React.FC<DivisionDetailViewProps> = ({
               <h2 className="text-2xl sm:text-3xl font-extrabold font-heading text-green-600 dark:text-white uppercase tracking-wider">
                 Projects In Progress
               </h2>
-              <p className="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 mt-1">
+              {/* <p className="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 mt-1">
                 Explore active master-planned developments in this division
-              </p>
+              </p> */}
             </div>
 
             <div className="space-y-12">
@@ -234,9 +248,9 @@ export const DivisionDetailView: React.FC<DivisionDetailViewProps> = ({
           <div className="text-lg font-extrabold font-heading text-neutral-900 dark:text-white tracking-wide">
             {division.concernLogoText}
           </div>
-          <div className="text-xs text-green-600 dark:text-green-400 font-semibold mt-1">
+          {/* <div className="text-xs text-green-600 dark:text-green-400 font-semibold mt-1">
             An Enterprise of Aasceend Group
-          </div>
+          </div> */}
         </div>
       </section>
 

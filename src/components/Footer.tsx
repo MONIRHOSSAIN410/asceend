@@ -15,11 +15,11 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onRequestCall }) => 
         <div className="bg-linear-to-r from-green-900 via-green-800 to-green-900 rounded-2xl p-5 sm:p-8 shadow-xl border border-emerald-700/50 flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="text-center md:text-left">
             <h3 className="text-xl sm:text-2xl font-bold font-heading text-white mb-1">
-              Ready to Build Your Dream? Let’s Start the Conversation.
+              Ready to Build Your Dream? Let’s Start the Conversation
             </h3>
-            <p className="text-emerald-200 text-sm">
+            {/* <p className="text-emerald-200 text-sm">
               Connect with our senior property advisors for exclusive project briefings and site visits.
-            </p>
+            </p> */}
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-3 shrink-0">
@@ -75,18 +75,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onRequestCall }) => 
               >
                 <Facebook className="w-4 h-4 fill-current" />
               </a>
-
-              <a
-                href="https://www.instagram.com/purbachal_aasceend_town/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-lg bg-green-900/80 hover:bg-[#E4405F] flex items-center justify-center text-green-200 hover:text-white transition-colors"
-                aria-label="Purbachal Aasceend Town on Instagram"
-                title="Purbachal Aasceend Town on Instagram"
-              >
-                <Instagram className="w-4 h-4" />
-              </a>
-
               <a
                 href="https://www.youtube.com/@AasceendGreenTown"
                 target="_blank"
@@ -140,14 +128,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onRequestCall }) => 
                     <Phone className="w-3.5 h-3.5 text-green-400" />
                     <span className="font-mono">+880 1896-006310</span>
                   </a>
-                  <a
-                    href="mailto:info@aasceend.com"
-                    className="flex items-center gap-2 text-green-300 hover:text-white transition-colors"
-                  >
-                    <Mail className="w-3.5 h-3.5 text-green-400" />
-                    <span>info@aasceend.com</span>
-                  </a>
-                </div>
+                 </div>
               </div>
 
               {/* Branch Offices */}
@@ -204,30 +185,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onRequestCall }) => 
           </div>
         </div>
       </div>
-
-      {/* Giant Bottom Brand Watermark */}
-      {/* <div className="relative w-full overflow-hidden select-none pointer-events-none mt-8 sm:mt-12 flex justify-center items-end"> */}
-        {/* Ambient Center Spotlight Glow */}
-        {/* <div
-          className="absolute bottom-0 left-1/2 -translate-x-1/2 w-150 sm:w-225 lg:w-300 h-80 pointer-events-none"
-          style={{
-            background: 'radial-gradient(ellipse 50% 60% at 50% 100%, rgba(16, 185, 129, 0.28) 0%, rgba(5, 150, 105, 0.12) 45%, rgba(5, 46, 22, 0) 75%)',
-          }}
-        />
-
-        <span
-          className="relative text-center font-black tracking-[-0.035em] leading-none whitespace-nowrap block"
-          style={{
-            fontSize: 'clamp(2.75rem, 11.5vw, 12.5rem)',
-            background: 'linear-gradient(90deg, rgba(8, 138, 26, 0.12) 0%, rgba(255,255,255,0.35) 24%, rgba(255,255,255,1) 50%, rgba(255,255,255,0.35) 76%, rgba(255,255,255,0.12) 100%)',
-            WebkitBackgroundClip: 'text',
-            WebkitTextFillColor: 'transparent',
-            marginBottom: '-0.15em',
-          }}
-        >
-          Aasceend Group
-        </span> */}
-      {/* </div> */}
-    </footer>
+</footer>
   );
 };
