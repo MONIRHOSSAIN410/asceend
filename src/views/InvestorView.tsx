@@ -32,7 +32,21 @@ export const InvestorView: React.FC<InvestorViewProps> = ({ onNavigate, onReques
           />
           <div className="absolute inset-0 bg-linear-to-t from-neutral-950 via-neutral-900/80 to-transparent" />
         </div>
+<<<<<<< HEAD
         </section>
+=======
+
+        {/* <div className="relative z-10 max-w-4xl mx-auto px-4 text-center space-y-3">
+       
+          <h1 className="text-3xl sm:text-5xl font-extrabold font-heading text-white">
+            Investment Relations
+          </h1>
+          <p className="text-lg text-green-300 font-light">
+            Building Value Through Trust and Transparency
+          </p>
+        </div> */}
+      </section>
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
 
       {/* 2. Overview Intro */}
       

@@ -1,6 +1,12 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
+<<<<<<< HEAD
 import { defineConfig } from 'vite';
+=======
+import path from 'path';
+import {defineConfig} from 'vite';
+import 'dotenv/config';
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
 
 export default defineConfig(() => {
   return {

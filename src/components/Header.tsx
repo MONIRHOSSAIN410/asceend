@@ -31,6 +31,7 @@ const HOTEL_RESORT_PROJECTS = [
   { id: 'chhoya-soa-resort', name: 'Soa Resort' },
 ];
 
+<<<<<<< HEAD
 const NAVBAR_DIVISIONS = DIVISIONS.filter(
   (div) => div.id !== 'ag-six-point' && div.id !== 'ag-media-communications'
 );
@@ -38,6 +39,12 @@ const NAVBAR_DIVISIONS = DIVISIONS.filter(
 const NAVBAR_PROJECTS = PROJECTS.filter(
   (proj) => proj.id !== 'ag-six-point-town' && proj.id !== 'ag-six-point-resort'
 );
+=======
+const AG_SIX_POINT_PROJECTS = [
+  { id: 'ag-six-point-town', name: 'AG Six Point Town' },
+  { id: 'ag-six-point-resort', name: 'AG Six Point Resort' },
+];
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
 
 interface HeaderProps {
   currentView: PageView;
@@ -65,6 +72,10 @@ export const Header: React.FC<HeaderProps> = ({
     'real-estate': false,
     'town-development': false,
     'hotel-resort': false,
+<<<<<<< HEAD
+=======
+    'ag-six-point': false,
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
   });
 
   const toggleMobileAccordion = (section: string) => {
@@ -87,6 +98,10 @@ export const Header: React.FC<HeaderProps> = ({
   const [propertySubmenuOpen, setPropertySubmenuOpen] = useState(false);
   const [townSubmenuOpen, setTownSubmenuOpen] = useState(false);
   const [hotelSubmenuOpen, setHotelSubmenuOpen] = useState(false);
+<<<<<<< HEAD
+=======
+  const [agSixPointSubmenuOpen, setAgSixPointSubmenuOpen] = useState(false);
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
   const [isNavbarVisible, setIsNavbarVisible] = useState(true);
   const [isPastHero, setIsPastHero] = useState(false);
   const lastScrollY = useRef(0);
@@ -97,6 +112,10 @@ export const Header: React.FC<HeaderProps> = ({
     setPropertySubmenuOpen(false);
     setTownSubmenuOpen(false);
     setHotelSubmenuOpen(false);
+<<<<<<< HEAD
+=======
+    setAgSixPointSubmenuOpen(false);
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
   };
 
   // Close dropdown on outside click
@@ -276,7 +295,11 @@ export const Header: React.FC<HeaderProps> = ({
             <button
               type="button"
               onClick={() => handleNav({ type: 'home' })}
+<<<<<<< HEAD
               className={`px-2.5 2xl:px-3 py-2 rounded-md transition-colors whitespace-nowrap cursor-pointer ${
+=======
+              className={`px-2.5 2xl:px-3 py-2 rounded-md transition-colors whitespace-nowrap ${
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                 currentView.type === 'home'
                   ? 'text-emerald-400 font-bold'
                   : 'text-neutral-200 hover:text-emerald-400 font-medium'
@@ -291,7 +314,11 @@ export const Header: React.FC<HeaderProps> = ({
                 type="button"
                 onClick={() => setActiveDropdown(activeDropdown === 'about' ? null : 'about')}
                 onMouseEnter={() => setActiveDropdown('about')}
+<<<<<<< HEAD
                 className={`flex items-center gap-1 px-2.5 2xl:px-3 py-2 rounded-md transition-colors whitespace-nowrap cursor-pointer ${
+=======
+                className={`flex items-center gap-1 px-2.5 2xl:px-3 py-2 rounded-md transition-colors whitespace-nowrap ${
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                   ['about', 'leader', 'investor', 'privacy', 'accreditations'].includes(currentView.type)
                     ? 'text-green-400 font-bold'
                     : 'text-neutral-200 hover:text-green-400 font-medium'
@@ -325,7 +352,11 @@ export const Header: React.FC<HeaderProps> = ({
                     onClick={() => handleNav({ type: 'leader', leaderId: 'ceo' })}
                     className="w-full text-left px-4 py-2 hover:bg-neutral-100 hover:text-green-700 flex flex-col transition-colors cursor-pointer"
                   >
+<<<<<<< HEAD
                     <span className="font-bold text-xs text-neutral-800">Founder, Senior Chief Advisor, MD &amp; CEO</span>
+=======
+                    <span className="font-bold text-xs text-neutral-800">Founder, Senior Chief Advisor, MD & CEO</span>
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                     <span className="text-[11px] text-neutral-700 font-semibold">Khondokar Mohibur Rahman</span>
                   </button>
 
@@ -352,16 +383,25 @@ export const Header: React.FC<HeaderProps> = ({
                     onClick={() => handleNav({ type: 'leader', leaderId: 'deputy-md' })}
                     className="w-full text-left px-4 py-2 hover:bg-neutral-100 hover:text-green-700 flex flex-col transition-colors cursor-pointer"
                   >
+<<<<<<< HEAD
                     <span className="font-bold text-xs text-neutral-800">Founder, Chief Advisor, Deputy Managing Director</span>
+=======
+                    <span className="font-bold text-xs text-neutral-800">Founder, Chief Advisor, Deputy Managing Director  </span>
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                     <span className="text-[11px] text-neutral-700 font-semibold">Khandoker Moinur Rahman</span>
                   </button>
 
                   <div className="h-px bg-neutral-200 my-1" />
 
                   <button
+<<<<<<< HEAD
                     type="button"
                     onClick={() => handleNav({ type: 'privacy' })}
                     className="w-full text-left px-4 py-2 hover:bg-neutral-100 hover:text-green-700 flex items-center gap-2.5 transition-colors text-neutral-800 cursor-pointer"
+=======
+                    onClick={() => handleNav({ type: 'privacy' })}
+                    className="w-full text-left px-4 py-2 hover:bg-neutral-100 hover:text-green-700 flex items-center gap-2.5 transition-colors text-neutral-800"
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                   >
                     <ShieldCheck className="w-4 h-4 text-green-700" />
                     <span>Privacy Policy</span>
@@ -385,7 +425,11 @@ export const Header: React.FC<HeaderProps> = ({
                 type="button"
                 onClick={() => setActiveDropdown(activeDropdown === 'divisions' ? null : 'divisions')}
                 onMouseEnter={() => setActiveDropdown('divisions')}
+<<<<<<< HEAD
                 className={`flex items-center gap-1 px-2.5 2xl:px-3 py-2 rounded-md transition-colors whitespace-nowrap cursor-pointer ${
+=======
+                className={`flex items-center gap-1 px-2.5 2xl:px-3 py-2 rounded-md transition-colors whitespace-nowrap ${
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                   currentView.type === 'division' || currentView.type === 'sector'
                     ? 'text-green-400 font-bold'
                     : 'text-neutral-200 hover:text-green-400 font-medium'
@@ -403,10 +447,18 @@ export const Header: React.FC<HeaderProps> = ({
                   }}
                   className="absolute left-0 top-full w-80 bg-white backdrop-blur-md rounded-xl shadow-2xl border border-neutral-200 py-2 z-50 text-neutral-800 text-sm overflow-visible"
                 >
+<<<<<<< HEAD
                   {NAVBAR_DIVISIONS.map((div) => {
                     const isPropertyDev = div.id === 'real-estate';
                     const isTownDev = div.id === 'town-development';
                     const isHotelResort = div.id === 'hotel-resort';
+=======
+                  {DIVISIONS.map((div) => {
+                    const isPropertyDev = div.id === 'real-estate';
+                    const isTownDev = div.id === 'town-development';
+                    const isHotelResort = div.id === 'hotel-resort';
+                    const isAgSixPoint = div.id === 'ag-six-point';
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
 
                     if (isPropertyDev) {
                       return (
@@ -417,6 +469,10 @@ export const Header: React.FC<HeaderProps> = ({
                             setPropertySubmenuOpen(true);
                             setTownSubmenuOpen(false);
                             setHotelSubmenuOpen(false);
+<<<<<<< HEAD
+=======
+                            setAgSixPointSubmenuOpen(false);
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                           }}
                         >
                           <button
@@ -435,6 +491,10 @@ export const Header: React.FC<HeaderProps> = ({
                               setPropertySubmenuOpen(true);
                               setTownSubmenuOpen(false);
                               setHotelSubmenuOpen(false);
+<<<<<<< HEAD
+=======
+                              setAgSixPointSubmenuOpen(false);
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                             }}
                             className={`absolute left-full top-0 ml-1.5 w-64 bg-white backdrop-blur-md rounded-xl shadow-2xl border border-neutral-200 py-2 z-50 text-neutral-800 text-sm before:absolute before:-left-3 before:top-0 before:bottom-0 before:w-3 before:content-[''] transition-all duration-150 ${
                               propertySubmenuOpen
@@ -472,6 +532,10 @@ export const Header: React.FC<HeaderProps> = ({
                             setTownSubmenuOpen(true);
                             setPropertySubmenuOpen(false);
                             setHotelSubmenuOpen(false);
+<<<<<<< HEAD
+=======
+                            setAgSixPointSubmenuOpen(false);
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                           }}
                         >
                           <button
@@ -490,6 +554,10 @@ export const Header: React.FC<HeaderProps> = ({
                               setTownSubmenuOpen(true);
                               setPropertySubmenuOpen(false);
                               setHotelSubmenuOpen(false);
+<<<<<<< HEAD
+=======
+                              setAgSixPointSubmenuOpen(false);
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                             }}
                             className={`absolute left-full top-0 ml-1.5 w-64 bg-white backdrop-blur-md rounded-xl shadow-2xl border border-neutral-200 py-2 z-50 text-neutral-800 text-sm before:absolute before:-left-3 before:top-0 before:bottom-0 before:w-3 before:content-[''] transition-all duration-150 ${
                               townSubmenuOpen
@@ -527,6 +595,10 @@ export const Header: React.FC<HeaderProps> = ({
                             setHotelSubmenuOpen(true);
                             setPropertySubmenuOpen(false);
                             setTownSubmenuOpen(false);
+<<<<<<< HEAD
+=======
+                            setAgSixPointSubmenuOpen(false);
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                           }}
                         >
                           <button
@@ -545,6 +617,10 @@ export const Header: React.FC<HeaderProps> = ({
                               setHotelSubmenuOpen(true);
                               setPropertySubmenuOpen(false);
                               setTownSubmenuOpen(false);
+<<<<<<< HEAD
+=======
+                              setAgSixPointSubmenuOpen(false);
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                             }}
                             className={`absolute left-full top-0 ml-1.5 w-64 bg-white backdrop-blur-md rounded-xl shadow-2xl border border-neutral-200 py-2 z-50 text-neutral-800 text-sm before:absolute before:-left-3 before:top-0 before:bottom-0 before:w-3 before:content-[''] transition-all duration-150 ${
                               hotelSubmenuOpen
@@ -573,6 +649,66 @@ export const Header: React.FC<HeaderProps> = ({
                       );
                     }
 
+<<<<<<< HEAD
+=======
+                    if (isAgSixPoint) {
+                      return (
+                        <div
+                          key={div.id}
+                          className="relative group/agsix"
+                          onMouseEnter={() => {
+                            setAgSixPointSubmenuOpen(true);
+                            setPropertySubmenuOpen(false);
+                            setTownSubmenuOpen(false);
+                            setHotelSubmenuOpen(false);
+                          }}
+                        >
+                          <button
+                            onClick={() => handleNav({ type: 'division', divisionId: div.id })}
+                            className={`w-full text-left px-3.5 py-1.5 hover:bg-neutral-100 hover:text-green-700 flex items-center justify-between transition-colors ${
+                              agSixPointSubmenuOpen ? 'bg-neutral-100 text-green-700 font-semibold' : 'text-neutral-800'
+                            }`}
+                          >
+                            <span className="font-medium text-xs pr-2 leading-tight">{div.name}</span>
+                            <ChevronRight className={`w-3.5 h-3.5 shrink-0 transition-transform ${agSixPointSubmenuOpen ? 'text-green-600 translate-x-0.5' : 'text-neutral-500'}`} />
+                          </button>
+
+                          {/* Flyout Submenu for AG Six Point Limited */}
+                          <div
+                            onMouseEnter={() => {
+                              setAgSixPointSubmenuOpen(true);
+                              setPropertySubmenuOpen(false);
+                              setTownSubmenuOpen(false);
+                              setHotelSubmenuOpen(false);
+                            }}
+                            className={`absolute left-full top-0 ml-1.5 w-64 bg-white backdrop-blur-md rounded-xl shadow-2xl border border-neutral-200 py-2 z-50 text-neutral-800 text-sm before:absolute before:-left-3 before:top-0 before:bottom-0 before:w-3 before:content-[''] transition-all duration-150 ${
+                              agSixPointSubmenuOpen
+                                ? 'opacity-100 visible pointer-events-auto'
+                                : 'opacity-0 invisible pointer-events-none'
+                            }`}
+                          >
+                            <div className="px-3.5 py-1 text-[11px] font-bold text-green-700 uppercase tracking-wider border-b border-neutral-100 mb-1">
+                              Signature Projects
+                            </div>
+                            {AG_SIX_POINT_PROJECTS.map((proj) => (
+                              <button
+                                key={proj.id}
+                                onClick={(e) => {
+                                  e.stopPropagation();
+                                  handleNav({ type: 'project', projectId: proj.id });
+                                }}
+                                className="w-full text-left px-3.5 py-2 hover:bg-green-50 hover:text-green-700 flex items-center justify-between transition-colors text-neutral-700 group/sub"
+                              >
+                                <span className="font-medium text-xs group-hover/sub:translate-x-0.5 transition-transform">{proj.name}</span>
+                                <ChevronRight className="w-3 h-3 text-neutral-400 group-hover/sub:text-green-600" />
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                      );
+                    }
+
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                     return (
                       <button
                         key={div.id}
@@ -597,7 +733,11 @@ export const Header: React.FC<HeaderProps> = ({
                 type="button"
                 onClick={() => setActiveDropdown(activeDropdown === 'projects' ? null : 'projects')}
                 onMouseEnter={() => setActiveDropdown('projects')}
+<<<<<<< HEAD
                 className={`flex items-center gap-1 px-2.5 2xl:px-3 py-2 rounded-md transition-colors whitespace-nowrap cursor-pointer ${
+=======
+                className={`flex items-center gap-1 px-2.5 2xl:px-3 py-2 rounded-md transition-colors whitespace-nowrap ${
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                   currentView.type === 'project'
                     ? 'text-emerald-400 font-bold'
                     : 'text-neutral-200 hover:text-green-400 font-medium'
@@ -664,7 +804,11 @@ export const Header: React.FC<HeaderProps> = ({
                 type="button"
                 onClick={() => setActiveDropdown(activeDropdown === 'media' ? null : 'media')}
                 onMouseEnter={() => setActiveDropdown('media')}
+<<<<<<< HEAD
                 className={`flex items-center gap-1 px-2.5 2xl:px-3 py-2 rounded-md transition-colors whitespace-nowrap cursor-pointer ${
+=======
+                className={`flex items-center gap-1 px-2.5 2xl:px-3 py-2 rounded-md transition-colors whitespace-nowrap ${
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                   currentView.type === 'media'
                     ? 'text-green-400 font-bold'
                     : 'text-neutral-200 hover:text-green-400 font-medium'
@@ -719,7 +863,11 @@ export const Header: React.FC<HeaderProps> = ({
                 type="button"
                 onClick={() => setActiveDropdown(activeDropdown === 'sustainability' ? null : 'sustainability')}
                 onMouseEnter={() => setActiveDropdown('sustainability')}
+<<<<<<< HEAD
                 className={`flex items-center gap-1 px-2.5 2xl:px-3 py-2 rounded-md transition-colors whitespace-nowrap cursor-pointer ${
+=======
+                className={`flex items-center gap-1 px-2.5 2xl:px-3 py-2 rounded-md transition-colors whitespace-nowrap ${
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                   currentView.type === 'sustainability'
                     ? 'text-green-500 font-bold'
                     : 'text-neutral-200 hover:text-green-500 font-medium'
@@ -762,7 +910,11 @@ export const Header: React.FC<HeaderProps> = ({
             <button
               type="button"
               onClick={() => handleNav({ type: 'contact' })}
+<<<<<<< HEAD
               className={`px-2.5 2xl:px-3 py-2 rounded-md transition-colors whitespace-nowrap cursor-pointer ${
+=======
+              className={`px-2.5 2xl:px-3 py-2 rounded-md transition-colors whitespace-nowrap ${
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                 currentView.type === 'contact'
                   ? 'text-green-400 font-bold'
                   : 'text-neutral-200 hover:text-green-400 font-medium'
@@ -883,7 +1035,10 @@ export const Header: React.FC<HeaderProps> = ({
         {/* 1. ABOUT AASCEEND Accordion */}
         <div className="border-b border-neutral-100">
           <button
+<<<<<<< HEAD
             type="button"
+=======
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
             onClick={() => toggleMobileAccordion('about')}
             aria-expanded={mobileAccordions.about}
             className="w-full flex items-center justify-between py-4 text-left text-xs font-bold tracking-wide text-green-700 cursor-pointer"
@@ -945,7 +1100,10 @@ export const Header: React.FC<HeaderProps> = ({
               <div className="h-px bg-neutral-100 my-1.5" />
 
               <button
+<<<<<<< HEAD
                 type="button"
+=======
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                 onClick={() => handleNav({ type: 'privacy' })}
                 className="w-full text-left px-3 py-2 rounded-lg hover:bg-green-50 flex items-center gap-2.5 text-xs font-medium text-neutral-700 hover:text-green-700 transition-colors cursor-pointer"
               >
@@ -981,8 +1139,13 @@ export const Header: React.FC<HeaderProps> = ({
 
           {mobileAccordions.divisions && (
             <div className="pb-3 pt-1 space-y-1 animate-in fade-in duration-200">
+<<<<<<< HEAD
               {NAVBAR_DIVISIONS.map((div) => {
                 const hasSubmenu = ['real-estate', 'town-development', 'hotel-resort'].includes(div.id);
+=======
+              {DIVISIONS.map((div) => {
+                const hasSubmenu = ['real-estate', 'town-development', 'hotel-resort', 'ag-six-point'].includes(div.id);
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                 const isSubOpen = Boolean(mobileSubmenus[div.id]);
 
                 return (
@@ -1083,6 +1246,29 @@ export const Header: React.FC<HeaderProps> = ({
                             </div>
                           </>
                         )}
+<<<<<<< HEAD
+=======
+
+                        {div.id === 'ag-six-point' && (
+                          <>
+                            <div className="text-[10px] uppercase font-bold text-neutral-500 px-2 pt-0.5 tracking-wider">
+                              Signature Projects
+                            </div>
+                            <div className="space-y-0.5">
+                              {AG_SIX_POINT_PROJECTS.map((proj) => (
+                                <button
+                                  key={proj.id}
+                                  onClick={() => handleNav({ type: 'project', projectId: proj.id })}
+                                  className="w-full text-left py-1.5 px-2 text-xs text-neutral-700 hover:text-green-700 hover:bg-white rounded-md transition-colors flex items-center justify-between cursor-pointer"
+                                >
+                                  <span>{proj.name}</span>
+                                  <ChevronRight className="w-3 h-3 text-neutral-400" />
+                                </button>
+                              ))}
+                            </div>
+                          </>
+                        )}
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                       </div>
                     )}
                   </div>
@@ -1113,7 +1299,11 @@ export const Header: React.FC<HeaderProps> = ({
                 Mega Townships
               </div>
               <div className="space-y-0.5">
+<<<<<<< HEAD
                 {NAVBAR_PROJECTS.filter(p => p.category === 'township').map((proj) => (
+=======
+                {PROJECTS.filter(p => p.category === 'township').map((proj) => (
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                   <button
                     key={proj.id}
                     onClick={() => handleNav({ type: 'project', projectId: proj.id })}
@@ -1134,7 +1324,11 @@ export const Header: React.FC<HeaderProps> = ({
                 Hospitality &amp; Resorts
               </div>
               <div className="space-y-0.5">
+<<<<<<< HEAD
                 {NAVBAR_PROJECTS.filter(p => p.category !== 'township').map((proj) => (
+=======
+                {PROJECTS.filter(p => p.category !== 'township').map((proj) => (
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                   <button
                     key={proj.id}
                     onClick={() => handleNav({ type: 'project', projectId: proj.id })}

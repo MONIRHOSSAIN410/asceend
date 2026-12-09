@@ -15,7 +15,13 @@ const PREFERRED_ORDER = [
   'media',
   'foundation',
   'hotels-resorts',
+<<<<<<< HEAD
   'aasceend-limited'
+=======
+  'aasceend-limited',
+  'ag-six-point',
+  'ag-media-communications'
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
 ];
 
 const EXCLUDED_CONCERN_IDS = new Set(['ag-six-point', 'ag-media-communications']);
@@ -47,7 +53,13 @@ const LOGO_OPTICAL_SCALE: Record<string, number> = {
   'media': 0.95,
   'foundation': 0.95,
   'hotels-resorts': 0.95,
+<<<<<<< HEAD
   'asceend-limited': 0.96
+=======
+  'asceend-limited': 0.96,
+  'ag-six-point': 0.96,
+  'ag-media-communications': 0.95
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
 };
 // 4 duplicated sets provide a deep buffer for seamless wrap-around in both directions
 const INFINITE_ITEMS = [
@@ -204,9 +216,13 @@ export const SisterConcernsCarousel: React.FC<SisterConcernsCarouselProps> = ({
         }
 
         // Apply hardware-accelerated transform directly
+<<<<<<< HEAD
 
         
         track.style.transform =`translate3d(${-currentOffsetRef.current}px, 0, 0)`;
+=======
+        track.style.transform = `translate3d(${-currentOffsetRef.current}px, 0, 0)`;
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
       }
 
       animIdRef.current = requestAnimationFrame(animate);
@@ -224,7 +240,10 @@ export const SisterConcernsCarousel: React.FC<SisterConcernsCarouselProps> = ({
   }, []);
 
   // Arrow controls: smoothly nudge forward or backward by 1 card
+<<<<<<< HEAD
 
+=======
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
   const handlePrev = useCallback(() => {
     const cardW = cardWidthRef.current;
     if (cardW > 0) {
@@ -239,8 +258,12 @@ export const SisterConcernsCarousel: React.FC<SisterConcernsCarouselProps> = ({
     }
   }, []);
 
+<<<<<<< HEAD
   // Pointer drag interactions ("cursor take smooth cholte thakbe")
 
+=======
+  // Pointer drag interactions ("cursor dhorle smooth cholte thakbe")
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
   const handlePointerDown = (event: React.PointerEvent<HTMLDivElement>) => {
     if (!event.isPrimary || event.button !== 0 || dragStartRef.current) return;
 
@@ -313,6 +336,12 @@ export const SisterConcernsCarousel: React.FC<SisterConcernsCarouselProps> = ({
           SISTER CONCERNS
         </h2>
         <div className="w-12 h-1  mx-auto mt-2 rounded-full" />
+<<<<<<< HEAD
+=======
+        {/* <p className="text-xs sm:text-sm text-neutral-600 mt-2 max-w-xl mx-auto">
+          Driving diversified industrial, real estate, technological, and agricultural innovation across Bangladesh.
+        </p> */}
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
       </div>
 
       <div
@@ -388,7 +417,11 @@ export const SisterConcernsCarousel: React.FC<SisterConcernsCarouselProps> = ({
                   title={`${concern.name} · ${concern.sector}`}
                   className="bg-white rounded-2xl border border-neutral-200/90 shadow-xs hover:shadow-md hover:border-green-500/60 transition-all duration-300 h-28 sm:h-32 flex items-center justify-center px-4 py-3 sm:px-5 sm:py-3.5 group hover:-translate-y-1 relative cursor-pointer overflow-hidden"
                 >
+<<<<<<< HEAD
                   <div className="w-44 sm:w-48 h-16 sm:h-18 flex items-center justify-center pointer-events-none transition-transform duration-300 group-hover:scale-105">
+=======
+                  <div className="w-44 sm:w-48 h-16 sm:h-[72px] flex items-center justify-center pointer-events-none transition-transform duration-300 group-hover:scale-105">
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                     <img
                       src={concern.logoUrl}
                       alt={concern.name}

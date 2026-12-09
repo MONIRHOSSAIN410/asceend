@@ -73,7 +73,11 @@ export const PrivacyPolicyView: React.FC<PrivacyPolicyViewProps> = ({ onNavigate
       </section>
 
       {/* 2. Interactive Section Jump Pills */}
+<<<<<<< HEAD
       <div className="sticky top-15 sm:top-17 z-30 bg-white/95 dark:bg-neutral-900/95 backdrop-blur-md border-y border-neutral-200 dark:border-neutral-800 shadow-xs">
+=======
+      <div className="sticky top-[60px] sm:top-[68px] z-30 bg-white/95 dark:bg-neutral-900/95 backdrop-blur-md border-y border-neutral-200 dark:border-neutral-800 shadow-xs">
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-2 overflow-x-auto py-3 no-scrollbar text-xs font-semibold">
             {navSections.map((sec) => (
@@ -245,7 +249,11 @@ export const PrivacyPolicyView: React.FC<PrivacyPolicyViewProps> = ({ onNavigate
                       <span className="text-sm font-bold text-neutral-900 dark:text-white">Compliance</span>
                     </div>
                     <p className="text-xs text-neutral-600 dark:text-neutral-400 leading-relaxed">
+<<<<<<< HEAD
                       Fraud prevention,legal and regulatory compliance, and maintaining our <strong className="text-green-600">“uncompromising integrity”</strong>.
+=======
+                      Fraud prevention, legal and regulatory compliance, and maintaining our <strong className="text-green-600">“uncompromising integrity”</strong>.
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                     </p>
                   </div>
 

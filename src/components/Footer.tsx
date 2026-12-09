@@ -75,6 +75,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onRequestCall }) => 
               >
                 <Facebook className="w-4 h-4 fill-current" />
               </a>
+<<<<<<< HEAD
               <a
                 href="https://www.youtube.com/@AasceendGreenTown"
                 target="_blank"
@@ -83,6 +84,28 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onRequestCall }) => 
                 aria-label="Aasceend Green Town on YouTube"
                 title="Aasceend Green Town on YouTube"
               >
+=======
+
+              <a
+                href="https://www.instagram.com/purbachal_aasceend_town/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-lg bg-green-900/80 hover:bg-[#E4405F] flex items-center justify-center text-green-200 hover:text-white transition-colors"
+                aria-label="Purbachal Aasceend Town on Instagram"
+                title="Purbachal Aasceend Town on Instagram"
+              >
+                <Instagram className="w-4 h-4" />
+              </a>
+
+              <a
+                href="https://www.youtube.com/@AasceendGreenTown"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-lg bg-green-900/80 hover:bg-[#FF0000] flex items-center justify-center text-green-200 hover:text-white transition-colors"
+                aria-label="Aasceend Green Town on YouTube"
+                title="Aasceend Green Town on YouTube"
+              >
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                 <Youtube className="w-4 h-4" />
               </a>
 
@@ -185,6 +208,34 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onRequestCall }) => 
           </div>
         </div>
       </div>
+<<<<<<< HEAD
 </footer>
+=======
+
+      {/* Giant Bottom Brand Watermark */}
+      {/* <div className="relative w-full overflow-hidden select-none pointer-events-none mt-8 sm:mt-12 flex justify-center items-end"> */}
+        {/* Ambient Center Spotlight Glow */}
+        {/* <div
+          className="absolute bottom-0 left-1/2 -translate-x-1/2 w-150 sm:w-225 lg:w-300 h-80 pointer-events-none"
+          style={{
+            background: 'radial-gradient(ellipse 50% 60% at 50% 100%, rgba(16, 185, 129, 0.28) 0%, rgba(5, 150, 105, 0.12) 45%, rgba(5, 46, 22, 0) 75%)',
+          }}
+        />
+
+        <span
+          className="relative text-center font-black tracking-[-0.035em] leading-none whitespace-nowrap block"
+          style={{
+            fontSize: 'clamp(2.75rem, 11.5vw, 12.5rem)',
+            background: 'linear-gradient(90deg, rgba(8, 138, 26, 0.12) 0%, rgba(255,255,255,0.35) 24%, rgba(255,255,255,1) 50%, rgba(255,255,255,0.35) 76%, rgba(255,255,255,0.12) 100%)',
+            WebkitBackgroundClip: 'text',
+            WebkitTextFillColor: 'transparent',
+            marginBottom: '-0.15em',
+          }}
+        >
+          Aasceend Group
+        </span> */}
+      {/* </div> */}
+    </footer>
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
   );
 };

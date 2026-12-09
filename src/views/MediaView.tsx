@@ -124,12 +124,60 @@ export const MediaView: React.FC<MediaViewProps> = ({
                 onClick={() => setSelectedPhoto(item.image)}
                 className="bg-white dark:bg-neutral-900 rounded-3xl overflow-hidden border border-neutral-200 dark:border-neutral-800 shadow-sm hover:shadow-xl transition-all duration-300 aspect-4/3 cursor-pointer"
               >
+<<<<<<< HEAD
                 <img
                   src={item.image}
                   alt={item.title}
                   className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
                 />
               </div>
+=======
+                <div>
+                  <div className="relative h-48 overflow-hidden">
+                    <img
+                      src={item.image}
+                      alt={item.title}
+                      className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                    />
+                    <div className="absolute top-3 left-3 bg-green-700 text-white text-[10px] font-bold px-2.5 py-1 rounded-md">
+                      {item.category}
+                    </div>
+                  </div>
+
+                  <div className="p-6 space-y-3">
+                    <div className="flex items-center gap-3 text-[11px] text-neutral-400">
+                      <span className="flex items-center gap-1">
+                        <Calendar className="w-3.5 h-3.5" />
+                        <span>{item.date}</span>
+                      </span>
+                      <span>·</span>
+                      <span className="flex items-center gap-1">
+                        <Clock className="w-3.5 h-3.5" />
+                        <span>{item.readTime}</span>
+                      </span>
+                    </div>
+
+                    <h3 className="text-base font-bold font-heading text-neutral-900 dark:text-white leading-snug">
+                      {item.title}
+                    </h3>
+
+                    <p className="text-xs text-neutral-600 dark:text-neutral-400 line-clamp-3 leading-relaxed">
+                      {item.summary}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="p-6 pt-0">
+                  <button
+                    onClick={onRequestCall}
+                    className="inline-flex items-center gap-1.5 text-xs font-bold text-green-600 dark:text-green-400 hover:text-green-700"
+                  >
+                    <span>Read Press Coverage</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </button>
+                </div>
+              </article>
+>>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
             ))}
           </div>
         )}
