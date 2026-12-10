@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence, useInView } from 'motion/react';
 import { 
   Building, 
@@ -8,7 +8,7 @@ import {
   Layers, 
   TrendingUp, 
   ArrowLeft,
-  ArrowRight, 
+  ArrowRight,
   Building2,
   Hotel,
   LandPlot,
@@ -36,7 +36,7 @@ const HERO_SLIDES = [
     subtitle: 'Where Modern Living Meets Nature’s Serenity',
     projectId: 'purbachal-aasceend-town'
   },
-<<<<<<< HEAD
+
  {
   id: 'eastern',
   image: '/assets/images/nature2.jpg',
@@ -45,7 +45,6 @@ const HERO_SLIDES = [
   subtitle: 'A Master-Planned Community of Contemporary Living',
   projectId: 'signature-bay-hotel'
 },
-=======
   {
     id: 'eastern',
     image: '/assets/images/nature2.jpg',
@@ -54,7 +53,7 @@ const HERO_SLIDES = [
     subtitle: 'A Master-Planned Community of Contemporary Living',
     projectId: 'aasceend-eastern-town'
   },
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
   {
     id: 'green',
     image: '/assets/images/nature3.jpg',
@@ -77,11 +76,11 @@ const HERO_SLIDES = [
     tag: '5-Star Luxury Coastal Destination',
     title: 'Soa Resort',
     subtitle: 'Share-Based Ownership & Guaranteed Annual Dividend Growth',
-<<<<<<< HEAD
+
     projectId: 'soa-resort'
-=======
-    projectId: 'chhoya-soa-resort'
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
+   
+
   }
 ];
 
@@ -106,10 +105,6 @@ const BUSINESS_SECTORS: BusinessSector[] = [
       { name: 'Aasceend Property Development Limited', divisionId: 'real-estate' },
       { name: 'Aasceend Town Development Limited', divisionId: 'town-development' },
       { name: 'Aasceend Holdings Limited', divisionId: 'holdings' },
-<<<<<<< HEAD
-=======
-      { name: 'AG Six Point Limited', divisionId: 'ag-six-point' },
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
     ],
     image: '/assets/sectors/property_development.jpg'
   },
@@ -198,10 +193,6 @@ const BUSINESS_SECTORS: BusinessSector[] = [
     concernName: 'AASCEEND MEDIA LIMITED',
     concerns: [
       { name: 'Aasceend Media Limited', divisionId: 'media' },
-<<<<<<< HEAD
-=======
-      { name: 'AG Media & Communications Limited', divisionId: 'ag-media-communications' },
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
     ],
     image: '/assets/sectors/media.jpg'
   }
@@ -436,14 +427,13 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
 
   const [projectFilter, setProjectFilter] = useState<'all' | 'township' | 'hospitality'>('all');
   const [activeSectorHover, setActiveSectorHover] = useState<string | null>(null);
-<<<<<<< HEAD
+
 
   const EXCLUDED_FEATURED_PROJECT_IDS = new Set([
     'ag-six-point-town',
     'ag-six-point-resort',
   ]);
-=======
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
 
   const FEATURED_PROJECT_ORDER = [
     'purbachal-aasceend-town',
@@ -452,19 +442,19 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
     'aasceend-river-view-town',
     'aasceend-town',
     'ag-dhaka-town',
-<<<<<<< HEAD
+
     'eden-paradise-resort',
     'aasceend-riviera-resort',
     'signature-bay-hotel',
-    'soa-resort'
-=======
-    'ag-six-point-town',
+    'soa-resort',
+
+  
     'eden-paradise-resort',
     'aasceend-riviera-resort',
     'signature-bay-hotel',
     'soa-resort',
     'ag-six-point-resort'
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
   ];
 
   const featuredProjects = PROJECTS.filter(
@@ -566,7 +556,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
             <ArrowRight className="w-5 h-5" />
           </button>
         </div>
-<<<<<<< HEAD
+
 
 
         {/* Circular Arrow Navigation Controls (White Opacity) */}
@@ -597,28 +587,8 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
               </button>
             ))}
           </div>
-=======
-
-        {/* Minimal Bottom Slide Indicators */}
-        <div className="pt-4 flex items-center justify-between max-w-xl">
-          <div className="flex items-center gap-2">
-            <button
-              onClick={handlePrevSlide}
-              aria-label="Previous Slide"
-              className="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors cursor-pointer"
-            >
-              <ChevronLeft className="w-4 h-4" />
-            </button>
-            <button
-              onClick={handleNextSlide}
-              aria-label="Next Slide"
-              className="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors cursor-pointer"
-            >
-              <ChevronRight className="w-4 h-4" />
-            </button>
-          </div> 
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
         </div>
+
       </motion.div>
     </div>
   </div>
@@ -937,11 +907,11 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
                     </div>
                     <div>
                       <div className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight leading-none mb-1 drop-shadow-[0_2px_5px_rgba(0,0,0,0.85)]">
-<<<<<<< HEAD
+
                         <StatCounter value={12} trigger={isAtAGlanceInView} duration={1.8} />
-=======
+
                         <StatCounter value={14} trigger={isAtAGlanceInView} duration={1.8} />
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
                       </div>
                       <div className="text-[11px] sm:text-xs font-bold text-white tracking-wider uppercase drop-shadow-[0_1px_3px_rgba(0,0,0,0.9)]">
                         ACTIVE CONCERNS
@@ -1174,8 +1144,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
       {/* 6. OUR VISION, OUR MISSION, OUR VALUES (Dark Green, Yellow Titles, Hover Scale, No Shadow) */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 items-stretch">
-          
-<<<<<<< HEAD
+
 
 
             <div className="relative overflow-hidden rounded-3xl p-8 sm:p-10 bg-linear-to-br from-[#0c2411] via-[#09190a] to-[#040e06] text-white border border-[#16361a] hover:border-[#FFE500]/60 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1.5 cursor-pointer flex flex-col justify-start group">
@@ -1201,8 +1170,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
             </div>
           </div>
           
-=======
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
           {/* Card 1: OUR VISION */}
           <div className="relative overflow-hidden rounded-3xl p-8 sm:p-10 bg-linear-to-br from-[#0e2914] via-[#091911] to-[#040e06] text-white border border-[#16361a] hover:border-[#FFE500]/60 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1.5 cursor-pointer flex flex-col justify-start group">
             {/* Geometric Polygon Facet Background */}
@@ -1228,10 +1196,8 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
           </div>
 
           {/* Card 2: OUR MISSION */}
-<<<<<<< HEAD
-          
-        
-=======
+
+
           <div className="relative overflow-hidden rounded-3xl p-8 sm:p-10 bg-linear-to-br from-[#0c2411] via-[#09190a] to-[#040e06] text-white border border-[#16361a] hover:border-[#FFE500]/60 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1.5 cursor-pointer flex flex-col justify-start group">
             {/* Geometric Polygon Facet Background */}
             <svg className="absolute inset-0 w-full h-full object-cover opacity-10 pointer-events-none" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
@@ -1254,7 +1220,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
               </p>
             </div>
           </div>
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
 
           {/* Card 3: OUR VALUES */}
           <div className="relative overflow-hidden rounded-3xl p-8 sm:p-10 bg-linear-to-br from-[#0c2411] via-[#09190a] to-[#040e06] text-white border border-[#16361a] hover:border-[#FFE500]/60 transform transition-transform duration-300 hover:scale-105 hover:-translate-y-1.5 cursor-pointer flex flex-col justify-start group">
@@ -1292,7 +1258,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
         onMouseEnter={() => setIsTestimonialHovered(true)}
         onMouseLeave={() => setIsTestimonialHovered(false)}
       >
-<<<<<<< HEAD
+
         <div className="mb-8 sm:mb-12">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-heading text-[#154b32] uppercase tracking-wider">
             WHAT OUR CLIENTS SAY
@@ -1328,38 +1294,6 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
 
           {/* Testimonials Carousel Track */}
           <div className="overflow-hidden py-2 px-1">
-=======
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-8 sm:mb-12">
-          <div>
-           
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-heading text-[#154b32] uppercase tracking-wider">
-              WHAT OUR CLIENTS SAY
-            </h2>
-          
-          </div>
-
-          {/* Navigation Controls */}
-          <div className="flex items-center gap-2.5 shrink-0">
-            <button
-              onClick={handlePrevTestimonial}
-              aria-label="Previous review"
-              className="w-10 h-10 rounded-xl bg-white hover:bg-green-700 hover:text-white text-neutral-700 border border-neutral-200 shadow-xs flex items-center justify-center transition-all duration-200 active:scale-95 cursor-pointer outline-none focus:outline-none"
-            >
-              <ChevronLeft className="w-5 h-5" />
-            </button>
-            <button
-              onClick={handleNextTestimonial}
-              aria-label="Next review"
-              className="w-10 h-10 rounded-xl bg-white hover:bg-green-700 hover:text-white text-neutral-700 border border-neutral-200 shadow-xs flex items-center justify-center transition-all duration-200 active:scale-95 cursor-pointer outline-none focus:outline-none"
-            >
-              <ChevronRight className="w-5 h-5" />
-            </button>
-          </div>
-        </div>
-
-        {/* Testimonials Carousel Track */}
-        <div className="overflow-hidden py-2 px-1">
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
           <div
             className="flex transition-transform duration-200 ease-out will-change-transform"
             style={{
@@ -1432,10 +1366,10 @@ export const HomeView: React.FC<HomeViewProps> = ({ onNavigate, onRequestCall })
             ))}
           </div>
         </div>
-<<<<<<< HEAD
+
       </div>
-=======
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
+
 </section>
 
       {/* 8. SISTER CONCERNS INTERACTIVE CAROUSEL SLIDER */}

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { ArrowUp, Facebook } from 'lucide-react';
 
 interface FloatingActionsProps {
@@ -28,20 +28,12 @@ export const FloatingActions: React.FC<FloatingActionsProps> = ({ onRequestCall 
         href="https://www.facebook.com/AasceendGroup/"
         target="_blank"
         rel="noopener noreferrer"
-<<<<<<< HEAD
         className="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-[#1877F2] hover:bg-[#166fe5] text-white flex items-center justify-center shadow-xl transition-transform hover:scale-110 active:scale-95"
-=======
-        className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#1877F2] hover:bg-[#166fe5] text-white flex items-center justify-center shadow-xl transition-transform hover:scale-110 active:scale-95"
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
         title="Visit Aasceend Group on Facebook"
         aria-label="Facebook Page"
         style={{ width: '52px', height: '52px' }}
       >
-<<<<<<< HEAD
         <Facebook className="w-6 h-6 fill-white" />
-=======
-        <Facebook className="w-4 h-4 sm:w-5 sm:h-5 fill-white" />
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
       </a>
 
       {/* WhatsApp Quick Chat */}
@@ -49,16 +41,11 @@ export const FloatingActions: React.FC<FloatingActionsProps> = ({ onRequestCall 
         href="https://wa.me/8801896006310"
         target="_blank"
         rel="noreferrer"
-<<<<<<< HEAD
         className="rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white flex items-center justify-center shadow-xl transition-transform hover:scale-110 active:scale-95"
-=======
-        className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#138b3f] hover:bg-[#07973e] text-white flex items-center justify-center shadow-xl transition-transform hover:scale-110 active:scale-95"
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
         title="Chat with Aasceend Group on WhatsApp"
         aria-label="WhatsApp"
         style={{ width: '52px', height: '52px' }}
       >
-<<<<<<< HEAD
         {/* Official WhatsApp SVG Icon */}
         <svg viewBox="0 0 32 32" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path
@@ -74,39 +61,16 @@ export const FloatingActions: React.FC<FloatingActionsProps> = ({ onRequestCall 
         </svg>
       </a>
 
-=======
-        <MessageCircle className="w-4 h-4 sm:w-5 sm:h-5" />
-      </a>
-
-      {/* Floating Call Back Request button */}
-      <button
-        onClick={onRequestCall}
-        className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-green-700 hover:bg-green-800 text-white flex items-center justify-center shadow-xl transition-transform hover:scale-110 active:scale-95"
-        title="Request Call Back"
-        aria-label="Request Call Back"
-      >
-        <Phone className="w-4 h-4 sm:w-5 sm:h-5" />
-      </button>
-
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
       {/* Scroll to Top */}
       {showScrollTop && (
         <button
           onClick={scrollToTop}
-<<<<<<< HEAD
           className="rounded-full bg-neutral-900/90 dark:bg-white/90 hover:bg-neutral-900 dark:hover:bg-white text-white dark:text-neutral-900 flex items-center justify-center shadow-xl transition-all hover:scale-110 active:scale-95 animate-in fade-in"
-=======
-          className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-neutral-900/90 dark:bg-white/90 hover:bg-neutral-900 dark:hover:bg-white text-white dark:text-neutral-900 flex items-center justify-center shadow-xl transition-all hover:scale-110 active:scale-95 animate-in fade-in"
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
           title="Back to Top"
           aria-label="Scroll to Top"
           style={{ width: '52px', height: '52px' }}
         >
-<<<<<<< HEAD
           <ArrowUp className="w-6 h-6" />
-=======
-          <ArrowUp className="w-4 h-4 sm:w-5 sm:h-5" />
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
         </button>
       )}
     </div>

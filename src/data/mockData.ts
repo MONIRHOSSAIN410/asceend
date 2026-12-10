@@ -1,4 +1,4 @@
-import { ProjectData, DivisionData, LeaderData, NewsItem } from '../types';
+﻿import { ProjectData, DivisionData, LeaderData, NewsItem } from '../types';
 
 export const LEADERS: LeaderData[] = [
   {
@@ -22,28 +22,6 @@ export const LEADERS: LeaderData[] = [
       whatsapp: 'https://wa.me/8801896006310',
       linkedin: '#',
       email: ''
-    }
-  },
-  {
-    id: 'co-chairman',
-    name: 'Khandoker Asadur Rahman',
-    title: 'Founder, Chief Advisor, Chairman & COO',
-    roleDescription: 'Aasceend Group',
-    photoUrl: '/assets/images/khandoker_asadur_rahman.jpg',
-    bioParagraphs: [
-      '<strong>Khandoker Asadur Rahman</strong> is an influential business leader and the visionary <strong>Founder, Chief Advisor, Chairman & COO</strong> of <strong>Aasceend Group</strong>, one of Bangladesh’s fastest-emerging multi-sector business conglomerates. With a distinguished leadership presence, deep professional insight, and an unwavering commitment to sustainable development, he has played a central role in guiding Aasceend Group toward rapid and transformative growth since its establishment.',
-      'Mr. Rahman has been instrumental in shaping the Group’s strategic foundation since its inception in <strong>2022</strong>. With an exceptional ability to foresee market trends and identify future opportunities, he set out to create a modern and forward-thinking corporate institution built on <strong>innovation, ethical governance, and long-term value creation</strong>. His strong principles, strategic clarity, and disciplined approach quickly positioned Aasceend Group as a progressive and reliable entity within Bangladesh’s competitive business arena.',
-      'Under his esteemed leadership, Aasceend Group has evolved into a diversified conglomerate with multiple concerns, including <strong>Aasceend Property Development Ltd.</strong>, <strong>Aasceend Town Development Ltd.</strong>, <strong>Aasceend Holdings Ltd.</strong>, <strong>Aasceend Global Education & Consultancy Ltd.</strong>, <strong>Aasceend Systems Ltd.</strong>, <strong>Aasceend Media Ltd.</strong>, <strong>Aasceend Garments Ltd.</strong>, and the philanthropic arm <strong>Aasceend Foundation</strong>. Each initiative reflects Mr. Rahman’s commitment to maintaining high standards of quality, transparency, and corporate integrity.',
-      'A defining aspect of Mr. Rahman’s leadership is his ability to inspire <strong>vision-driven teamwork and ensure flawless execution</strong> of large-scale, impact-focused projects. He emphasizes <strong>sustainable progress, long-term planning, and building robust organizational structures</strong> that can operate with efficiency and accountability. His guidance has helped establish Aasceend Group as a trusted name in real estate, town development, garments, technology, media, and education—sectors crucial for Bangladesh’s future growth.',
-      'Known for his <strong>dignified leadership style and strong ethical values</strong>, Mr. Rahman maintains a relentless focus on excellence in every initiative undertaken by the Group. He encourages <strong>innovation, empowers capable leadership at all levels</strong>, and ensures that the organization consistently delivers meaningful value to clients, stakeholders, and communities.',
-      'Beyond his corporate contributions, Mr. Rahman is deeply committed to <strong>social responsibility and humanitarian development</strong>. Through <strong>Aasceend Foundation</strong>, he supports initiatives in education, community upliftment, poverty alleviation, and youth empowerment. His belief in inclusive growth drives him to continuously invest in improving the lives of underprivileged communities across the country.',
-      'Today, <strong>Khandoker Asadur Rahman</strong> stands as a respected and forward-thinking business figure—guiding Aasceend Group with wisdom, integrity, and a long-term vision for national progress. His journey reflects a powerful blend of <strong>leadership excellence, strategic depth, and a heartfelt dedication</strong> to contributing to Bangladesh’s social and economic advancement.'
-    ],
-    socialLinks: {
-      facebook: 'https://www.facebook.com/AasceendGroup/',
-      whatsapp: 'https://wa.me/8801896006310',
-      linkedin: '#',
-      email: 'info@aasceend.com'
     }
   },
   {
@@ -135,15 +113,10 @@ export const PROJECTS: ProjectData[] = [
     banglaLocation: 'নগরপাড়া বাজার, কায়েতপাড়া, রূপগঞ্জ, নারায়ণগঞ্জ',
     totalLandArea: '1,300 Bigha',
     totalPlots: '6400',
-<<<<<<< HEAD
+
     mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14605.18!2d90.4891579!3d23.7624828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7000c37367b%3A0xa80943e53cdba861!2sPurbachal%20Aasceend%20Town!5e0!3m2!1sen!2sbd!4v1710000000000!5m2!1sen!2sbd',
     satelliteEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14605.18!2d90.4891579!3d23.7624828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7000c37367b%3A0xa80943e53cdba861!2sPurbachal%20Aasceend%20Town!5e1!3m2!1sen!2sbd!4v1710000000000!5m2!1sen!2sb',
     googleMapsUrl: 'https://www.google.com/maps/place/Purbachal+Aasceend+Town,+Purbachal+Ascend+Town/data=!4m2!3m1!1s0x3755c7000c37367b:0xa80943e53cdba861!18m1!1e1',
-=======
-    mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14605.18!2d90.4891579!3d23.7624828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b62aa0039599%3A0xe660100c431aeac9!2sPurbachal%20Ascend%20Town!5e0!3m2!1sen!2sbd!4v1710000000000!5m2!1sen!2sbd',
-    satelliteEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14605.18!2d90.4891579!3d23.7624828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b62aa0039599%3A0xe660100c431aeac9!2sPurbachal%20Ascend%20Town!5e1!3m2!1sen!2sbd!4v1710000000000!5m2!1sen!2sbd',
-    googleMapsUrl: 'https://maps.app.goo.gl/wuCPHEE6Xdc2Dwpd7',
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
     coordinates: '23.762483° N, 90.489158° E',
     purchaseStatus: 'Started',
     plotAreaPercent: '60% of Total Land',
@@ -163,11 +136,11 @@ export const PROJECTS: ProjectData[] = [
     description: 'Purbachal Aasceend Town is a thoughtfully planned and modern township designed for the future of comfortable living. Strategically developed to offer a perfect balance between urban convenience and natural serenity, this project creates an environment where residents can truly experience the true essence of living close to nature. With its peaceful, noise-free surroundings and beautifully landscaped spaces, Purbachal Aasceend Town provides an ideal setting for a relaxed and harmonious lifestyle—away from the chaos of the city yet seamlessly connected to its opportunities.',
     locationHighlights: [
   
-<<<<<<< HEAD
-'Purbachal 300 Feet Road','120 Feet Jalsiri Avenue Road','Notun Bazar 100 Feet Madani Avenue road','Banshree Staff Quarter Road','Aftabnagar 100 Feet Avenue Road'
-=======
+
+'Purbachal 300 Feet Road','120 Feet Jalsiri Avenue Road','Notun Bazar 100 Feet Madani Avenue road','Banshree Staff Quarter Road','Aftabnagar 100 Feet Avenue Road',
+
 'Purbachal 100 Feet Road','120 Feet Road(Jalsiri Avenue Road)','Notun Bazar 100 Feet Madani Avenue','Banshree Staff Quarter Road','Aftabnagar 100 Feet Avenue Road'
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
     ],
     investmentReasons: [
       "1. Since the project land is purchased in the company's name, there is no chance of being defrauded.",
@@ -180,12 +153,11 @@ export const PROJECTS: ProjectData[] = [
       '8. Well-organized project layout design by skilled and renowned urban planners.',
       '9. 40% of the land is used for welfare purposes and to maintain environmental balance.',
       '10. Facility to purchase after visiting the project.',
-<<<<<<< HEAD
+
       '11. 24-hour security ensure.',
-=======
+
       '11. 24-hour security project.',
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
-      '12. A 100-feet wide main road inside the project.',
+  '12. A 100-feet wide main road inside the project.',
       '13. There are no roads narrower than 30 feet in the project.'
     ],
     roadNetwork: [
@@ -325,15 +297,10 @@ export const PROJECTS: ProjectData[] = [
     approvalStatus: 'BLDA Registered & Endorsed',
     developmentStatus: 'Active Development & Allotment',
     description: 'Aasceend Town is a planned residential township developed with a vision to create an organized and future-ready living environment. Designed to support modern urban growth, the project focuses on structured land development, wide road networks, and a peaceful residential atmosphere. The township is planned to provide a balanced lifestyle where residents can enjoy open spaces, a calm environment, and well-organized infrastructure. Away from city congestion yet connected to growing urban areas, Aasceend Town offers a promising destination for both comfortable living and long-term investment.With its planned layout and development-focused approach, Aasceend Town represents an opportunity to secure land in a developing community built for future expansion and sustainable growth.',
-<<<<<<< HEAD
-   locationHighlights: [
-=======
-    // locationDescription: [
-    //   'Aasceend Town is strategically located in a developing area with convenient access to surrounding road networks and nearby urban zones. The location ensures easy connectivity while maintaining a peaceful and residential environment.',
-    //   'Its positioning allows residents and investors to benefit from future infrastructure development and urban expansion, making the project suitable for both residential purposes and long-term investment planning.'
-    // ],
+
+  
     locationHighlights: [
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
       'Direct Access via Dhaka–Mawa–Bhanga Expressway (N8)',
       'Jatrabari Interchange & Mayor Hanif Flyover (Central Dhaka Link)',
       'Postogola & Babubazar Bridge Corridors (Old & South Dhaka Access)',
@@ -395,11 +362,11 @@ export const PROJECTS: ProjectData[] = [
     purchaseStatus: 'Started',
     plotAreaPercent: '60% of Total Land',
     facilitiesPercent: '40% of Total Land',
-<<<<<<< HEAD
+
     standardPlotSizes: '3, 5, 6,10,12,20 Katha',
-=======
-    standardPlotSizes: '3, 5, 6,10,12 Katha',
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
+   
+
     plotSizes: ['3 Katha', '5 Katha', '6 Katha', '10 Katha', '12 Katha'],
     banglaPlotSizes: '৩, ৫, ১০ কাঠা প্লট',
     roadWidth: '30,40,60,80,100 feet Internal Roads',
@@ -432,11 +399,11 @@ export const PROJECTS: ProjectData[] = [
       '24/7 security services for complete safety.',
       '100-feet wide main road inside the project.',
       'No internal road is narrower than 30 feet.',
-<<<<<<< HEAD
+
       'Strategic location near Dhaka-Mawa Highway Expressway',
-=======
+
       'Strategic location near Dhaka–Mawa Highway Expressway',
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
       'Attractive investment opportunity',
       'Flexible and buyer-friendly installment facilities',
       'On-site project visit facility available before purchase'
@@ -664,11 +631,11 @@ locationHighlights: [
     location: '',
     banglaLocation: 'প্রাকৃতিক গ্রিন হিল ভ্যালি করিডোর',
     totalLandArea: '',
-<<<<<<< HEAD
+
     totalPlots: '',
-=======
-    totalPlots: '108 Exclusive Eco-Chalets',
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
+    
+
     purchaseStatus: 'Exclusive Membership & Ownership',
     plotAreaPercent: 'Natural Forest Reserve & Tea Gardens',
     facilitiesPercent: 'Resort Hub, Spa & Organic Farm',
@@ -688,11 +655,11 @@ locationHighlights: [
     locationHighlights: [
       'EDEN Paradise Resort is designed as a leisure-focused development, with an emphasis on relaxation and natural surroundings',
       'The resort aims to create a welcoming environment where families and individuals can enjoy open spaces and a peaceful lifestyle.',
-<<<<<<< HEAD
-      'With a long-term vision,the project seeks to become a destination that brings together recreation, comfort, and harmony with nature.'
-=======
-      'With a long-term vision, the project seeks to become a destination that brings together recreation, comfort, and harmony with nature.'
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
+      'With a long-term vision,the project seeks to become a destination that brings together recreation, comfort, and harmony with nature.',
+
+  'With a long-term vision, the project seeks to become a destination that brings together recreation, comfort, and harmony with nature.'
+
     ],
     investmentReasons: [
       'Opportunity to be part of a growing leisure development',
@@ -717,15 +684,15 @@ locationHighlights: [
     ],
     developerInfo: 'EDEN Paradise Resort is a project of Aasceend Hotel & Resort Limited (AHRL) — a concern of Aasceend Group.',
     amenities: [
-<<<<<<< HEAD
+
       'Summit Arena Zone', 'Sports Complex Zone', 'Car Parking',
-      'Exclusive swimming cottage zone','Hilly Cottage Zone','Presidential Duplex Cottage Zone','Lake View Cottage Zone','Eco Cottage Zone','Central Park & Bird Club','Executive Swimming Cottage Zone','Island green Cottage','Maldive Cottage Zone'
-=======
+      'Exclusive swimming cottage zone','Hilly Cottage Zone','Presidential Duplex Cottage Zone','Lake View Cottage Zone','Eco Cottage Zone','Central Park & Bird Club','Executive Swimming Cottage Zone','Island green Cottage','Maldive Cottage Zone',
+
       'Playground', 'Amusement Park', 'School and College',
       'Mosque', 'Food Court', 'Security Station','Park','Terrace Cafe','Chain Medical','Boat Club','Cricket Academy','College and Hospital','Health Club','Nursing Institute','Graveyard','Ice Skating','IT Village','Swimming Pool Club',
       'Cineplex','University','Super Shop','Business Point','Shopping Mall','Eco Park','Indoor Theme Park',
       'Forest Club',
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
     ],
     concernName: 'Aasceend Hotels & Resorts Limited'
   },
@@ -733,11 +700,10 @@ locationHighlights: [
     id: 'ag-dhaka-town',
     name: 'AG Dhaka Town',
     banglaName: '',
-<<<<<<< HEAD
+
     tagline: '',
-=======
-    tagline: 'A Premium Land Project & Smart Urban Living',
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
+
     category: 'township',
     heroImage: '/assets/images/ag_dhaka_town_featured.jpg',
     projectLogoUrl: '/assets/projects/ag_dhaka_town_logo_hd.png',
@@ -748,11 +714,11 @@ locationHighlights: [
       '/assets/images/bd_realestate_dev_1793789737606.jpg'
     ],
     location: 'Near Purbachal Express Corridor, Dhaka',
-<<<<<<< HEAD
+
     banglaLocation: '',
-=======
-    banglaLocation: 'পূর্বাচল এক্সপ্রেস করিডোর সংলগ্ন, ঢাকা',
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
+
+
     totalLandArea: '108 Bigha',
     totalPlots: '',
     purchaseStatus: 'Booking Open',
@@ -823,11 +789,8 @@ locationHighlights: [
     plotAreaPercent: '',
     facilitiesPercent: '',
     standardPlotSizes: '',
-<<<<<<< HEAD
+
     plotSizes: ['Luxury Cottages'],
-=======
-    plotSizes: ['Luxury Suites', 'Luxury Cottages'],
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
     banglaPlotSizes: '',
     roadWidth: 'Eco Buggy Pathways & 40 ft Access Road',
     roadWidthShort: 'Eco Access Pathways',
@@ -973,11 +936,8 @@ export const DIVISIONS: DivisionData[] = [
     subtitle: '',
     concernName: 'Aasceend Property Development Limited',
     concernLogoText: 'AASCEEND PROPERTY DEVELOPMENT LIMITED',
-<<<<<<< HEAD
+
     heroImage: '/assets/sectors/real_estate_sector.jpg',
-=======
-    heroImage: '/assets/sectors/property_development.jpg',
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
     approachTitle: 'Our Approach To Real Estate Development',
     approachDescription: 'A structured development philosophy focused on planning, accessibility, and long-term community growth.',
     capabilities: [
@@ -1020,7 +980,7 @@ export const DIVISIONS: DivisionData[] = [
     subtitle: '',
     concernName: 'Aasceend Town Development Limited',
     concernLogoText: 'AASCEEND TOWN DEVELOPMENT LIMITED',
-<<<<<<< HEAD
+
     heroImage: '/assets/sectors/town_development.jpg',
     approachTitle: 'Our Approach To Town Planning & Development',
     approachDescription: 'Designing large-scale integrated communities with modern infrastructure, lush open spaces, and world-class amenities.',
@@ -1239,11 +1199,9 @@ export const DIVISIONS: DivisionData[] = [
     heroImage: '/assets/sectors/it_solutions.jpg',
     approachTitle: 'Our Technology Focus',
     approachDescription: 'Delivering reliable digital solutions that support innovation, connectivity, and business growth.',
-=======
-    heroImage: '/assets/sectors/property_development.jpg',
-    approachTitle: 'Our Approach To Town Planning & Development',
-    approachDescription: 'Designing large-scale integrated communities with modern infrastructure, lush open spaces, and world-class amenities.',
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
+  
+
     capabilities: [
       {
         title: 'Integrated Mega Townships',
@@ -1279,224 +1237,7 @@ export const DIVISIONS: DivisionData[] = [
     vision: 'To build landmark satellite cities and sustainable townships across Bangladesh that redefine suburban living and create lasting value for generations.'
   },
   {
-    id: 'holdings',
-    name: 'Aasceend Holdings Limited',
-    subtitle: '',
-    concernName: 'Aasceend Holdings Limited',
-    concernLogoText: 'AASCEEND HOLDINGS LIMITED',
-    heroImage: '/assets/sectors/holdings.jpg',
-    approachTitle: 'Our Investment & Holdings Focus',
-    approachDescription: 'Prudent capital deployment, institutional governance, and long-term asset management.',
-    capabilities: [
-      {
-        title: 'Portfolio Investments',
-        description: 'Strategically managing diverse assets to maximize shareholder value and sustainable returns.',
-        icon: 'TrendingUp'
-      },
-      {
-        title: 'Corporate Governance',
-        description: 'Institutional stewardship, ethical compliance, and long-term financial integrity.',
-        icon: 'ShieldCheck'
-      },
-      {
-        title: 'Joint Ventures & Partnerships',
-        description: 'Forging high-yield alliances with leading local and international conglomerates.',
-        icon: 'Handshake'
-      },
-      {
-        title: 'Capital Growth',
-        description: 'Disciplined capital allocation across high-growth commercial and infrastructure sectors.',
-        icon: 'Coins'
-      },
-      {
-        title: 'Strategic Advisory',
-        description: 'Market intelligence, risk assessment, and forward-looking economic positioning.',
-        icon: 'Briefcase'
-      },
-      {
-        title: 'Sustainable Assets',
-        description: 'Investing in resilient, future-ready business models that benefit society.',
-        icon: 'Building2'
-      }
-    ],
-    vision: 'To build a robust investment conglomerate that delivers sustainable financial growth, fuels entrepreneurship, and fosters economic resilience across Bangladesh.'
-  },
-  {
-<<<<<<< HEAD
-=======
-    id: 'education',
-    name: 'Aasceend Global Education & Consultancy Limited',
-    subtitle: '',
-    concernName: 'Aasceend Global Education & Consultancy Limited',
-    concernLogoText: 'AASCEEND GLOBAL EDUCATION & CONSULTANCY',
-    heroImage: '/assets/sectors/education.jpg',
-    approachTitle: 'Our Education & Consultancy Approach',
-    approachDescription: 'Structured advice, university admissions matching, and dedicated student support.',
-    capabilities: [
-      {
-        title: 'Higher Education Guidance',
-        description: 'We assist students in exploring suitable higher education opportunities and academic pathways globally.',
-        icon: 'GraduationCap'
-      },
-      {
-        title: 'Global Study Opportunities',
-        description: 'Our consultancy services help students access international universities and global education options.',
-        icon: 'Globe2'
-      },
-      {
-        title: 'Application Support',
-        description: 'From documentation preparation to application submission, we guide students through each critical step.',
-        icon: 'FileCheck'
-      },
-      {
-        title: 'Academic Counseling',
-        description: 'Professional counseling helps students choose the right academic programs aligned with their long-term career goals.',
-        icon: 'Users'
-      },
-      {
-        title: 'University Selection',
-        description: 'We help identify universities and institutions that match students’ academic profiles and interests.',
-        icon: 'Building2'
-      },
-      {
-        title: 'Student Support Services',
-        description: 'Our team aims to provide clear guidance and support throughout the entire education planning and visa process.',
-        icon: 'HeartHandshake'
-      }
-    ],
-    vision: 'Aasceend Group believes education plays a vital role in shaping future leaders and professionals. Our vision is to build a platform that connects students with reliable academic guidance and international education opportunities.'
-  },
-  {
-    id: 'agro-fisheries',
-    name: 'Aasceend Agro & Fisheries Limited',
-    subtitle: '',
-    concernName: 'Aasceend Agro & Fisheries Limited',
-    concernLogoText: 'AASCEEND AGRO & FISHERIES LIMITED',
-    heroImage: '/assets/sectors/agro_fisheries.jpg',
-    approachTitle: 'Our Agro & Fisheries Focus',
-    approachDescription: 'Harnessing sustainable farming techniques, organic aquaculture, and cold-chain storage.',
-    capabilities: [
-      {
-        title: 'Sustainable Aquaculture',
-        description: 'Modern biofloc and pond-based fish farming ensuring high yields and water conservation.',
-        icon: 'Fish'
-      },
-      {
-        title: 'Organic Crop Production',
-        description: 'Cultivating nutritious agricultural staples and high-value vegetables using natural fertilizers.',
-        icon: 'Sprout'
-      },
-      {
-        title: 'Cold Storage & Fresh Supply',
-        description: 'Eliminating food waste through temperature-controlled logistics directly connecting farms to urban tables.',
-        icon: 'ThermometerSnowflake'
-      },
-      {
-        title: 'Farmer Empowerment',
-        description: 'Providing seeds, modern implements, and guaranteed fair buy-back schemes to rural farming families.',
-        icon: 'Users'
-      },
-      {
-        title: 'Dairy & Poultry Farming',
-        description: 'Hygienic livestock facilities supplying premium grade milk and protein to local markets.',
-        icon: 'Beef'
-      },
-      {
-        title: 'Eco-Friendly Practices',
-        description: 'Commitment to zero chemical runoff and biodiversity preservation around all farming clusters.',
-        icon: 'TreePine'
-      }
-    ],
-    vision: 'To build a self-reliant agricultural and aquaculture enterprise that guarantees pure, sustainable, and affordable food nutrition across Bangladesh.'
-  },
-  {
-    id: 'garments',
-    name: 'Aasceend Garments Limited',
-    subtitle: '',
-    concernName: 'Aascnond Garments Limited',
-    concernLogoText: 'AASCEEND GARMENTS LIMITED',
-    heroImage: '/assets/sectors/garments.jpg',
-    approachTitle: 'Our Garments & Textile Capabilities',
-    approachDescription: 'Supporting the apparel industry with structured production processes and quality-focused manufacturing.',
-    capabilities: [
-      {
-        title: 'Apparel Manufacturing',
-        description: 'Our garments division focuses on structured production processes that support consistent and efficient apparel manufacturing.',
-        icon: 'Shirt'
-      },
-      {
-        title: 'Textile Processing',
-        description: 'We aim to support textile production through reliable sourcing and organized material management.',
-        icon: 'Scissors'
-      },
-      {
-        title: 'Global Export Support',
-        description: 'Our garments initiatives are designed to contribute to international apparel supply chains and export markets.',
-        icon: 'Plane'
-      },
-      {
-        title: 'Production Efficiency',
-        description: 'Modern manufacturing workflows help ensure productivity and operational efficiency across production stages.',
-        icon: 'Zap'
-      },
-      {
-        title: 'Quality Standards',
-        description: 'Maintaining quality control and responsible production practices is a key part of our manufacturing philosophy.',
-        icon: 'Award'
-      },
-      {
-        title: 'Industry Collaboration',
-        description: 'We seek to work with industry partners, suppliers, and global buyers to support sustainable apparel production.',
-        icon: 'Handshake'
-      }
-    ],
-    vision: 'The garments and textile industry remains one of the most important sectors in Bangladesh’s economic growth. Aasceend Group aims to contribute to this industry by supporting responsible manufacturing practices and efficient production systems.'
-  },
-  {
-    id: 'it-technology',
-    name: 'Aasceend Systems Limited',
-    subtitle: '',
-    concernName: 'Aasceend Systems Limited',
-    concernLogoText: 'AASCEEND SYSTEMS LIMITED',
-    heroImage: '/assets/sectors/it_solutions.jpg',
-    approachTitle: 'Our Technology Focus',
-    approachDescription: 'Delivering reliable digital solutions that support innovation, connectivity, and business growth.',
-    capabilities: [
-      {
-        title: 'Software Development',
-        description: 'We design and develop modern software solutions tailored to support business operations and digital transformation.',
-        icon: 'Code'
-      },
-      {
-        title: 'Cloud & Infrastructure',
-        description: 'Our technology services focus on building scalable digital infrastructure that supports secure and efficient systems.',
-        icon: 'Cloud'
-      },
-      {
-        title: 'Cybersecurity Awareness',
-        description: 'We emphasize secure technology practices and digital protection strategies for modern organizations.',
-        icon: 'Lock'
-      },
-      {
-        title: 'Web & Digital Platforms',
-        description: 'Our team develops responsive digital platforms and websites designed for modern online engagement.',
-        icon: 'Globe'
-      },
-      {
-        title: 'Data & System Solutions',
-        description: 'Technology-driven systems help organizations manage information and improve operational efficiency.',
-        icon: 'Database'
-      },
-      {
-        title: 'Innovation & Emerging Tech',
-        description: 'We explore emerging technologies and digital innovation to support future-focused solutions.',
-        icon: 'Cpu'
-      }
-    ],
-    vision: 'Technology continues to transform industries and create new opportunities for growth. Aasceend Systems Limited aims to contribute to this digital transformation through innovative, connectivity-driven, and sustainable IT engineering.'
-  },
-  {
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
+
     id: 'logistics',
     name: 'Aasceend Logistics Limited',
     subtitle: '',
