@@ -1,9 +1,5 @@
-<<<<<<< HEAD
-import React, { useState, useRef } from 'react';
+﻿import React, { useState, useRef } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
-=======
-import React, { useState } from 'react';
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
 import { Phone, Mail, MapPin, Send, CheckCircle2, MessageSquare, ExternalLink, Facebook, Instagram, Youtube } from 'lucide-react';
 import { PageView } from '../types';
 
@@ -46,7 +42,6 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
   return (
     <div className="space-y-12 sm:space-y-16">
       
-<<<<<<< HEAD
       {/* 1. Header Hero Banner with Parallax */}
       <section
         ref={heroRef}
@@ -67,17 +62,6 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
             <div className="absolute inset-0 bg-linear-to-t from-neutral-950/85 via-neutral-950/40 to-neutral-950/20" />
             <div className="absolute inset-0 bg-radial from-green-900/30 via-transparent to-transparent" />
           </motion.div>
-=======
-      {/* 1. Header Hero Banner */}
-      <section className="relative pt-28 pb-16 bg-neutral-900 text-white overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <img
-            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80"
-            alt="Contact"
-            className="w-full h-full object-cover opacity-25"
-          />
-          <div className="absolute inset-0 bg-linear-to-t from-neutral-950 via-neutral-900/80 to-transparent" />
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
         </div>
 
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -201,11 +185,7 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
             
             {/* Direct Communication */}
             <div className="bg-white dark:bg-neutral-900 rounded-3xl p-5 sm:p-8 border border-neutral-200 dark:border-neutral-800 shadow-sm space-y-4">
-<<<<<<< HEAD
               <h3 className="text-lg font-bold font-heading text-green-700 dark:text-white border-b border-neutral-100 dark:border-neutral-800 pb-3">
-=======
-              <h3 className="text-lg font-bold font-heading text-green-600 dark:text-white border-b border-neutral-100 dark:border-neutral-800 pb-3">
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                 Direct Communication
               </h3>
               
@@ -234,11 +214,7 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
                   href="mailto:info@aasceend.com" 
                   className="flex items-center gap-3 text-neutral-700 dark:text-neutral-300 hover:text-green-600 transition-colors"
                 >
-<<<<<<< HEAD
                   {/* <div className="w-8 h-8 rounded-lg bg-green-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center shrink-0">
-=======
-                  <div className="w-8 h-8 rounded-lg bg-green-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center shrink-0">
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                     <Mail className="w-4 h-4" />
                   </div> */}
                   {/* <span>info@aasceend.com</span> */}
@@ -253,11 +229,7 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
                   <div className="w-8 h-8 rounded-lg bg-[#1877F2]/10 text-[#1877F2] flex items-center justify-center shrink-0">
                     <Facebook className="w-4 h-4 fill-current" />
                   </div>
-<<<<<<< HEAD
                   <span className="font-semibold text-[#1877F2] break-all">Aasceend Group facebook</span>
-=======
-                  <span className="font-semibold text-[#1877F2] break-all">facebook.com/AasceendGroup</span>
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                 </a>
 
                 <a 
@@ -269,11 +241,7 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
                   <div className="w-8 h-8 rounded-lg bg-[#E4405F]/10 text-[#E4405F] flex items-center justify-center shrink-0">
                     <Instagram className="w-4 h-4" />
                   </div>
-<<<<<<< HEAD
                   <span className="font-semibold text-[#E4405F] break-all">Aasceend Group youtube</span>
-=======
-                  <span className="font-semibold text-[#E4405F] break-all">instagram.com/purbachal_aasceend_town</span>
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                 </a>
 
                 <a 
@@ -285,11 +253,7 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
                   <div className="w-8 h-8 rounded-lg bg-[#FF0000]/10 text-[#FF0000] flex items-center justify-center shrink-0">
                     <Youtube className="w-4 h-4" />
                   </div>
-<<<<<<< HEAD
                   <span className="font-semibold text-[#FF0000] break-all">Aasceend Group Instagram</span>
-=======
-                  <span className="font-semibold text-[#FF0000] break-all">youtube.com/@AasceendGreenTown</span>
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                 </a>
               </div>
             </div>
@@ -337,7 +301,6 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
         </div>
       </section>
 
-<<<<<<< HEAD
       {/* 3. FULL-WIDTH INTERACTIVE MAP (ZERO LEFT/RIGHT EMPTY SPACE) */}
       <section className="w-full bg-white dark:bg-neutral-900 border-t border-neutral-200 dark:border-neutral-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -373,31 +336,13 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
               >
                 Satellite
               </button>
-=======
-      {/* 3. Interactive Map (Aasceend Group Custom Coordinates Location) */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-white dark:bg-neutral-900 rounded-3xl p-5 sm:p-8 border border-neutral-200 dark:border-neutral-800 shadow-sm space-y-4">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div>
-              <h3 className="text-lg font-bold font-heading text-neutral-900 dark:text-white">
-                Corporate Headquarters Location
-              </h3>
-              <p className="text-xs text-neutral-500">
-                Aasceend Group, Baridhara DOHS, Dhaka - 1206, Bangladesh
-              </p>
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
             </div>
 
             {/* <a
               href={googleMapsUrl}
               target="_blank"
-<<<<<<< HEAD
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 text-xs text-green-600 dark:text-green-400 font-semibold hover:underline shrink-0"
-=======
-              rel="noreferrer"
-              className="inline-flex items-center gap-1.5 text-xs text-green-600 dark:text-green-400 font-semibold hover:underline self-start sm:self-auto shrink-0"
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
             >
               <span>Open in Google Maps</span>
               <ExternalLink className="w-3.5 h-3.5" />
@@ -405,7 +350,6 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
           </div>
         </div>
 
-<<<<<<< HEAD
         <div className="w-full h-80 sm:h-104 md:h-128 bg-neutral-100 dark:bg-neutral-800 border-t border-neutral-200 dark:border-neutral-800">
           <iframe
             title="Aasceend Group Google Maps Location"
@@ -417,20 +361,6 @@ export const ContactView: React.FC<ContactViewProps> = ({ onNavigate, onRequestC
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
           />
-=======
-          <div className="rounded-2xl overflow-hidden h-64 sm:h-80 border border-neutral-200 dark:border-neutral-700">
-            <iframe
-              title="Aasceend Group Google Maps Location"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.1704251703!2d90.4135564!3d23.8140853!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDQ4JzUwLjciTiA5MMKwMjQnNDguOCJF!5e0!3m2!1sen!2sbd!4v1710000000000!5m2!1sen!2sbd"
-              width="100%"
-              height="100%"
-              style={{ border: 0 }}
-              allowFullScreen={false}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            />
-          </div>
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
         </div>
       </section>
 

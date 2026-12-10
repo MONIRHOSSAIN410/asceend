@@ -1,9 +1,5 @@
-<<<<<<< HEAD
-import React, { useRef } from 'react';
+﻿import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
-=======
-import React from 'react';
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
 import {  Building2, Users, ShieldCheck, Award,  Globe2, Sparkles, Heart,TrendingUp,} from 'lucide-react';
 import { PageView } from '../types';
 
@@ -33,7 +29,6 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
   return (
     <div className="pb-16 space-y-16">
       
-<<<<<<< HEAD
       {/* 1. Header Banner with Parallax */}
       <section
         ref={heroRef}
@@ -50,17 +45,6 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
               className="w-full h-full object-cover object-right"
             />
           </motion.div>
-=======
-      {/* 1. Header Banner */}
-      <section className="relative pt-28 pb-16 bg-neutral-900 text-white overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <img
-            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80"
-            alt="About Aasceend Group"
-            className="w-full h-full object-cover opacity-25"
-          />
-          <div className="absolute inset-0 bg-linear-to-t from-neutral-950 via-neutral-900/80 to-transparent" />
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
         </div>
 
         <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-left">
@@ -68,12 +52,6 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
             <span className="block text-white font-extralight ">About</span>
             <span className="block">Aasceend Group</span>
           </h1>
-<<<<<<< HEAD
-=======
-          {/* <p className="text-lg sm:text-xl text-green-300 font-light">
-            Building Dreams, Delivering Excellence
-          </p> */}
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
         </div>
       </section>
 
@@ -90,7 +68,6 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
       </section>
 
       {/* 3. Why Choose Aasceend? (4 Cards from video) */}
-<<<<<<< HEAD
       <section
         ref={whyChooseRef}
         className="relative py-16 sm:py-20 lg:py-24 overflow-hidden bg-green-950 text-white border-y border-green-800/60"
@@ -114,83 +91,6 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-=======
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className="text-2xl text-green-600 sm:text-3xl font-extrabold font-heading  dark:text-white">
-            Why Choose Aasceend?
-          </h2>
-          <p className="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 mt-2 max-w-xl mx-auto">
-            Investing in property or a project is a big decision. We want you to feel confident in your choice. Here is how we ensure your investment is in safe hands:
-          </p>
-          
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          
-          <div className="bg-white dark:bg-neutral-900 p-5 sm:p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800 shadow-sm flex items-start gap-4">
-            <div className="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center shrink-0">
-              <Users className="w-6 h-6" />
-            </div>
-            <div>
-              <h3 className="text-lg font-bold font-heading text-neutral-900 dark:text-white mb-2">
-                Customer-First Approach
-              </h3>
-              <p className="text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
-                Your needs drive our designs. Whether it’s a home or a commercial space, we focus on delivering real value for your money and long-term peace of mind.
-              </p>
-            </div>
-          </div>
-
-          <div className="bg-white dark:bg-neutral-900 p-5 sm:p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800 shadow-sm flex items-start gap-4">
-            <div className="w-12 h-12 rounded-xl bg-green-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center shrink-0">
-              <Building2 className="w-6 h-6" />
-            </div>
-            <div>
-              <h3 className="text-lg font-bold font-heading text-neutral-900 dark:text-white mb-2">
-                Expert Engineering
-              </h3>
-              <p className="text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
-                Our team of qualified engineers uses cutting-edge technology and innovative methods to ensure every project is built to last for generations.
-              </p>
-            </div>
-          </div>
-
-          <div className="bg-white dark:bg-neutral-900 p-5 sm:p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800 shadow-sm flex items-start gap-4">
-            <div className="w-12 h-12 rounded-xl bg-green-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center shrink-0">
-              <ShieldCheck className="w-6 h-6" />
-            </div>
-            <div>
-              <h3 className="text-lg font-bold font-heading text-neutral-900 dark:text-white mb-2">
-                Strong Management
-              </h3>
-              <p className="text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
-                With a solid reputation and professional leadership, we handle every detail so you don’t have to worry about execution risks.
-              </p>
-            </div>
-          </div>
-
-          <div className="bg-white dark:bg-neutral-900 p-5 sm:p-8 rounded-2xl border border-neutral-200 dark:border-neutral-800 shadow-sm flex items-start gap-4">
-            <div className="w-12 h-12 rounded-xl bg-green-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center shrink-0">
-              <Award className="w-6 h-6" />
-            </div>
-            <div>
-              <h3 className="text-lg font-bold font-heading text-neutral-900 dark:text-white mb-2">
-                Uncompromising Integrity
-              </h3>
-              <p className="text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
-                We believe in absolute transparency and timely delivery. If we promise it, we deliver it with complete documentation.
-              </p>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      {/* 4. Our Core Values (5 Promises from video) */}
-      <section className="bg-neutral-100/70 dark:bg-neutral-900/40 py-16 border-y border-neutral-200 dark:border-neutral-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
           <div className="text-center mb-12">
             <h2 className="text-2xl pb-3.5 sm:text-3xl lg:text-4xl font-extrabold font-heading text-white tracking-tight drop-shadow-sm">
               Why Choose Aasceend?
@@ -198,7 +98,6 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
             {/* <div className="w-16 h-1 bg-green-400 mx-auto mt-3 rounded-full" /> */}
           </div>
 
-<<<<<<< HEAD
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {[
               {
@@ -232,21 +131,6 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
               >
                 {/* Glass Door Shine / Reflection Highlight */}
                 <div className="absolute inset-0 bg-linear-to-br from-white/30 via-transparent to-transparent pointer-events-none rounded-2xl" />
-=======
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 sm:gap-6">
-            
-            <div className="bg-white dark:bg-neutral-900 p-6 rounded-2xl border border-neutral-200 dark:border-neutral-800 shadow-sm text-center">
-              <div className="w-12 h-12 rounded-xl bg-green-100 dark:bg-green-950/60 text-green-600 flex items-center justify-center mx-auto mb-3">
-                <Heart className="w-6 h-6" />
-              </div>
-              <h3 className="font-bold text-base text-neutral-900 dark:text-white mb-2">
-                Humble
-              </h3>
-              <p className="text-xs text-neutral-500 dark:text-neutral-400 leading-relaxed">
-                We are dedicated to our clients and never forget that our success is built on your trust.
-              </p>
-            </div>
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
 
                 <div className="relative z-10 w-12 h-12 rounded-xl bg-white/80 border border-green-600/25 backdrop-blur-sm text-[#006838] group-hover:scale-110 group-hover:bg-[#006838] group-hover:text-white group-hover:border-[#006838] flex items-center justify-center shrink-0 transition-all duration-300 shadow-sm">
                   <Icon className="w-6 h-6" />
@@ -266,12 +150,8 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onRequestCall 
         </div>
       </section>
 
-<<<<<<< HEAD
 
      {/* 6. Our Footprint & Quote */}
-=======
-      {/* 6. Our Footprint & Quote */}
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
       <section className="max-w-5xl mx-auto px-4 sm:px-6">
         <div className="bg-green-900 text-white rounded-3xl p-6 sm:p-10 lg:p-12 shadow-xl border border-green-700/50 text-center space-y-6">
           <Globe2 className="w-12 h-12 text-green-300 mx-auto" />

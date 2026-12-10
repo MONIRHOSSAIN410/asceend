@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { 
   Building2, 
   MapPin, 
@@ -72,7 +72,6 @@ export const DivisionDetailView: React.FC<DivisionDetailViewProps> = ({
 
       {/* 2. Primary Sector Overview Image & Introductory Statement */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-<<<<<<< HEAD
         <div
           className={`rounded-3xl overflow-hidden shadow-2xl relative border border-neutral-200 dark:border-neutral-800 ${
             division.id === 'education'
@@ -80,9 +79,6 @@ export const DivisionDetailView: React.FC<DivisionDetailViewProps> = ({
               : 'aspect-16/10 sm:aspect-21/9'
           }`}
         >
-=======
-        <div className="rounded-3xl overflow-hidden aspect-16/10 sm:aspect-21/9 shadow-2xl relative border border-neutral-200 dark:border-neutral-800">
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
           <img
             src={division.heroImage}
             alt={division.name}
@@ -94,11 +90,7 @@ export const DivisionDetailView: React.FC<DivisionDetailViewProps> = ({
                 : 'object-center'
             }`}
           />
-<<<<<<< HEAD
           <div className="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent pointer-events-none" />
-=======
-          <div className="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent" />
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
           <div className="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 text-white max-w-2xl">
             <h3 className="text-lg sm:text-2xl font-bold font-heading mb-1 text-white">
               {division.concernName}

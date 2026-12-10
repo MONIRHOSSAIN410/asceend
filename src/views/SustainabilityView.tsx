@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { Leaf, Sun, Trees, ShieldCheck, HeartHandshake, CheckCircle2, Award, ArrowRight } from 'lucide-react';
 import { PageView } from '../types';
 
@@ -38,13 +38,7 @@ export const SustainabilityView: React.FC<SustainabilityViewProps> = ({
           <h1 className="text-3xl sm:text-5xl font-extrabold font-heading text-white">
             Sustainability & Environmental 
           </h1>
-<<<<<<< HEAD
         
-=======
-          {/* <p className="text-sm sm:text-base text-white font-light">
-            Preserving Bangladesh’s natural waterways, fertile soil, and biodiversity for generations to come.
-          </p> */}
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
         </div>
       </section>
 
@@ -96,13 +90,6 @@ export const SustainabilityView: React.FC<SustainabilityViewProps> = ({
               <p>
                At Aascend Group, we believe progress means balancing growth with responsibility. In real estate, that means designing around the needs of the people who will live and work in our developments, respecting the communities around them, and considering how each project will serve those needs over time. We bring that perspective to every decision, from planning and design to construction and delivery.
               </p>
-<<<<<<< HEAD
-=======
-
-              {/* <p>
-                Aasceend Group recognizes that <strong>Sustainable Development</strong> is the essential term for balancing environment and anthropocentrism, ensuring that our society and economy develop strictly within the earth's carrying capacity.
-              </p> */}
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
             </div>
           </section>
 
@@ -121,13 +108,7 @@ export const SustainabilityView: React.FC<SustainabilityViewProps> = ({
                   <span className="text-xs font-mono font-bold text-white uppercase tracking-widest">
                     Green Infrastructure
                   </span>
-<<<<<<< HEAD
              
-=======
-                  {/* <h3 className="text-xl font-bold font-heading text-white mt-1">
-                    40% Minimum Open Space & Waterway Protection in All Townships
-                  </h3> */}
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
                 </div>
               </div>
             </div>
@@ -170,22 +151,7 @@ export const SustainabilityView: React.FC<SustainabilityViewProps> = ({
           </section>
 
           {/* Track Record of Innovation */}
-<<<<<<< HEAD
        </div>
-=======
-          {/* <section className="max-w-4xl mx-auto px-4 sm:px-6">
-            <div className="bg-green-900 text-white rounded-3xl p-8 sm:p-10 shadow-xl border border-green-700 text-center space-y-4">
-              <h3 className="text-2xl font-bold font-heading text-white">
-                A Track Record of Innovation
-              </h3>
-              <p className="text-sm text-emerald-100 max-w-2xl mx-auto leading-relaxed">
-                From designing efficient industries that require less fossil fuel consumption to implementing multi-stage process water filtration, Aasceend Group has a long history of providing pioneering, environment-friendly solutions for developing the nation's infrastructure.
-              </p>
-            </div>
-          </section> */}
-
-        </div>
->>>>>>> 1e6b75998cd7eab16ccd1121c48e9574d99f4a28
       ) : (
         /* CSR TAB */
 
